@@ -1,0 +1,127 @@
+# Orte der Weltkarten
+- id: washington
+  name:
+    de: Washington
+    en: Washington
+  x: 286.1
+  y: 99.2
+- id: havanna
+  name:
+    de: Havanna
+    en: Havana
+  x: 271.1
+  y: 134
+- id: moskau
+  name:
+    de: Moskau
+    en: Moscow
+  x: 604.4
+  y: 62
+- id: izmir
+  name:
+    de: Izmir
+    en: Izmir
+  x: 575.3
+  y: 100.3
+- id: seoul
+  name:
+    de: Seoul
+    en: Seoul
+  x: 852.8
+  y: 102.1
+- id: pjoengjang
+  name:
+    de: Pjöngjang
+    en: Pyongyang
+  x: 849.2
+  y: 99
+- id: hanoi
+  name:
+    de: Hanoi
+    en: Hanoi
+  x: 793.9
+  y: 138.6
+- id: saigon
+  name:
+    de: Saigon
+    en: Saigon
+  x: 796.4
+  y: 161
+- id: kabul
+  name:
+    de: Kabul
+    en: Kabul
+  x: 692.2
+  y: 108.9
+- id: berlin
+  name:
+    de: Berlin
+    en: Berlin
+  x: 537.2
+  y: 69.3
+- id: new-york
+  name:
+    de: New York
+    en: New York
+  x: 294.4
+  y: 95.3
+- id: dhaka
+  name:
+    de: Dhaka
+    en: Dhaka
+  x: 751.1
+  y: 132.4
+- id: accra
+  name:
+    de: Accra
+    en: Accra
+  x: 499.4
+  y: 172.5
+- id: algier
+  name:
+    de: Algier
+    en: Algiers
+  x: 508.6
+  y: 104.1
+- id: delhi
+  name:
+    de: Delhi
+    en: Delhi
+  x: 714.5
+  y: 121.9
+- id: jakarta
+  name:
+    de: Jakarta
+    en: Jakarta
+  x: 796.7
+  y: 198.4
+- id: baumwolle
+  name:
+    de: Baumwollfeld in Indien
+    en: Cotton field in India
+  x: 708.3
+  y: 138.6
+- id: spinnerei
+  name:
+    de: Spinnerei in China
+    en: Spinning mill in China
+  x: 836.1
+  y: 116.6
+- id: naeherei
+  name:
+    de: Näherei in Bangladesch
+    en: Sewing factory in Bangladesh
+  x: 751.1
+  y: 132.4
+- id: hafen-chittagong
+  name:
+    de: Hafen Chittagong
+    en: Port of Chittagong
+  x: 755
+  y: 135.7
+- id: hamburg
+  name:
+    de: Hamburg
+    en: Hamburg
+  x: 527.8
+  y: 67.1

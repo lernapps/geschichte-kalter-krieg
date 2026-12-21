@@ -1,0 +1,500 @@
+title:
+  de: Zwei Bündnisse, zwei Blöcke
+  en: Two alliances, two blocs
+description:
+  de: "NATO und Warschauer Pakt vergleichen: Wer gehörte dazu, was versprachen sich die Mitglieder, und wie lief es mit der Weltkarte in zwei Farben?"
+  en: "Compare NATO and the Warsaw Pact: who belonged, what the members promised and how the world map looked in two colours."
+competencies:
+  - nato-und-warschauer-pakt
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Worum es geht
+      en: What this is about
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie?**
+
+            Diese Frage begleitet dich durch das ganze Kapitel. Am Ende gibst du eine begründete Antwort.
+
+            Auf dieser Seite lernst du, die beiden Bündnisse **NATO** und **Warschauer Pakt** zu vergleichen. Du erfährst, wer dazugehörte und was sich die Mitglieder versprachen.
+          en: |
+            **Key question: How close did the world come to war in the Cold War – and why did it never happen?**
+
+            This question stays with you through the whole chapter. At the end you give a reasoned answer.
+
+            On this page you learn to compare the two alliances, **NATO** and the **Warsaw Pact**. You find out who belonged and what the members promised each other.
+      - type: definition
+        term:
+          de: Kalter Krieg
+          en: Cold War
+        explanation:
+          de: "Die Zeit nach 1945, in der sich die USA und die Sowjetunion bedrohten, aber nie direkt gegeneinander Krieg führten. „Kalt“ heißt: Es wurde nicht direkt geschossen."
+          en: "The time after 1945 in which the USA and the Soviet Union threatened each other but never fought each other directly. “Cold” means: there was no direct shooting."
+      - type: definition
+        term:
+          de: Block
+          en: Bloc
+        explanation:
+          de: Ein Bündnis von Staaten unter der Führung einer Großmacht. Im Kalten Krieg gab es einen Westblock unter den USA und einen Ostblock unter der Sowjetunion.
+          en: A group of states led by one great power. In the Cold War there was a Western bloc under the USA and an Eastern bloc under the Soviet Union.
+      - type: definition
+        term:
+          de: NATO
+          en: NATO
+        explanation:
+          de: Das Verteidigungsbündnis des Westens, gegründet 1949. Die Abkürzung steht für „Nordatlantikpakt“. Die USA führten es.
+          en: The defence alliance of the West, founded in 1949. The USA led it.
+      - type: definition
+        term:
+          de: Warschauer Pakt
+          en: Warsaw Pact
+        explanation:
+          de: Das Bündnis des Ostblocks, gegründet 1955 in Warschau. Die Sowjetunion führte es.
+          en: The alliance of the Eastern bloc, founded in 1955 in Warsaw. The Soviet Union led it.
+  - type: section
+    id: karte
+    title:
+      de: Die Welt in zwei Farben
+      en: The world in two colours
+    blocks:
+      - type: text
+        text:
+          de: "**Blau** ist der Westen, **Rot** der sowjetische Osten, **Orange** sind kommunistisch regierte Staaten, die nicht im Pakt waren. Schalte durch die Stände. Ein **dicker Rand** zeigt, was neu dazukam. Die Karte ist vereinfacht: Albanien gehörte 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber blockfrei."
+          en: "**Blue** is the West, **red** is the Soviet East, **orange** are communist-ruled states that were not in the pact. Switch through the states of the map. A **thick border** shows what is new. The map is simplified: Albania was in the pact from 1955 to 1968. Yugoslavia was communist but non-aligned."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: kk-welt-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: s49
+              name:
+                de: "1949"
+                en: "1949"
+              gebiete:
+                - nato-49
+                - ost-49
+                - komm-49
+              satz:
+                de: "1949: Zwölf Staaten gründen die NATO. Die Sowjetunion und ihre Nachbarn in Osteuropa bilden den sowjetischen Machtbereich. In China übernehmen die Kommunisten die Macht."
+                en: "1949: Twelve states found NATO. The Soviet Union and its neighbours in Eastern Europe form the Soviet sphere. In China the communists take power."
+            - id: s55e
+              name:
+                de: 1955, Europa
+                en: 1955, Europe
+              gebiete:
+                - nato-49
+                - nato-52
+                - nato-55
+                - wp-55
+                - komm-49
+              orte:
+                - berlin
+              satz:
+                de: "1955 in Europa: Griechenland, die Türkei und die Bundesrepublik sind jetzt in der NATO. Die Staaten des Ostblocks gründen den Warschauer Pakt. Eine Grenze läuft quer durch Deutschland."
+                en: "Europe in 1955: Greece, Turkey and West Germany are now in NATO. The states of the Eastern bloc found the Warsaw Pact. A border runs through Germany."
+              ausschnitt:
+                west: -15
+                ost: 45
+                sued: 34
+                nord: 72
+            - id: s62
+              name:
+                de: "1962"
+                en: "1962"
+              gebiete:
+                - nato-49
+                - nato-52
+                - nato-55
+                - wp-55
+                - komm-49
+                - komm-62
+              satz:
+                de: "1962: Kuba, Nordkorea und Nordvietnam werden kommunistisch regiert. Sie sind mit der Sowjetunion oder China verbündet, aber nicht im Warschauer Pakt."
+                en: "1962: Cuba, North Korea and North Vietnam are ruled by communists. They are allied with the Soviet Union or China, but are not in the Warsaw Pact."
+            - id: s82
+              name:
+                de: "1982"
+                en: "1982"
+              gebiete:
+                - nato-49
+                - nato-52
+                - nato-55
+                - nato-82
+                - wp-55
+                - komm-49
+                - komm-62
+              satz:
+                de: "1982: Spanien tritt der NATO bei. Die Blöcke sind seit Jahrzehnten fest."
+                en: "1982: Spain joins NATO. The blocs have been fixed for decades."
+          start: s49
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Weltkarte in zwei Farben. 1949: NATO mit zwölf Staaten (Nordamerika, Westeuropa, Island, Norwegen, Dänemark, Portugal, Italien) in Blau. Sowjetunion, Polen, DDR, Tschechoslowakei, Ungarn, Rumänien und Bulgarien in Rot. China und die Mongolei kommunistisch regiert in Orange. 1955: dazu Griechenland, Türkei und Bundesrepublik in der NATO, der Warschauer Pakt wird gegründet. 1962: Kuba, Nordkorea und Nordvietnam in Orange. 1982: Spanien in der NATO."
+          en: "World map in two colours. 1949: NATO with twelve states (North America, Western Europe, Iceland, Norway, Denmark, Portugal, Italy) in blue. The Soviet Union, Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria in red. China and Mongolia, ruled by communists, in orange. 1955: Greece, Turkey and West Germany join NATO and the Warsaw Pact is founded. 1962: Cuba, North Korea and North Vietnam in orange. 1982: Spain joins NATO."
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: Eine Farbe sagt, zu welchem Block ein Staat gehörte. Sie sagt nicht, was die Menschen dort dachten.
+              en: A colour says which bloc a state belonged to. It does not say what the people there thought.
+  - type: section
+    id: vergleich
+    title:
+      de: Die Bündnisse im Vergleich
+      en: The alliances compared
+    blocks:
+      - type: table
+        caption:
+          de: NATO und Warschauer Pakt im Vergleich
+          en: NATO and the Warsaw Pact compared
+        header:
+          - de: Merkmal
+            en: Feature
+          - de: NATO
+            en: NATO
+          - de: Pakt
+            en: Pact
+        rowHeaders: true
+        rows:
+          - - de: Gegründet
+              en: Founded
+            - de: 1949, Washington
+              en: 1949, Washington
+            - de: 1955, Warschau
+              en: 1955, Warsaw
+          - - de: Führungsmacht
+              en: Leading power
+            - de: USA
+              en: USA
+            - de: Sowjetunion
+              en: Soviet Union
+          - - de: Mitglieder
+              en: Members
+            - de: 12 zu Beginn
+              en: 12 at first
+            - de: 8 zu Beginn
+              en: 8 at first
+          - - de: Anlass
+              en: Occasion
+            - de: Angst vor dem Osten
+              en: Fear of the East
+            - de: BRD in der NATO
+              en: West Germany in NATO
+          - - de: Ende
+              en: End
+            - de: besteht noch
+              en: still exists
+            - de: 1991 aufgelöst
+              en: dissolved 1991
+      - type: text
+        text:
+          de: "Beide Bündnisse versprachen sich Hilfe. So steht es in ihren Verträgen:"
+          en: "Both alliances promised each other help. This is what their treaties say:"
+      - &id001
+        type: quote
+        text:
+          de: „Ein bewaffneter Angriff gegen eine oder mehrere von ihnen in Europa oder Nordamerika wird als ein Angriff gegen sie alle angesehen.“
+          en: “an armed attack against one or more of them in Europe or North America shall be considered an attack against them all”
+        origin:
+          author: Nordatlantikvertrag (NATO)
+          work:
+            de: Artikel 5
+            en: Article 5
+          year: 1949
+        source:
+          de: Vertragstext, deutsche Fassung gekürzt und eigene Übersetzung
+          en: Treaty text, shortened
+        licence: gemeinfrei
+      - &id002
+        type: quote
+        text:
+          de: „Im Falle eines bewaffneten Überfalls in Europa auf einen oder mehrere Teilnehmerstaaten leistet jeder Teilnehmerstaat dem überfallenen Staat sofort Beistand, auch mit Waffengewalt.“
+          en: “In the event of an armed attack in Europe on one or more of the States signatory to the Treaty [...] render the State or States so attacked immediate assistance [...] including armed force.”
+        origin:
+          author: Warschauer Vertrag
+          work:
+            de: Artikel 4
+            en: Article 4
+          year: 1955
+        source:
+          de: Vertragstext, gekürzt, eigene Übersetzung (Auslassungen nicht gekennzeichnet im deutschen Satz)
+          en: Treaty text, shortened
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Beide Verträge sprechen von Verteidigung. Kein Vertrag erlaubt, zuerst anzugreifen. Aber jeder Block rüstete auf, weil er den anderen fürchtete. Darum gaben die Staaten ihre Armeen in die Hand der Führungsmacht: Auf beiden Seiten standen Truppen und Raketen direkt an der Grenze."
+          en: "Both treaties speak of defence. Neither allows an attack first. But each bloc armed itself because it feared the other. So the states put their armies under the command of the leading power: on both sides, troops and missiles stood right at the border."
+  - type: section
+    id: barometer
+    title:
+      de: Dein Krisenbarometer
+      en: Your crisis barometer
+    blocks:
+      - type: text
+        text:
+          de: Auf dem Krisenbarometer trägst du in diesem Kapitel jede Krise ein. Unten steht die Stufe 1 „Entspannung“, oben die Stufe 5 „Am Rand eines Atomkriegs“. Die erste Krise ist die **Berlin-Blockade**. Von Juni 1948 bis Mai 1949 sperrte die Sowjetunion alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt aus der Luft. Niemand schoss.
+          en: On the crisis barometer you enter every crisis of this chapter. Level 1 “détente” is at the bottom, level 5 “on the brink of nuclear war” at the top. The first crisis is the **Berlin Blockade**. From June 1948 to May 1949 the Soviet Union closed all routes to West Berlin. The Western powers supplied the city by air. Nobody fired a shot.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: Entspannung
+              en: Détente
+            - de: Spannung
+              en: Tension
+            - de: Gefährliche Krise
+              en: Dangerous crisis
+            - de: Kriegsgefahr
+              en: Danger of war
+            - de: Am Rand eines Atomkriegs
+              en: On the brink of nuclear war
+          punkte:
+            - jahr: 1948
+              name:
+                de: Berlin-Blockade
+                en: Berlin Blockade
+              stufe: 3
+          texte:
+            titel:
+              de: Krisenbarometer
+              en: Crisis barometer
+            satz:
+              de: "Krisenbarometer mit einem Punkt: Berlin-Blockade 1948, Stufe 3 Gefährliche Krise. Als Nächstes: Koreakrieg 1950."
+              en: "Crisis barometer with one point: Berlin Blockade 1948, level 3 dangerous crisis. Next: Korean War 1950."
+            offen:
+              de: "Als Nächstes schätzt du:"
+              en: "Next you rate:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+          offen:
+            jahr: 1950
+            name:
+              de: Koreakrieg
+              en: Korean War
+        nojs:
+          de: "Krisenbarometer mit fünf Stufen von 1 Entspannung bis 5 Am Rand eines Atomkriegs. Eingetragen: 1948 Berlin-Blockade, Stufe 3 Gefährliche Krise. Als Nächstes: 1950 Koreakrieg."
+          en: "Crisis barometer with five levels from 1 détente to 5 on the brink of nuclear war. Marked: 1948 Berlin Blockade, level 3 dangerous crisis. Next: 1950 Korean War."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: beistand
+        text:
+          de: Beide Verträge versprechen Hilfe. Welche Aussagen passen zu den Vertragstexten unten?
+          en: Both treaties promise help. Which statements fit the treaty texts below?
+        material:
+          - *id001
+          - *id002
+        options:
+          - text:
+              de: Wird ein Mitglied angegriffen, sollen die anderen ihm helfen.
+              en: If one member is attacked, the others should help it.
+            correct: true
+            info:
+              de: Das steht in beiden Texten.
+              en: Both texts say so.
+          - text:
+              de: Die Hilfe darf Waffengewalt einschließen.
+              en: The help may include armed force.
+            correct: true
+            info:
+              de: In beiden Texten ist Waffengewalt ausdrücklich genannt.
+              en: Both texts name armed force.
+          - text:
+              de: Die Mitglieder verpflichten sich, zuerst den Gegner anzugreifen.
+              en: Members commit to attack the opponent first.
+            correct: false
+            info:
+              de: Beide Texte regeln nur den Fall eines Angriffs von außen.
+              en: Both texts only cover an attack from outside.
+          - text:
+              de: Der Vertrag gilt nur für Angriffe außerhalb Europas.
+              en: The treaty only covers attacks outside Europe.
+            correct: false
+            info:
+              de: Der Warschauer Pakt nennt ausdrücklich Europa, die NATO auch Nordamerika.
+              en: The Warsaw Pact names Europe explicitly, NATO also North America.
+        explanation:
+          de: Beide Verträge sind Verteidigungsbündnisse mit einer Beistandspflicht. Sie erlauben Waffengewalt, aber nur gegen einen Angriff.
+          en: Both treaties are defensive alliances with a duty of mutual help. They allow armed force, but only against an attack.
+      - type: single-choice
+        id: anlass
+        text:
+          de: Warum gründeten die Staaten des Ostblocks 1955 den Warschauer Pakt? So begründeten sie es selbst.
+          en: Why did the Eastern bloc states found the Warsaw Pact in 1955? This is how they justified it themselves.
+        options:
+          - text:
+              de: Die Bundesrepublik wurde in die NATO aufgenommen.
+              en: West Germany was admitted to NATO.
+            correct: true
+            info:
+              de: Die Sowjetunion sah darin eine Gefahr und band ihre Verbündeten fest an sich.
+              en: The Soviet Union saw this as a danger and tied its allies closely to itself.
+          - text:
+              de: Die NATO hatte die Sowjetunion angegriffen.
+              en: NATO had attacked the Soviet Union.
+            correct: false
+            info:
+              de: Die NATO hat nie angegriffen.
+              en: NATO never attacked.
+          - text:
+              de: Die DDR wollte aus dem Ostblock austreten.
+              en: East Germany wanted to leave the Eastern bloc.
+            correct: false
+            info:
+              de: Die DDR war selbst Gründungsmitglied.
+              en: East Germany was a founding member itself.
+          - text:
+              de: Die USA stationierten Raketen auf Kuba.
+              en: The USA stationed missiles on Cuba.
+            correct: false
+            info:
+              de: "Das wäre unlogisch: Kuba stand auf der Seite der Sowjetunion, und es geschah erst 1962."
+              en: "That makes no sense: Cuba was on the Soviet side, and it only happened in 1962."
+        explanation:
+          de: Die Aufnahme der Bundesrepublik in die NATO im Mai 1955 war der Anlass. Der Pakt band die Ostblockstaaten und ihre Armeen enger an die Sowjetunion.
+          en: West Germany joining NATO in May 1955 was the occasion. The pact bound the Eastern bloc states and their armies closer to the Soviet Union.
+      - type: multiple-choice
+        id: mitglieder
+        text:
+          de: Welche Staaten gehörten 1955 zum Warschauer Pakt?
+          en: Which states belonged to the Warsaw Pact in 1955?
+        options:
+          - text:
+              de: Polen
+              en: Poland
+            correct: true
+            info:
+              de: Polen war Gründungsmitglied.
+              en: Poland was a founding member.
+          - text:
+              de: Ungarn
+              en: Hungary
+            correct: true
+            info:
+              de: Ungarn war Gründungsmitglied. 1956 wollte es austreten, das beendete die Sowjetunion mit Panzern.
+              en: Hungary was a founding member. In 1956 it wanted to leave, and the Soviet Union ended that with tanks.
+          - text:
+              de: Jugoslawien
+              en: Yugoslavia
+            correct: false
+            info:
+              de: Jugoslawien war kommunistisch, aber blockfrei. Es hatte sich 1948 von Stalin gelöst.
+              en: Yugoslavia was communist but non-aligned. It had broken with Stalin in 1948.
+          - text:
+              de: Österreich
+              en: Austria
+            correct: false
+            info:
+              de: Österreich wurde 1955 neutral und gehörte keinem Block an.
+              en: Austria became neutral in 1955 and belonged to neither bloc.
+          - text:
+              de: Türkei
+              en: Turkey
+            correct: false
+            info:
+              de: Die Türkei trat 1952 der NATO bei.
+              en: Turkey joined NATO in 1952.
+        explanation:
+          de: Nicht jeder kommunistisch regierte Staat gehörte zum Warschauer Pakt, und nicht jeder Staat in Europa gehörte zu einem Block.
+          en: Not every communist-ruled state belonged to the Warsaw Pact, and not every state in Europe belonged to a bloc.
+      - type: true-false
+        id: direkt
+        text:
+          de: Soldaten der NATO und des Warschauer Pakts führten in Europa mehrere Kriege gegeneinander.
+          en: NATO and Warsaw Pact soldiers fought several wars against each other in Europe.
+        answer: false
+        explanation:
+          de: Es gab nie einen offenen Krieg zwischen den beiden Bündnissen. Darum heißt der Kalte Krieg „kalt“. Gekämpft wurde anderswo, durch Verbündete.
+          en: There was never an open war between the two alliances. That is why the Cold War is called “cold”. Fighting took place elsewhere, through allies.
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put these events in the right order, the earliest first.
+        items:
+          - de: Beginn der Blockade West-Berlins
+            en: Start of the blockade of West Berlin
+          - de: Gründung der NATO
+            en: Founding of NATO
+          - de: Aufnahme der Bundesrepublik in die NATO
+            en: West Germany joins NATO
+          - de: Gründung des Warschauer Pakts
+            en: Founding of the Warsaw Pact
+        explanation:
+          de: Die Blockade begann im Juni 1948, die NATO entstand im April 1949. Die Bundesrepublik trat am 9. Mai 1955 bei. Fünf Tage später, am 14. Mai 1955, wurde der Warschauer Pakt gegründet.
+          en: The blockade began in June 1948 and NATO was founded in April 1949. West Germany joined on 9 May 1955. Five days later, on 14 May 1955, the Warsaw Pact was founded.
+      - type: single-choice
+        id: barometer-berlin
+        text:
+          de: Die Berlin-Blockade steht auf dem Barometer auf Stufe 3 „Gefährliche Krise“. Die Sowjetunion sperrte 1948 alle Wege nach West-Berlin, die Westmächte flogen die Stadt ein Jahr lang an. Was spricht dafür, sie nicht höher einzustufen?
+          en: On the barometer the Berlin Blockade stands at level 3 “dangerous crisis”. In 1948 the Soviet Union closed all routes to West Berlin and the Western powers supplied the city by air for a year. What argues against a higher level?
+        options:
+          - text:
+              de: "Beide Seiten vermieden Schüsse: Die Flugzeuge nutzten freie Luftwege und brachen die Sperre nicht mit Gewalt."
+              en: "Both sides avoided shooting: the planes used open air corridors and did not break the blockade by force."
+            correct: true
+            info:
+              de: Das hielt die Krise unter der Schwelle eines Krieges.
+              en: That kept the crisis below the threshold of war.
+          - text:
+              de: Es gab damals noch keine Atomwaffen.
+              en: There were no nuclear weapons yet.
+            correct: false
+            info:
+              de: Die USA hatten seit 1945 Atombomben. Die Sowjetunion zündete ihre erste 1949.
+              en: The USA had had atomic bombs since 1945. The Soviet Union tested its first in 1949.
+          - text:
+              de: Die Blockade war nach einer Woche vorbei.
+              en: The blockade was over after a week.
+            correct: false
+            info:
+              de: Sie dauerte fast ein Jahr.
+              en: It lasted almost a year.
+          - text:
+              de: Die NATO bestand schon und hätte sofort eingegriffen.
+              en: NATO already existed and would have intervened at once.
+            correct: false
+            info:
+              de: Die NATO wurde erst im April 1949 gegründet, kurz vor dem Ende der Blockade.
+              en: NATO was only founded in April 1949, shortly before the blockade ended.
+        explanation:
+          de: Der Westen wählte die Luftbrücke statt Gewalt. So blieb es bei einer gefährlichen Krise ohne Schüsse.
+          en: The West chose the airlift instead of force. So it stayed a dangerous crisis without shooting.

@@ -1,0 +1,36 @@
+format: 2
+strand: geschichte/nachkriegszeit
+title:
+  de: Die Welt im Kalten Krieg
+  en: The world in the Cold War
+intro:
+  de: |
+    Nach 1945 standen sich zwei Blöcke gegenüber. Sie bedrohten sich mit Atomwaffen. Sie kämpften in Kriegen, in denen andere für sie schossen. Zugleich wurden viele Kolonien unabhängig, und Westeuropa schloss sich enger zusammen.
+
+    In diesem Explainer lernst du, wie die Welt aufgeteilt war, wie nah sie einem Krieg kam und wie sie sich danach neu ordnete. Du arbeitest mit einer Weltkarte, mit Zeitstrahlen, mit Quellen aus Ost und West und mit einem Krisenbarometer.
+  en: |
+    After 1945 two blocs faced each other. They threatened each other with nuclear weapons. They fought wars in which others did the shooting. At the same time many colonies became independent, and Western Europe grew closer together.
+
+    In this explainer you learn how the world was divided, how close it came to war, and how it was ordered anew. You work with a world map, timelines, sources from East and West and a crisis barometer.
+languages:
+  - de
+  - en
+chapters:
+  - zwei-bloecke
+sources:
+  - title:
+      de: Nordatlantikvertrag (NATO), 1949
+      en: North Atlantic Treaty (NATO), 1949
+    url: https://www.nato.int/cps/en/natohq/official_texts_17120.htm
+  - title:
+      de: Warschauer Vertrag, 1955 (Text bei der Bundeszentrale für politische Bildung)
+      en: Warsaw Treaty, 1955
+    url: https://de.wikisource.org/wiki/Warschauer_Pakt
+  - title:
+      de: "Bundeszentrale für politische Bildung: Kalter Krieg"
+      en: "Federal Agency for Civic Education: Cold War"
+    url: https://www.bpb.de/themen/kalter-krieg/
+  - title:
+      de: Natural Earth (gemeinfreie Kartendaten)
+      en: Natural Earth (public-domain map data)
+    url: https://www.naturalearthdata.com/
