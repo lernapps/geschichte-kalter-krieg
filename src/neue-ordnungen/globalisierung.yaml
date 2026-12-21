@@ -62,6 +62,11 @@ blocks:
               satz:
                 de: "Station 1: Die Baumwolle wächst auf Feldern in Indien."
                 en: "Stop 1: The cotton grows in fields in India."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
             - id: g2
               name:
                 de: Garn und Stoff
@@ -75,6 +80,11 @@ blocks:
               satz:
                 de: "Station 2: In China wird sie zu Garn gesponnen und zu Stoff gewebt."
                 en: "Stop 2: In China it is spun into yarn and woven into fabric."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
             - id: g3
               name:
                 de: Nähen und Hafen
@@ -91,6 +101,11 @@ blocks:
               satz:
                 de: "Station 3: In Bangladesch wird das T-Shirt genäht und im Hafen Chittagong in einen Container geladen."
                 en: "Stop 3: In Bangladesh the T-shirt is sewn and loaded into a container at the port of Chittagong."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
             - id: g4
               name:
                 de: Verkauf
@@ -109,6 +124,11 @@ blocks:
               satz:
                 de: "Station 4: Das Containerschiff bringt es nach Hamburg. Von dort kommt es in die Läden in Deutschland."
                 en: "Stop 4: The container ship brings it to Hamburg. From there it goes to the shops in Germany."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
           start: g1
           texte:
             staende:
