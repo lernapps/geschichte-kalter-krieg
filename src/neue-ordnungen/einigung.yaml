@@ -35,8 +35,8 @@ blocks:
           de: Europäische Union (EU)
           en: European Union (EU)
         explanation:
-          de: Der Zusammenschluss von heute 27 Staaten, seit 1993 mit diesem Namen. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt.
-          en: The union of today 27 states, with this name since 1993. The states have common rules and a single market.
+          de: Der Zusammenschluss von heute 27 Staaten, seit 1993 mit diesem Namen. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt (einen gemeinsamen Markt, in dem Waren frei über die Grenzen gehen).
+          en: The union of today 27 states, with this name since 1993. The states have common rules and a single market (a common market in which goods cross borders freely).
   - type: section
     id: karte
     title:
@@ -179,8 +179,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**1950/51 Montanunion:** Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung. Sechs Staaten unterzeichneten 1951 den Vertrag über die Montanunion, er galt ab 1952. **1957 Römische Verträge:** Die sechs gründeten die Europäische Wirtschaftsgemeinschaft mit einem gemeinsamen Markt. **1993 Europäische Union:** Der Vertrag von Maastricht schuf die EU mit gemeinsamer Politik. **2002 Euro:** Der Euro wurde Bargeld. **2004 Osterweiterung:** Nach dem Ende des Ostblocks traten Staaten Osteuropas bei."
-          en: "**1950/51 Coal and Steel Community:** France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament. Six states signed the treaty on the Coal and Steel Community in 1951, in force from 1952. **1957 Treaties of Rome:** The six founded the European Economic Community with a common market. **1993 European Union:** The Maastricht Treaty created the EU with common policies. **2002 Euro:** The euro became cash. **2004 Eastern enlargement:** After the end of the Eastern bloc, states of Eastern Europe joined."
+          de: |
+            - **1950/51 Montanunion** (eine gemeinsame Behörde für Kohle und Stahl, „Montan“ heißt Bergbau): Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung, also der Waffenproduktion. Sechs Staaten unterzeichneten 1951 den Vertrag.
+            - **1957 Römische Verträge** (in Rom unterzeichnet): Die sechs gründeten die Europäische Wirtschaftsgemeinschaft. Sie baute **Zölle** zwischen den Mitgliedern ab, also Abgaben auf eingeführte Waren.
+            - **1993 Europäische Union:** Der Vertrag von Maastricht (1992 in der niederländischen Stadt unterzeichnet) schuf die EU mit gemeinsamer Politik.
+            - **2002 Euro:** Das Euro-**Bargeld**, also Münzen und Scheine, ersetzte in vielen Staaten die alten Währungen.
+            - **2004 Osterweiterung:** Nach dem Ende des **Ostblocks**, der Staaten unter sowjetischem Einfluss, traten Staaten Osteuropas bei.
+          en: |
+            - **1950/51 Coal and Steel Community** (a common authority for coal and steel, “Montan” means mining): France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament, that is of making weapons. Six states signed the treaty in 1951.
+            - **1957 Treaties of Rome** (signed in Rome): The six founded the European Economic Community. It phased out **tariffs** between its members, that is, charges on imported goods.
+            - **1993 European Union:** The Maastricht Treaty (signed in 1992 in the Dutch city) created the EU with common policies.
+            - **2002 Euro:** Euro **cash**, that is coins and notes, replaced the old currencies in many states.
+            - **2004 Eastern enlargement:** After the end of the **Eastern bloc**, the states under Soviet influence, states of Eastern Europe joined.
       - type: quote
         text:
           de: "„Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen.“"
@@ -232,8 +242,8 @@ blocks:
               en: "Relic: the text survives. 9 May is Europe Day today."
       - type: text
         text:
-          de: Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine spätere Deutung.
-          en: The declaration is the source. That it was the beginning of integration is a later interpretation.
+          de: Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine spätere Deutung. Die Sowjetunion lehnte den Schuman-Plan ab und sah in der Westeinigung ein Gegenlager.
+          en: The declaration is the source. That it was the beginning of integration is a later interpretation. The Soviet Union rejected the Schuman Plan and saw in the unification of the West a rival camp.
   - type: section
     id: uebung
     title:
@@ -266,107 +276,115 @@ blocks:
           en: Why did integration begin with coal and steel of all things?
         options:
           - text:
-              de: Kohle und Stahl waren die einzigen Rohstoffe Europas.
-              en: Coal and steel were the only raw materials in Europe.
+              de: Kohle und Stahl waren Europas wichtigste Exportgüter. Mit ihnen verdiente man am meisten.
+              en: Coal and steel were Europe's most important exports. They earned the most money.
             correct: false
             info:
-              de: Es gab viele Rohstoffe. Diese beiden waren für die Rüstung entscheidend.
-              en: There were many raw materials. These two were decisive for armament.
+              de: Sie waren auch wichtige Handelsgüter. Den Ausschlag gab aber, wofür man sie brauchte.
+              en: They were also important goods for trade. What decided it, though, was what they were needed for.
           - text:
-              de: Wer sie gemeinsam verwaltet, kann kaum heimlich aufrüsten. Das machte einen neuen Krieg zwischen Frankreich und Deutschland schwerer.
-              en: Whoever runs them together can hardly arm in secret. That made a new war between France and Germany harder.
+              de: Die USA hatten es gefordert. Sie wollten Europa so besser lenken können.
+              en: The USA had demanded it. They wanted to steer Europe better that way.
+            correct: false
+            info:
+              de: Der Vorschlag kam von Frankreichs Außenminister Schuman. Die USA unterstützten ihn, forderten ihn aber nicht.
+              en: The proposal came from France's foreign minister Schuman. The USA supported it but did not demand it.
+          - text:
+              de: Aus ihnen wurden Waffen gebaut. Gemeinsam verwaltet, ließ sich Aufrüstung schwerer verstecken.
+              en: Weapons were made from them. Run together, arming was harder to hide.
             correct: true
             info:
-              de: So sollte Vertrauen entstehen.
-              en: This was meant to build trust.
-          - text:
-              de: Die Sowjetunion hatte es verlangt.
-              en: The Soviet Union had demanded it.
-            correct: false
-            info:
-              de: Die Sowjetunion stand dem Westeuropa-Zusammenschluss feindlich gegenüber.
-              en: The Soviet Union was hostile to the union of Western Europe.
-          - text:
-              de: Nur in Frankreich gab es Kohle und Stahl.
-              en: Only France had coal and steel.
-            correct: false
-            info:
-              de: Auch Deutschland, Belgien und Luxemburg hatten viel Kohle und Stahl.
-              en: Germany, Belgium and Luxembourg also had a lot of coal and steel.
+              de: So sollte Vertrauen zwischen Frankreich und Deutschland entstehen.
+              en: This was meant to build trust between France and Germany.
         explanation:
           de: Der erste Schritt band die Rüstungsrohstoffe zusammen. Aus der wirtschaftlichen Zusammenarbeit sollte politisches Vertrauen wachsen.
           en: The first step tied the armament raw materials together. Economic cooperation was meant to grow into political trust.
       - type: single-choice
         id: solidaritaet
         text:
-          de: "Schuman sagt: Europa entsteht „durch konkrete Tatsachen, die zunächst eine Solidarität der Tat schaffen“. Was meint er?"
-          en: "Schuman says: Europe will be built “through concrete achievements which first create a de facto solidarity”. What does he mean?"
+          de: Lies Schumans Satz. Wie soll Europa nach seiner Meinung entstehen?
+          en: Read Schuman's sentence. How does he think Europe should come about?
+        material:
+          - type: quote
+            text:
+              de: "„Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen.“"
+              en: “Europe will not be made all at once, or according to a single plan. It will be built through concrete achievements which first create a de facto solidarity.”
+            origin:
+              author: Robert Schuman
+              work:
+                de: Schuman-Erklärung, 9. Mai 1950
+                en: Schuman Declaration, 9 May 1950
+              year: 1950
+            source:
+              de: Erklärung des französischen Außenministers, Europäische Union (europa.eu)
+              en: Declaration by the French foreign minister, European Union (europa.eu)
+            licence: CC-BY-4.0
         options:
           - text:
-              de: Statt eines großen Plans zuerst kleine Schritte, bei denen Staaten zusammenarbeiten müssen.
-              en: Instead of one big plan, first small steps in which states have to cooperate.
+              de: Durch einzelne Projekte, bei denen Staaten praktisch zusammenarbeiten.
+              en: Through single projects in which states work together in practice.
             correct: true
             info:
-              de: Die gemeinsame Verwaltung von Kohle und Stahl war so ein Schritt.
-              en: Running coal and steel together was such a step.
+              de: Die gemeinsame Verwaltung von Kohle und Stahl war so ein Projekt. Aus gemeinsamer Arbeit sollte Vertrauen wachsen.
+              en: Running coal and steel together was such a project. Shared work was meant to build trust.
           - text:
-              de: Alle Staaten Europas sollen sofort zu einem Staat werden.
-              en: All states of Europe should become one state at once.
+              de: Durch einen großen Plan, den die Regierungen gemeinsam beschließen.
+              en: Through one big plan that the governments agree on together.
             correct: false
             info:
-              de: "Genau das lehnt der Satz ab: „nicht mit einem Schlage“."
-              en: "That is exactly what the sentence rejects: “not all at once”."
+              de: Schuman setzt gerade nicht auf einen großen Plan, sondern auf Schritte nacheinander.
+              en: Schuman does not rely on one big plan but on one step after another.
           - text:
-              de: Europa soll durch Siege im Krieg entstehen.
-              en: Europe should arise through victories in war.
+              de: Durch eine Abstimmung, bei der die Europäer über einen Staat entscheiden.
+              en: Through a vote in which the Europeans decide on one state.
             correct: false
             info:
-              de: Es geht um Zusammenarbeit statt Krieg.
-              en: It is about cooperation instead of war.
+              de: Von einer Abstimmung steht nichts in der Erklärung. Schuman denkt an Zusammenarbeit in der Praxis.
+              en: The declaration says nothing of a vote. Schuman is thinking of cooperation in practice.
           - text:
-              de: Die USA sollen Europa regieren.
-              en: The USA should rule Europe.
+              de: Durch den Druck der USA, die Europa zur Einheit drängen.
+              en: Through pressure from the USA, which urges Europe towards unity.
             correct: false
             info:
-              de: Davon steht nichts im Satz.
-              en: Nothing of this is in the sentence.
+              de: Schuman sprach als französischer Außenminister. Die Erklärung nennt keinen Druck von außen.
+              en: Schuman spoke as France's foreign minister. The declaration names no pressure from outside.
         explanation:
           de: "Der Satz beschreibt eine Strategie: Vertrauen durch gemeinsame Aufgaben, nicht durch einen Gründungsakt."
           en: "The sentence describes a strategy: trust through shared tasks, not through a founding act."
       - type: multiple-choice
         id: nicht-gruender
         text:
-          de: Welche dieser Staaten gehörten nicht zu den sechs Gründern der Montanunion?
-          en: Which of these states were not among the six founders of the Coal and Steel Community?
+          de: Welche dieser Staaten kamen erst nach der Gründung der Montanunion dazu?
+          en: Which of these states joined only after the founding of the Coal and Steel Community?
         options:
-          - text:
-              de: Vereinigtes Königreich
-              en: United Kingdom
-            correct: true
-            info:
-              de: Es trat erst 1973 bei und verließ die EU 2020.
-              en: It joined only in 1973 and left the EU in 2020.
-          - text:
-              de: Spanien
-              en: Spain
-            correct: true
-            info:
-              de: Spanien war bis 1975 eine Diktatur und trat 1986 bei.
-              en: Spain was a dictatorship until 1975 and joined in 1986.
           - text:
               de: Italien
               en: Italy
             correct: false
             info:
-              de: Italien war Gründer.
-              en: Italy was a founder.
+              de: Italien gehörte 1951 zu den sechs Gründern.
+              en: Italy was one of the six founders in 1951.
           - text:
-              de: Belgien
-              en: Belgium
+              de: Dänemark
+              en: Denmark
+            correct: true
+            info:
+              de: Dänemark trat 1973 bei, zusammen mit Irland und dem Vereinigten Königreich.
+              en: Denmark joined in 1973, together with Ireland and the United Kingdom.
+          - text:
+              de: Luxemburg
+              en: Luxembourg
             correct: false
             info:
-              de: Belgien war Gründer.
-              en: Belgium was a founder.
+              de: Luxemburg gehörte 1951 zu den sechs Gründern.
+              en: Luxembourg was one of the six founders in 1951.
+          - text:
+              de: Griechenland
+              en: Greece
+            correct: true
+            info:
+              de: Griechenland trat 1981 bei, Spanien und Portugal folgten 1986.
+              en: Greece joined in 1981, Spain and Portugal followed in 1986.
         explanation:
           de: Die Gründer waren Frankreich, die Bundesrepublik, Italien, Belgien, die Niederlande und Luxemburg.
           en: The founders were France, West Germany, Italy, Belgium, the Netherlands and Luxembourg.
@@ -377,42 +395,35 @@ blocks:
           en: Why could states of Eastern Europe join only in 2004 and not in the 1950s?
         options:
           - text:
-              de: Sie wollten nie beitreten.
-              en: They never wanted to join.
+              de: Ihre Regierungen hatten sich vor 2004 nicht um Aufnahme beworben.
+              en: Their governments had not applied for membership before 2004.
             correct: false
             info:
-              de: Nach 1989 bewarben sich viele Staaten Osteuropas.
-              en: After 1989 many states of Eastern Europe applied.
+              de: Nach 1989 bewarben sich viele Staaten Osteuropas. Der Antrag allein genügte aber nicht.
+              en: After 1989 many states of Eastern Europe applied. An application alone was not enough, though.
           - text:
-              de: Bis 1989 gehörten sie zum Ostblock und waren kommunistisch regiert. Erst danach konnten sie die Aufnahmebedingungen erfüllen.
-              en: Until 1989 they belonged to the Eastern bloc and were ruled by communists. Only afterwards could they meet the conditions for joining.
+              de: Bis 1989 standen sie im Ostblock unter sowjetischem Einfluss.
+              en: Until 1989 they stood in the Eastern bloc under Soviet influence.
             correct: true
             info:
-              de: Die Einigung des Westens und die Teilung der Blöcke hängen zusammen.
-              en: The unification of the West and the division of the blocs are linked.
+              de: Die Einigung des Westens und die Teilung in Blöcke hängen zusammen. Erst nach dem Ende der Teilung konnten sie die Bedingungen erfüllen.
+              en: The unification of the West and the division into blocs are linked. Only after the division ended could they meet the conditions.
           - text:
-              de: Die EU nahm nie Staaten auf.
-              en: The EU never took in states.
+              de: Die EU nahm erst nach der Einführung des Euro-Bargelds neue Mitglieder auf.
+              en: The EU took in new members only after euro cash was introduced.
             correct: false
             info:
-              de: Sie wuchs mehrfach.
-              en: It grew several times.
-          - text:
-              de: Die Sowjetunion hatte sie 2004 neu gegründet.
-              en: The Soviet Union had founded them anew in 2004.
-            correct: false
-            info:
-              de: Die Sowjetunion gab es seit 1991 nicht mehr.
-              en: The Soviet Union had not existed since 1991.
+              de: Die Gemeinschaft wuchs schon 1973, 1981 und 1986. Das Euro-Bargeld kam erst 2002.
+              en: The community had already grown in 1973, 1981 and 1986. Euro cash came only in 2002.
         explanation:
           de: Der Kalte Krieg teilte Europa. Die Erweiterung nach Osten war erst nach seinem Ende möglich.
           en: The Cold War divided Europe. The enlargement to the east was only possible after it ended.
       - type: true-false
         id: gruender-uk
         text:
-          de: Das Vereinigte Königreich gehörte zu den sechs Gründern der Montanunion.
-          en: The United Kingdom was one of the six founders of the Coal and Steel Community.
+          de: Die Schuman-Erklärung von 1950 gründete die Montanunion.
+          en: The Schuman Declaration of 1950 founded the Coal and Steel Community.
         answer: false
         explanation:
-          de: Es trat erst 1973 der Europäischen Gemeinschaft bei und verließ die EU 2020.
-          en: It only joined the European Community in 1973 and left the EU in 2020.
+          de: Schuman machte 1950 den Vorschlag. Gegründet wurde die Montanunion erst 1951, als sechs Staaten den Vertrag unterzeichneten. Eine Erklärung ist eine Absicht, ein Vertrag bindet die Staaten.
+          en: Schuman made the proposal in 1950. The Coal and Steel Community was founded only in 1951, when six states signed the treaty. A declaration is an intention, a treaty binds the states.

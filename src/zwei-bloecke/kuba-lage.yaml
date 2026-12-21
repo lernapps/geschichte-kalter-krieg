@@ -18,11 +18,11 @@ blocks:
           de: |
             Auf dieser Seite lernst du, warum es 1962 zur **Kubakrise** kam. Auf der nächsten Seite entscheidest du Schritt für Schritt, so wie die Politiker damals.
 
-            1959 stürzte Fidel Castro auf Kuba die Regierung. Er verbündete sich mit der Sowjetunion. 1961 scheiterte die Landung von Exilkubanern in der Schweinebucht, die die USA unterstützt hatten. Kuba fürchtete einen neuen Angriff.
+            1959 stürzte Fidel Castro auf Kuba die Regierung. Er verbündete sich mit der Sowjetunion. 1961 landeten Exilkubaner, also aus Kuba geflohene Kubaner, in der Schweinebucht an Kubas Küste. Die USA hatten sie unterstützt. Die Landung scheiterte. Kuba fürchtete einen neuen Angriff.
           en: |
             On this page you learn why the **Cuban Missile Crisis** came about in 1962. On the next page you decide step by step like the politicians.
 
-            In 1959 Fidel Castro overthrew the government of Cuba. He allied himself with the Soviet Union. In 1961 a landing by Cuban exiles in the Bay of Pigs, which the USA had supported, failed. Cuba feared a new attack.
+            In 1959 Fidel Castro overthrew the government of Cuba. He allied himself with the Soviet Union. In 1961 Cuban exiles, Cubans who had fled the country, landed in the Bay of Pigs on Cuba's coast. The USA had supported them. The landing failed. Cuba feared a new attack.
       - type: definition
         term:
           de: Kubakrise
@@ -38,8 +38,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Die **Karte** zeigt, wer wo stand. Die USA hatten schon Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Die Sowjetunion beschloss im Mai 1962, selbst Raketen auf Kuba aufzustellen. Ab Juli kamen sie. Beim Knopf „Reichweite“ siehst du die **Reichweite**: rund 2000 Kilometer. Der Kreis ist eine grobe Darstellung."
-          en: "The **map** shows who stood where. The USA had already put missiles in Turkey and Italy, close to the Soviet Union. In May 1962 the Soviet Union decided to put missiles on Cuba itself. They arrived from July. With the button “Range” you see the **range**: about 2,000 kilometres. The circle is a rough representation."
+          de: "Die **Karte** zeigt, wer wo stand. Die USA hatten schon Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Die Sowjetunion beschloss im Mai 1962, selbst Raketen auf Kuba aufzustellen. Ab Juli kamen sie. Die USA hatten damals mehr Atomraketen mit großer Reichweite als die Sowjetunion. Beide bauten immer mehr Atomwaffen, ein Wettlauf. Beim Knopf „Reichweite“ siehst du, wie weit die Raketen auf Kuba fliegen konnten: rund 2000 Kilometer. Der Kreis ist eine grobe Darstellung."
+          en: "The **map** shows who stood where. The USA had already put missiles in Turkey and Italy, close to the Soviet Union. In May 1962 the Soviet Union decided to put missiles on Cuba itself. They arrived from July. The USA then had more nuclear missiles with a long range than the Soviet Union. Both kept building more nuclear weapons, a race. With the button “Range” you see how far the missiles on Cuba could fly: about 2,000 kilometres. The circle is a rough representation."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -84,8 +84,8 @@ blocks:
                 - washington
                 - havanna
               satz:
-                de: Die Mittelstreckenraketen auf Kuba reichen rund 2000 Kilometer. Washington liegt in dieser Reichweite.
-                en: The medium-range missiles on Cuba reach about 2,000 kilometres. Washington lies within this range.
+                de: Die Raketen auf Kuba reichen rund 2000 Kilometer weit. Washington liegt in dieser Reichweite.
+                en: The missiles on Cuba reach about 2,000 kilometres. Washington lies within this range.
               ausschnitt:
                 west: -110
                 ost: -55
@@ -116,7 +116,7 @@ blocks:
               en: World map.
         nojs:
           de: Karte der Karibik und der USA. Kuba liegt in Orange vor der Südküste der USA in Blau. Im zweiten Stand zeigt ein Kreis in Blaugrün die Reichweite der Raketen auf Kuba von rund 2000 Kilometern, darin Washington.
-          en: Map of the Caribbean and the USA. Cuba lies in orange off the south coast of the USA in blue. In the second state a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres, with Washington inside.
+          en: Map of the Caribbean and the USA. Cuba lies in orange off the south coast of the USA in blue. With the button “Range” a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres, with Washington inside.
       - type: table
         caption:
           de: Entfernung von Havanna in Kilometern (gerundet)
@@ -151,9 +151,10 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Am 14. Oktober 1962 machte ein US-Flugzeug vom Typ U-2 Fotos auf Kuba:"
-          en: "On 14 October 1962 a US U-2 aircraft took photos over Cuba:"
-      - type: figure
+          de: "Am 14. Oktober 1962 machte ein US-Aufklärungsflugzeug vom Typ U-2 Fotos auf Kuba. Ein Aufklärungsflugzeug fliegt sehr hoch und fotografiert, was der Gegner tut:"
+          en: "On 14 October 1962 a US reconnaissance plane of the type U-2 took photos over Cuba. A reconnaissance plane flies very high and photographs what the enemy is doing:"
+      - &u2
+        type: figure
         image: images/u2-san-cristobal-1962.jpg
         alt:
           de: Schwarzweißes Luftbild eines bewaldeten Hangs mit weißen Beschriftungen, die Anhänger für acht Raketen, Gerät und Zelte markieren.
@@ -183,16 +184,16 @@ blocks:
               en: An aerial photo with labels
           - - de: Wer?
               en: Who?
-            - de: US-Luftwaffe und Pentagon
-              en: US Air Force and Pentagon
+            - de: US-Luftwaffe und Pentagon (das US-Verteidigungsministerium)
+              en: US Air Force and Pentagon (the US defence ministry)
           - - de: Wann?
               en: When?
             - de: Aufgenommen am 14. Oktober 1962
               en: Taken on 14 October 1962
           - - de: Für wen?
               en: For whom?
-            - de: Für Kennedys Berater, später für die Öffentlichkeit und die UNO
-              en: For Kennedy's advisers, later for the public and the UN
+            - de: Für Kennedys Berater, später für die Öffentlichkeit und die UNO (die Vereinten Nationen)
+              en: For Kennedy's advisers, later for the public and the UN (the United Nations)
           - - de: Warum?
               en: Why?
             - de: Die USA wollten beweisen, dass die Sowjetunion Raketen auf Kuba aufstellte
@@ -203,9 +204,10 @@ blocks:
               en: "Relic: the photo itself survives. The labels are the interpretation of the US government."
       - type: text
         text:
-          de: Am 22. Oktober 1962 sprach Präsident Kennedy im Fernsehen zu den Amerikanern. Die Sowjetunion hatte die Raketen heimlich aufgestellt. Sie sagte öffentlich, ihre Waffen auf Kuba dienten nur der Verteidigung Kubas.
-          en: On 22 October 1962 President Kennedy spoke to Americans on television. The Soviet Union had set up the missiles in secret. It said publicly that its weapons on Cuba served only to defend Cuba.
-      - type: quote
+          de: Ab dem 16. Oktober berieten Kennedys Berater im Geheimen. Am 22. Oktober 1962 sprach Präsident Kennedy im Fernsehen zu den Amerikanern. Die Sowjetunion hatte die Raketen heimlich aufgestellt. Sie sagte öffentlich, ihre Waffen auf Kuba dienten nur der Verteidigung Kubas. Kennedy sprach von der „westlichen Hemisphäre“, also von Nord- und Südamerika, und von „Vergeltung“, einem Gegenschlag. Man nennt es Abschreckung, wenn jemand so hart droht, dass der andere nicht angreift.
+          en: From 16 October Kennedy's advisers met in secret. On 22 October 1962 President Kennedy spoke to Americans on television. The Soviet Union had set up the missiles in secret. It said publicly that its weapons on Cuba served only to defend Cuba. Kennedy spoke of the “Western Hemisphere”, meaning North and South America, and of “retaliation”, a strike in return. It is called deterrence when someone threatens so hard that the other side does not attack.
+      - &kennedy
+        type: quote
         text:
           de: „Es wird die Politik dieser Nation sein, jede Atomrakete, die von Kuba aus gegen irgendein Land der westlichen Hemisphäre abgefeuert wird, als Angriff der Sowjetunion zu werten. Er erfordert die volle Vergeltung gegen die Sowjetunion.“
           en: “It shall be the policy of this Nation to regard any nuclear missile launched from Cuba against any nation in the Western Hemisphere as an attack by the Soviet Union on the United States, requiring a full retaliatory response upon the Soviet Union.”
@@ -232,151 +234,140 @@ blocks:
           en: Which reasons do experts give for the Soviet Union putting missiles on Cuba?
         options:
           - text:
-              de: Sie wollte Kuba vor einem weiteren Angriff der USA schützen.
-              en: It wanted to protect Cuba from another US attack.
+              de: Sie wollte Kuba in die Sowjetunion eingliedern und zu einer Teilrepublik machen.
+              en: It wanted to merge Cuba into the Soviet Union as one of its republics.
+            correct: false
+            info:
+              de: Kuba blieb ein eigener Staat und ein Verbündeter.
+              en: Cuba stayed a state of its own and an ally.
+          - text:
+              de: Sie wollte Kuba nach der gescheiterten Landung vor einem neuen Angriff schützen.
+              en: It wanted to protect Cuba from a new attack after the failed landing.
             correct: true
             info:
               de: Nach der Schweinebucht fürchtete Kuba eine Invasion.
               en: After the Bay of Pigs, Cuba feared an invasion.
           - text:
-              de: Sie wollte einen Ausgleich für die US-Raketen in der Türkei und in Italien schaffen.
-              en: It wanted to balance the US missiles in Turkey and Italy.
+              de: Sie wollte die US-Raketen nahe der eigenen Grenze mit eigenen Raketen ausgleichen.
+              en: It wanted to balance the US missiles near its own border with missiles of its own.
             correct: true
             info:
               de: Die Türkei grenzte direkt an die Sowjetunion.
               en: Turkey bordered the Soviet Union directly.
           - text:
-              de: Sie wollte im Atomwettlauf näher an die USA heranrücken.
-              en: It wanted to catch up with the USA in the nuclear arms race.
-            correct: true
-            info:
-              de: Die USA hatten damals mehr Atomraketen mit großer Reichweite.
-              en: The USA then had more long-range nuclear missiles.
-          - text:
-              de: Sie wollte Kuba an die Sowjetunion anschließen.
-              en: It wanted to make Cuba part of the Soviet Union.
-            correct: false
-            info:
-              de: Kuba blieb ein eigener Staat und Verbündeter.
-              en: Cuba stayed a state of its own and an ally.
-          - text:
-              de: Sie wollte den Warschauer Pakt nach Amerika erweitern.
-              en: It wanted to extend the Warsaw Pact to America.
+              de: Sie wollte Kuba zum Mitglied des Warschauer Pakts machen und dort Truppen aufbauen.
+              en: It wanted to make Cuba a member of the Warsaw Pact and build up troops there.
             correct: false
             info:
               de: Kuba trat dem Warschauer Pakt nie bei.
               en: Cuba never joined the Warsaw Pact.
+          - text:
+              de: Sie wollte beim Wettlauf der Atomwaffen aufholen, weil die USA vorn lagen.
+              en: It wanted to catch up in the race for nuclear weapons because the USA was ahead.
+            correct: true
+            info:
+              de: Die USA hatten damals mehr Atomraketen mit großer Reichweite.
+              en: The USA then had more long-range nuclear missiles.
         explanation:
           de: "Mehrere Motive wirkten zusammen: Schutz für Kuba, ein Gegengewicht zu den US-Raketen und mehr Gewicht im Atomwettlauf. Nicht alle Forschenden gewichten sie gleich."
           en: "Several motives worked together: protection for Cuba, a counterweight to the US missiles and more weight in the nuclear arms race. Not all researchers weigh them the same."
-      - type: multiple-choice
+      - type: number
         id: reichweite
         text:
-          de: "Die Raketen auf Kuba reichten rund 2000 Kilometer. Welche Städte lagen innerhalb der Reichweite? Die Entfernungen von Havanna: Miami rund 375 km, Washington rund 1800 km, Chicago rund 2150 km, Los Angeles rund 3700 km."
-          en: "The missiles on Cuba reached about 2,000 kilometres. Which cities lay within range? Distances from Havana: Miami about 375 km, Washington about 1,800 km, Chicago about 2,150 km, Los Angeles about 3,700 km."
-        options:
-          - text:
-              de: Miami
-              en: Miami
-            correct: true
-            info:
-              de: Nur rund 375 Kilometer entfernt.
-              en: Only about 375 kilometres away.
-          - text:
-              de: Washington
-              en: Washington
-            correct: true
-            info:
-              de: "Rund 1800 Kilometer: In Reichweite. Darum sah die US-Regierung die Hauptstadt bedroht."
-              en: "About 1,800 kilometres: in range. So the US government saw its capital threatened."
-          - text:
-              de: Chicago
-              en: Chicago
-            correct: false
-            info:
-              de: Mit rund 2150 Kilometern knapp außerhalb.
-              en: Just outside, at about 2,150 kilometres.
-          - text:
-              de: Los Angeles
-              en: Los Angeles
-            correct: false
-            info:
-              de: Mit rund 3700 Kilometern weit außerhalb.
-              en: Far outside, at about 3,700 kilometres.
+          de: "Die Raketen auf Kuba reichten rund 2000 Kilometer weit. Chicago liegt rund 2150 Kilometer von Havanna entfernt. Um wie viele Kilometer lag Chicago außerhalb der Reichweite? Bis 25 Kilometer daneben zählt noch als richtig."
+          en: "The missiles on Cuba reached about 2,000 kilometres. Chicago lies about 2,150 kilometres from Havana. By how many kilometres was Chicago outside the range? Up to 25 kilometres off still counts as right."
+        answer: 150
+        tolerance: 25
+        unit:
+          de: Kilometer
+          en: kilometres
+        mistakes:
+          - answer: 2150
+            message:
+              de: Das ist die Entfernung von Havanna. Gefragt ist, wie weit Chicago über die Reichweite hinaus liegt.
+              en: That is the distance from Havana. The question asks how far Chicago lies beyond the range.
+          - answer: 4150
+            message:
+              de: Die Reichweite wird von der Entfernung abgezogen, nicht dazugezählt.
+              en: The range is taken away from the distance, not added to it.
         explanation:
-          de: Mit rund 2000 Kilometern Reichweite lagen Miami und Washington im Bereich der Raketen. Spätere Raketen mit größerer Reichweite hätten weitere Städte erreicht.
-          en: With a range of about 2,000 kilometres, Miami and Washington were within the missiles' reach. Later missiles with a longer range could have reached more cities.
+          de: 2150 minus 2000 sind 150 Kilometer. Chicago lag knapp außerhalb, Washington mit rund 1800 Kilometern noch darin. Spätere Raketen mit größerer Reichweite hätten weitere Städte erreicht.
+          en: 2,150 minus 2,000 is 150 kilometres. Chicago lay just outside, Washington at about 1,800 kilometres still inside. Later missiles with a longer range could have reached more cities.
       - type: single-choice
         id: foto-quelle
         text:
-          de: Das U-2-Foto trägt Beschriftungen der US-Regierung. Was folgt daraus für die Quelle?
-          en: The U-2 photo carries labels by the US government. What follows for the source?
+          de: Das Foto trägt Beschriftungen der US-Regierung. Was folgt daraus für den Wert der Quelle?
+          en: The photo carries labels by the US government. What follows for the value of the source?
+        material:
+          - *u2
         options:
           - text:
-              de: Das Bild ist ein Überrest, die Beschriftungen sind aber eine Deutung der US-Regierung.
-              en: The image is a relic, but the labels are an interpretation by the US government.
+              de: Das Bild stammt aus der Zeit, die Beschriftung ist die Deutung der US-Regierung.
+              en: The image dates from the time, the labelling is the US government's interpretation.
             correct: true
             info:
               de: Das Foto zeigt Gelände. Dass es Raketenanhänger sind, sagt die Beschriftung.
               en: The photo shows terrain. That they are missile trailers is what the labelling says.
           - text:
-              de: Das Foto ist wertlos, weil es von den USA kommt.
-              en: The photo is worthless because it comes from the USA.
+              de: Das Foto ist wertlos, weil die US-Regierung es für ihre Zwecke beschriftet hat.
+              en: The photo is worthless because the US government labelled it for its own purposes.
             correct: false
             info:
-              de: Eine Quelle ist nicht wertlos, weil sie eine Absicht hat. Man muss die Absicht beachten.
-              en: A source is not worthless because it has a purpose. You must consider the purpose.
+              de: Eine Quelle mit Absicht ist nicht wertlos. Man muss die Absicht beachten.
+              en: A source with a purpose is not worthless. You must consider the purpose.
           - text:
-              de: Das Foto zeigt, was die Sowjetunion plante.
-              en: The photo shows what the Soviet Union planned.
+              de: Das Foto zeigt, was die Sowjetunion mit den Raketen später vorhatte.
+              en: The photo shows what the Soviet Union later planned to do with the missiles.
             correct: false
             info:
-              de: Es zeigt Anlagen auf Kuba, nicht Pläne.
-              en: It shows sites on Cuba, not plans.
+              de: Es zeigt Anlagen auf Kuba, aber keine Pläne.
+              en: It shows sites on Cuba, but no plans.
           - text:
-              de: Das Foto ist eine Darstellung, die später entstand.
-              en: The photo is a representation made later.
+              de: Das Foto entstand erst später und stellt die Krise im Nachhinein dar.
+              en: The photo was made later and shows the crisis in hindsight.
             correct: false
             info:
               de: Es entstand am 14. Oktober 1962 selbst, es ist keine spätere Darstellung.
-              en: It was made on 14 October 1962 itself, it is not a later representation.
+              en: It was made on 14 October 1962 itself, it is not a later account.
         explanation:
           de: Eine Quelle wie dieses Foto prüft man auf Herkunft und Absicht. Hier ist das Bild belegt, die Deutung kommt von einer Seite.
           en: You check a source like this photo for origin and purpose. Here the image is evidence, the interpretation comes from one side.
       - type: single-choice
         id: kennedy-satz
         text:
-          de: "Kennedy sagt am 22. Oktober 1962: Jede Rakete von Kuba gilt als Angriff der Sowjetunion. Was will er damit erreichen?"
-          en: Kennedy says on 22 October 1962 that any missile from Cuba counts as an attack by the Soviet Union. What does he want to achieve?
+          de: Kennedy sagt am 22. Oktober 1962 im Fernsehen, wie die USA auf Raketen von Kuba aus antworten würden. Was will er damit erreichen?
+          en: On 22 October 1962 Kennedy says on television how the USA would answer missiles fired from Cuba. What does he want to achieve?
+        material:
+          - *kennedy
         options:
           - text:
-              de: Er will der Sowjetunion zeigen, dass ein Angriff von Kuba aus den Gegenschlag auf die Sowjetunion selbst auslöst.
-              en: He wants to show the Soviet Union that an attack from Cuba triggers retaliation against the Soviet Union itself.
+              de: Kuba soll erfahren, dass die USA ihm demnächst den Krieg erklären.
+              en: Cuba is to learn that the USA will soon declare war on it.
+            correct: false
+            info:
+              de: Der Satz droht der Sowjetunion. Eine Kriegserklärung an Kuba steht nicht darin.
+              en: The sentence threatens the Soviet Union. It contains no declaration of war on Cuba.
+          - text:
+              de: Chruschtschow soll zu einem Treffen mit Kennedy eingeladen werden.
+              en: Khrushchev is to be invited to a meeting with Kennedy.
+            correct: false
+            info:
+              de: Von einem Treffen steht nichts im Satz.
+              en: Nothing about a meeting is in the sentence.
+          - text:
+              de: Die NATO-Staaten sollen sich auf einen Angriff auf Kuba vorbereiten.
+              en: The NATO states are to prepare for an attack on Cuba.
+            correct: false
+            info:
+              de: Der Satz richtet sich an die Sowjetunion, nicht an die Verbündeten.
+              en: The sentence is addressed to the Soviet Union, not to the allies.
+          - text:
+              de: Moskau soll fürchten, dass ein Schuss von Kuba aus die Sowjetunion selbst treffen würde.
+              en: Moscow is to fear that a shot from Cuba would hit the Soviet Union itself.
             correct: true
             info:
-              de: "Das nennt man Abschreckung: Beide Seiten drohen mit der Vergeltung."
-              en: "This is called deterrence: both sides threaten retaliation."
-          - text:
-              de: Er will Kuba den Krieg erklären.
-              en: He wants to declare war on Cuba.
-            correct: false
-            info:
-              de: Er kündigte eine Seesperre an, keine Kriegserklärung.
-              en: He announced a naval blockade, not a declaration of war.
-          - text:
-              de: Er will mit Chruschtschow ein Treffen vereinbaren.
-              en: He wants to arrange a meeting with Khrushchev.
-            correct: false
-            info:
-              de: Davon steht nichts im Satz.
-              en: Nothing of this is in the sentence.
-          - text:
-              de: Er will die NATO um Hilfe bitten.
-              en: He wants to ask NATO for help.
-            correct: false
-            info:
-              de: Der Satz richtet sich an die Sowjetunion.
-              en: The sentence is addressed to the Soviet Union.
+              de: "Das ist Abschreckung: Die Drohung soll den Angriff verhindern."
+              en: "That is deterrence: the threat is meant to prevent the attack."
         explanation:
           de: Der Satz ist eine Drohung und ein Signal. Kennedy erklärte, dass er keine Rakete von Kuba dulden werde.
           en: The sentence is a threat and a signal. Kennedy declared that he would tolerate no missile from Cuba.

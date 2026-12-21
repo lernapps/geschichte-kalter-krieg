@@ -79,44 +79,44 @@ blocks:
       de: |
         Kannst du das schon? Dieses Kapitel baut darauf auf.
 
-        **Entstehung des Kalten Krieges:** Ich kann erklären, wie nach 1945 der Kalte Krieg zwischen den USA und der Sowjetunion entstand und die Welt in zwei Blöcke teilte. Kurz: Die USA und die Sowjetunion hatten gemeinsam gegen NS-Deutschland gekämpft. Danach stritten sie über die Zukunft Europas. Die USA wollten freie Wahlen und Marktwirtschaft. Die Sowjetunion wollte Nachbarstaaten mit kommunistischen Regierungen.
+        **Entstehung des Kalten Krieges:** Ich kann erklären, wie nach 1945 der Kalte Krieg zwischen den USA und der Sowjetunion entstand und die Welt in zwei Blöcke teilte. Kurz: Die USA und die Sowjetunion hatten gemeinsam gegen NS-Deutschland, das Deutschland unter Hitler, gekämpft. Danach stritten sie über die Zukunft Europas. Die USA wollten freie Wahlen und Marktwirtschaft, also Handel ohne Lenkung durch den Staat. Die Sowjetunion wollte Nachbarstaaten mit kommunistischen Regierungen.
 
-        **Doppelte Staatsgründung 1949:** Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam, der Bundesrepublik und der DDR. Kurz: Deutschland war in vier Besatzungszonen geteilt. Aus den drei Westzonen wurde im Mai 1949 die Bundesrepublik. Aus der sowjetischen Zone wurde im Oktober 1949 die DDR.
+        **Doppelte Staatsgründung 1949:** Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam, der Bundesrepublik und der DDR. Kurz: Deutschland war in vier Besatzungszonen geteilt, Gebiete, die die Siegermächte verwalteten. Aus den drei Westzonen wurde im Mai 1949 die Bundesrepublik. Aus der sowjetischen Zone wurde im Oktober 1949 die DDR.
       en: |
         Can you do this already? This chapter builds on it.
 
-        **Origins of the Cold War:** I can explain how the Cold War between the USA and the Soviet Union began after 1945 and split the world into two blocs. In short: the USA and the Soviet Union had fought together against Nazi Germany. Afterwards they argued about the future of Europe. The USA wanted free elections and a market economy. The Soviet Union wanted neighbouring states with communist governments.
+        **Origins of the Cold War:** I can explain how the Cold War between the USA and the Soviet Union began after 1945 and split the world into two blocs. In short: the USA and the Soviet Union had fought together against Nazi Germany, Germany under Hitler. Afterwards they argued about the future of Europe. The USA wanted free elections and a market economy, meaning trade without state control. The Soviet Union wanted neighbouring states with communist governments.
 
-        **Two German states in 1949:** I can explain how two German states, the Federal Republic and the GDR, were founded in 1949. In short: Germany was divided into four occupation zones. The three western zones became the Federal Republic in May 1949. The Soviet zone became the GDR in October 1949.
+        **Two German states in 1949:** I can explain how two German states, the Federal Republic and the GDR, were founded in 1949. In short: Germany was divided into four occupation zones, areas run by the victorious powers. The three western zones became the Federal Republic in May 1949. The Soviet zone became the GDR in October 1949.
   - type: self-test
     question:
       de: Was geschah 1949 in Deutschland?
       en: What happened in Germany in 1949?
     options:
       - text:
-          de: Aus vier Besatzungszonen wurden zwei Staaten.
-          en: Four occupation zones became two states.
+          de: Deutschland wurde wieder ein einziger Staat, den die vier Siegermächte gemeinsam lenkten.
+          en: Germany became a single state again, run jointly by the four victorious powers.
+        correct: false
+        info:
+          de: Die Einheit kam erst 1990. 1949 entstanden zwei Staaten.
+          en: Unity only came in 1990. In 1949 two states were founded.
+      - text:
+          de: Die westlichen Siegermächte gaben ihre Zonen auf, die Sowjetunion regierte ganz Deutschland.
+          en: The western victors gave up their zones and the Soviet Union ruled the whole of Germany.
+        correct: false
+        info:
+          de: Die Westzonen wurden zur Bundesrepublik, einem eigenen Staat.
+          en: The western zones became the Federal Republic, a state of its own.
+      - text:
+          de: Aus den Besatzungszonen der Siegermächte entstanden zwei Staaten, im Westen und im Osten.
+          en: Two states arose from the occupation zones of the victors, one in the west and one in the east.
         correct: true
         info:
           de: "Ja: Bundesrepublik im Westen, DDR im Osten."
           en: "Yes: the Federal Republic in the west, the GDR in the east."
-      - text:
-          de: Deutschland wurde wieder ein Staat.
-          en: Germany became one state again.
-        correct: false
-        info:
-          de: Das geschah erst 1990.
-          en: That only happened in 1990.
-      - text:
-          de: Die Siegermächte gaben Deutschland an Polen.
-          en: The victors gave Germany to Poland.
-        correct: false
-        info:
-          de: Nur die Ostgebiete kamen 1945 unter polnische Verwaltung.
-          en: Only the eastern territories came under Polish administration in 1945.
     right:
       de: Gut. Du kannst weitermachen.
       en: Good. You can go on.
     wrong:
-      de: Lies oben noch einmal nach. Dann geht es weiter.
-      en: Read the text above once more. Then go on.
+      de: Lies den Text zur Wiederholung noch einmal. Dann geht es weiter.
+      en: Read the recap text once more. Then go on.

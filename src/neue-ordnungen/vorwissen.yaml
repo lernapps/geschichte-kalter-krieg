@@ -83,44 +83,44 @@ blocks:
       de: |
         Kannst du das schon? Dieses Kapitel baut darauf auf.
 
-        **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete. Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens. Die Menschen dort hatten wenig Rechte. Rohstoffe und Gewinne gingen nach Europa.
+        **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete. Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens. Die Menschen dort hatten wenig Rechte. Rohstoffe (Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden) und Gewinne gingen nach Europa.
 
-        **Entstehung des Welthandels:** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden. Kurz: Schiffe brachten Waren, Pflanzen und Menschen über die Meere. Daraus wuchs ein Handel, der Kontinente verband.
+        **Entstehung des Welthandels (Handel zwischen den Erdteilen):** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden. Kurz: Schiffe brachten Waren, Pflanzen und Menschen über die Meere. Daraus wuchs ein Handel, der Kontinente verband.
       en: |
         Can you do this already? This chapter builds on it.
 
-        **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies. In short: European states ruled large parts of Africa and Asia. The people there had few rights. Raw materials and profits went to Europe.
+        **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies. In short: European states ruled large parts of Africa and Asia. The people there had few rights. Raw materials (substances such as cotton or ore from which goods are made) and profits went to Europe.
 
-        **Emergence of global trade:** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely. In short: ships carried goods, plants and people across the seas. From this grew a trade that connected continents.
+        **Emergence of global trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely. In short: ships carried goods, plants and people across the seas. From this grew a trade that connected continents.
   - type: self-test
     question:
-      de: Wohin gingen in den Kolonien die Gewinne meist?
-      en: Where did the profits from the colonies mostly go?
+      de: Wem nutzte die Kolonialherrschaft vor allem wirtschaftlich?
+      en: Who mainly gained economically from colonial rule?
     options:
       - text:
-          de: Nach Europa, in die Kolonialmächte.
-          en: To Europe, to the colonial powers.
+          de: Den Händlern und Herrschern in den Kolonien.
+          en: The traders and rulers in the colonies.
+        correct: false
+        info:
+          de: Einige Einheimische verdienten mit, aber die großen Gewinne gingen woandershin.
+          en: Some locals earned a little, but the large profits went elsewhere.
+      - text:
+          de: Den Firmen und dem Staat der Kolonialmacht.
+          en: The firms and the state of the colonial power.
         correct: true
         info:
-          de: Ja, darum gab es später Streit um die Folgen.
-          en: Yes, so there was later dispute about the consequences.
+          de: Rohstoffe und Gewinne gingen in das Land, das die Kolonie beherrschte.
+          en: Raw materials and profits went to the country that ruled the colony.
       - text:
-          de: Zu den Menschen in den Kolonien.
-          en: To the people in the colonies.
+          de: Den Menschen in den Kolonien, über Straßen und Schulen.
+          en: The people in the colonies, through roads and schools.
         correct: false
         info:
-          de: Sie hatten wenig davon.
-          en: They had little of it.
-      - text:
-          de: In die USA und die Sowjetunion.
-          en: To the USA and the Soviet Union.
-        correct: false
-        info:
-          de: Das war die Zeit nach 1945, nicht die Kolonialzeit.
-          en: That was the time after 1945, not the colonial era.
+          de: Straßen und Bahnen dienten meist dem Abtransport der Waren. Die Menschen vor Ort hatten wenig davon.
+          en: Roads and railways mostly served to carry goods away. The people there gained little.
     right:
       de: Gut. Du kannst weitermachen.
       en: Good. You can go on.
     wrong:
-      de: Lies oben noch einmal nach. Dann geht es weiter.
-      en: Read the text above once more. Then go on.
+      de: Lies den Text zur Kolonialherrschaft noch einmal. Dann geht es weiter.
+      en: Read the text on colonial rule once more. Then go on.

@@ -29,8 +29,8 @@ blocks:
           de: Lieferkette
           en: Supply chain
         explanation:
-          de: Der Weg einer Ware von den Rohstoffen über viele Fabriken bis zum Laden, oft durch mehrere Länder.
-          en: The route of a good from raw materials through many factories to the shop, often through several countries.
+          de: Der Weg einer Ware von den Rohstoffen (zum Beispiel Baumwolle) über viele Fabriken bis zum Laden, oft durch mehrere Länder.
+          en: The route of a good from raw materials (for example cotton) through many factories to the shop, often through several countries.
   - type: section
     id: karte
     title:
@@ -176,12 +176,28 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de: "**Containerschiffe:** Seit 1956 fahren Waren in Containern. Das machte den Transport billig. **China** öffnete sich ab 1978 dem Welthandel. Nach 1989 und 1991 brach der Ostblock zusammen: Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen. 1995 entstand die **Welthandelsorganisation**, die Regeln für den Handel setzt. Telefon und Internet verbinden Fabriken und Käufer in Sekunden."
-          en: "**Container ships:** Since 1956 goods travel in containers. That made transport cheap. **China** opened to world trade from 1978. After 1989 and 1991 the Eastern bloc collapsed: many states of Eastern Europe and Asia now traded with the West. In 1995 the **World Trade Organization** was founded, which sets rules for trade. Telephone and internet link factories and buyers in seconds."
+          de: |
+            **Containerschiffe:** Seit 1956 fahren Waren in Containern. Das machte den Transport billig. Telefon und Internet verbinden Fabriken und Käufer in Sekunden.
+
+            **Politik:** **China** öffnete sich ab 1978 dem **Welthandel**, dem Austausch von Waren zwischen den Ländern der Welt. Nach 1989 und 1991 brach der **Ostblock** zusammen, die Staaten unter sowjetischem Einfluss. Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen.
+
+            1995 entstand die **Welthandelsorganisation**. Sie setzt Regeln für den Handel, zum Beispiel für **Zölle**, also Abgaben auf eingeführte Waren.
+          en: |
+            **Container ships:** Since 1956 goods travel in containers. That made transport cheap. Telephone and internet link factories and buyers in seconds.
+
+            **Politics:** **China** opened to **world trade**, the exchange of goods between the countries of the world, from 1978. After 1989 and 1991 the **Eastern bloc** collapsed, the states under Soviet influence. Many states of Eastern Europe and Asia now traded with the West.
+
+            In 1995 the **World Trade Organization** was founded. It sets rules for trade, for example for **tariffs**, that is charges on imported goods.
       - type: text
         text:
-          de: "**Folgen:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Aber viele Menschen arbeiten unter schlechten Bedingungen. 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, nach offiziellen Angaben 1134 Menschen starben. Die Welt wurde auch verletzlicher: Fällt ein Glied der Kette aus, fehlen Waren überall."
-          en: "**Consequences:** Clothing gets cheaper and jobs arise in Asia. But many people work in bad conditions. In 2013 the factory building Rana Plaza collapsed in Bangladesh and 1,134 people died according to official figures. The world also became more vulnerable: if one link in the chain fails, goods are missing everywhere."
+          de: |
+            **Folgen:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Aber viele Menschen arbeiten unter schlechten Bedingungen. 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, nach offiziellen Angaben starben 1134 Menschen. Danach wurden **Lieferkettengesetze** diskutiert: Gesetze, die Firmen verpflichten, auf die Arbeitsbedingungen in ihrer Lieferkette zu achten.
+
+            Ein niedriger Preis ist ein Hinweis auf niedrige Kosten, aber kein Beweis für schlechte Arbeitsbedingungen. Die Welt wurde auch verletzlicher: Fällt ein Glied der Kette aus, fehlen Waren überall.
+          en: |
+            **Consequences:** Clothing gets cheaper and jobs arise in Asia. But many people work in bad conditions. In 2013 the factory building Rana Plaza collapsed in Bangladesh and 1,134 people died according to official figures. Afterwards **supply-chain laws** were discussed: laws that oblige firms to look after working conditions in their supply chain.
+
+            A low price is a hint of low costs, but not proof of bad working conditions. The world also became more vulnerable: if one link in the chain fails, goods are missing everywhere.
   - type: section
     id: uebung
     title:
@@ -195,43 +211,36 @@ blocks:
           en: Which developments linked the world economy more closely after 1945?
         options:
           - text:
-              de: Containerschiffe machten den Warentransport billig.
-              en: Container ships made transporting goods cheap.
-            correct: true
-            info:
-              de: Seit 1956 fahren Waren in Containern.
-              en: Since 1956 goods travel in containers.
-          - text:
-              de: Der Ostblock brach zusammen, und neue Märkte öffneten sich.
-              en: The Eastern bloc collapsed and new markets opened.
-            correct: true
-            info:
-              de: Das geschah nach 1989 und 1991.
-              en: This happened after 1989 and 1991.
-          - text:
-              de: Telefon und Internet verbanden Fabriken und Käufer.
-              en: Telephone and internet linked factories and buyers.
-            correct: true
-            info:
-              de: So lassen sich Aufträge in Sekunden vergeben.
-              en: Orders can be placed in seconds.
-          - text:
-              de: Alle Zölle auf der Welt wurden abgeschafft.
-              en: All tariffs in the world were abolished.
+              de: Die UNO legte 1995 die Regeln für den Welthandel fest.
+              en: The UN set the rules for world trade in 1995.
             correct: false
             info:
-              de: Zölle sanken oft, bestehen aber bis heute.
-              en: Tariffs often fell, but still exist today.
+              de: Die Regeln für den Handel setzt die Welthandelsorganisation, die 1995 gegründet wurde. Sie ist eine eigene Organisation.
+              en: The rules for trade are set by the World Trade Organization, founded in 1995. It is an organisation of its own.
           - text:
-              de: Die NATO regelte den Welthandel.
-              en: NATO regulated world trade.
+              de: Containerschiffe machten den Transport von Waren billiger.
+              en: Container ships made the transport of goods cheaper.
+            correct: true
+            info:
+              de: Seit 1956 fahren Waren in Containern, die sich schnell und billig umladen lassen.
+              en: Since 1956 goods travel in containers, which can be reloaded quickly and cheaply.
+          - text:
+              de: Die Zölle zwischen den Staaten wurden bis 1990 abgeschafft.
+              en: The tariffs between states were abolished by 1990.
             correct: false
             info:
-              de: Die NATO ist ein Militärbündnis. Handelsregeln setzt die Welthandelsorganisation.
-              en: NATO is a military alliance. Trade rules are set by the World Trade Organization.
+              de: Zölle sanken oft, bestehen aber bis heute. Die Welthandelsorganisation regelt ihre Höhe.
+              en: Tariffs often fell, but still exist today. The World Trade Organization regulates their level.
+          - text:
+              de: Der Zusammenbruch des Ostblocks öffnete neue Märkte für den Handel.
+              en: The collapse of the Eastern bloc opened new markets for trade.
+            correct: true
+            info:
+              de: Nach 1989 und 1991 handelten viele Staaten Osteuropas und Asiens mit dem Westen.
+              en: After 1989 and 1991 many states of Eastern Europe and Asia traded with the West.
         explanation:
-          de: "Globalisierung hat technische und politische Ursachen: billiger Transport, schnelle Nachrichten und das Ende der Teilung der Welt."
-          en: "Globalisation has technical and political causes: cheap transport, fast communication and the end of the division of the world."
+          de: "Globalisierung hat technische und politische Ursachen: billiger Transport, schnelle Nachrichten, Regeln für den Handel und das Ende der Teilung der Welt."
+          en: "Globalisation has technical and political causes: cheap transport, fast communication, rules for trade and the end of the division of the world."
       - type: ordering
         id: glob-folge
         text:
@@ -256,33 +265,26 @@ blocks:
           en: The T-shirt label says “Made in Bangladesh”. What does this label say about the supply chain?
         options:
           - text:
-              de: Nur, wo es genäht wurde. Woher Baumwolle und Stoff kommen, sagt es nicht.
-              en: Only where it was sewn. It does not say where the cotton and fabric come from.
+              de: Dass Baumwolle, Garn und Stoff ebenfalls aus Bangladesch stammen.
+              en: That cotton, yarn and fabric also come from Bangladesh.
+            correct: false
+            info:
+              de: Meist kommen Rohstoffe und Vorprodukte aus anderen Ländern, im Beispiel aus Indien und China.
+              en: Raw materials and intermediate products mostly come from other countries, in the example from India and China.
+          - text:
+              de: Dass die Näherinnen in Bangladesch einen fairen Lohn bekamen.
+              en: That the seamstresses in Bangladesh were paid a fair wage.
+            correct: false
+            info:
+              de: Ein Etikett nennt das Land, aber keine Löhne und keine Arbeitsbedingungen.
+              en: A label names the country, but no wages and no working conditions.
+          - text:
+              de: Dass dort der letzte Schritt war, nicht der ganze Weg.
+              en: That this was the last step there, not the whole route.
             correct: true
             info:
               de: Die Lieferkette beginnt früher und führt durch mehrere Länder.
               en: The supply chain starts earlier and leads through several countries.
-          - text:
-              de: Dass alles in Bangladesch gewachsen und hergestellt wurde.
-              en: That everything was grown and made in Bangladesh.
-            correct: false
-            info:
-              de: Meist kommen Rohstoffe und Vorprodukte aus anderen Ländern.
-              en: Raw materials and intermediate products mostly come from other countries.
-          - text:
-              de: Dass das Shirt nach Deutschland geflogen wurde.
-              en: That the shirt was flown to Germany.
-            correct: false
-            info:
-              de: Meist fahren Container auf dem Schiff.
-              en: Containers mostly go by ship.
-          - text:
-              de: Dass das Shirt fair hergestellt wurde.
-              en: That the shirt was made fairly.
-            correct: false
-            info:
-              de: Das Etikett sagt nichts über die Arbeitsbedingungen.
-              en: The label says nothing about working conditions.
         explanation:
           de: Ein Etikett ist eine Quelle mit begrenztem Inhalt. Es verrät den letzten Schritt, nicht die ganze Kette.
           en: A label is a source with limited content. It reveals the last step, not the whole chain.
@@ -293,36 +295,42 @@ blocks:
           en: In 2013 the factory building Rana Plaza collapsed in Bangladesh, where clothes were sewn for brands in Europe. What does it show about globalisation?
         options:
           - text:
-              de: Billige Waren hängen an Arbeitsbedingungen in fernen Ländern, die Käufer nicht sehen.
-              en: Cheap goods depend on working conditions in far-off countries that buyers do not see.
+              de: Fabriken in Asien sind unsicherer als Fabriken in Europa.
+              en: Factories in Asia are less safe than factories in Europe.
+            correct: false
+            info:
+              de: Sicherheit hängt von Gesetzen und Kontrollen ab, nicht vom Erdteil. In Bangladesch fehlten sie.
+              en: Safety depends on laws and inspection, not on the continent. In Bangladesh they were lacking.
+          - text:
+              de: Die Globalisierung nützt Käufern und Arbeiterinnen im gleichen Maß.
+              en: Globalisation benefits buyers and women workers to the same extent.
+            correct: false
+            info:
+              de: Käufer bekommen billige Kleidung, die Arbeiterinnen tragen die Risiken. Die Vorteile sind ungleich verteilt.
+              en: Buyers get cheap clothes, the women workers carry the risks. The benefits are unevenly shared.
+          - text:
+              de: Das Unglück war eine Folge der Teilung der Welt im Kalten Krieg.
+              en: The disaster was a result of the division of the world in the Cold War.
+            correct: false
+            info:
+              de: Es war ein Bauunglück in einer Fabrik der Lieferkette, 2013, lange nach dem Ende des Kalten Krieges.
+              en: It was a building disaster in a factory of the supply chain, in 2013, long after the end of the Cold War.
+          - text:
+              de: Billige Kleidung hängt an Arbeitsbedingungen, die Käufer kaum sehen.
+              en: Cheap clothing depends on working conditions that buyers hardly see.
             correct: true
             info:
               de: Danach wurden Sicherheitsregeln und Lieferkettengesetze stärker diskutiert.
               en: Afterwards safety rules and supply-chain laws were discussed more.
-          - text:
-              de: Globalisierung hat nur Vorteile für alle Beteiligten.
-              en: Globalisation has only advantages for everyone involved.
-            correct: false
-            info:
-              de: Das Unglück zeigt, dass die Vorteile ungleich verteilt sind.
-              en: The disaster shows that the benefits are unevenly shared.
-          - text:
-              de: Fabriken in Asien sind grundsätzlich unsicherer als in Europa.
-              en: Factories in Asia are fundamentally less safe than in Europe.
-            correct: false
-            info:
-              de: Das hängt von Gesetzen und Kontrolle ab, nicht vom Erdteil.
-              en: That depends on laws and inspection, not on the continent.
-          - text:
-              de: Der Einsturz war eine Folge des Kalten Krieges.
-              en: The collapse was a consequence of the Cold War.
-            correct: false
-            info:
-              de: Es war ein Bauunglück in einer Fabrik der Lieferkette.
-              en: It was a building disaster in a factory of the supply chain.
         explanation:
           de: "Man muss Vorteile und Folgen zusammen sehen: billigere Kleidung und Arbeitsplätze, aber auch Risiken für die, die sie herstellen."
           en: "You have to see advantages and consequences together: cheaper clothing and jobs, but also risks for those who make it."
+      - type: text
+        text:
+          de: |
+            **Rückblick auf das Kapitel:** Nach 1945 bestimmten zuerst die zwei Blöcke die Welt. Seitdem veränderte sich dreierlei: Erstens wurden Kolonien zu neuen Staaten. Zweitens einigte sich Westeuropa bis zur EU. Drittens wuchs die Wirtschaft weltweit zusammen. Die Blöcke gibt es seit 1991 nicht mehr.
+          en: |
+            **Looking back at the chapter:** After 1945 the two blocs first shaped the world. Since then three things changed: first, colonies became new states. Second, Western Europe united, up to the EU. Third, the economy grew together worldwide. The blocs have not existed since 1991.
       - type: single-choice
         id: urteil-kap2
         text:
@@ -330,29 +338,29 @@ blocks:
           en: "Back to the key question: Who helped to shape the world after 1945 – and how did that change? Which answer is best supported?"
         options:
           - text:
-              de: Zuerst bestimmten die zwei Blöcke, dann kamen neue Staaten, ein geeintes Westeuropa und die weltweit verflochtene Wirtschaft dazu.
-              en: First the two blocs decided, then new states, a united Western Europe and the worldwide interwoven economy joined in.
+              de: Bis 1991 bestimmten die Blöcke, danach bestimmten die USA die Welt.
+              en: Until 1991 the blocs decided, after that the USA decided for the world.
+            correct: false
+            info:
+              de: Nach 1991 blieb die USA mächtig. Aber neue Staaten, die EU und die Weltwirtschaft bestimmten mit.
+              en: After 1991 the USA stayed powerful. But new states, the EU and the world economy helped to decide too.
+          - text:
+              de: Erst prägten zwei Blöcke die Welt, dann kamen neue Staaten, Europa und Handel dazu.
+              en: First two blocs shaped the world, then new states, Europe and trade joined in.
             correct: true
             info:
-              de: Die Antwort nennt mehrere Mitspieler und eine Veränderung.
-              en: The answer names several players and a change.
+              de: Die Antwort nennt mehrere Mitspieler und die Veränderung über die Zeit.
+              en: The answer names several players and the change over time.
           - text:
-              de: Die beiden Blöcke bestimmten bis heute allein.
-              en: The two blocs alone decided up to today.
+              de: Die Kolonialmächte blieben bis in die 1990er-Jahre die wichtigsten Mitspieler.
+              en: The colonial powers stayed the most important players into the 1990s.
             correct: false
             info:
-              de: Die Blöcke gibt es seit 1991 nicht mehr, und neue Staaten wurden wichtig.
-              en: The blocs have not existed since 1991, and new states became important.
+              de: Die Kolonialreiche lösten sich bis 1975 weitgehend auf. Neue Staaten traten an ihre Stelle.
+              en: The colonial empires largely dissolved by 1975. New states took their place.
           - text:
-              de: Die Kolonialmächte bestimmten nach 1945 weiter die Welt wie vorher.
-              en: The colonial powers continued to shape the world after 1945 as before.
-            correct: false
-            info:
-              de: Die Kolonialreiche lösten sich bis 1975 weitgehend auf.
-              en: The colonial empires largely dissolved by 1975.
-          - text:
-              de: Nur die Wirtschaft bestimmte die Welt, die Politik spielte keine Rolle mehr.
-              en: Only the economy shaped the world, politics no longer mattered.
+              de: Die Wirtschaft bestimmte bald die Welt, die Politik verlor an Gewicht.
+              en: The economy soon shaped the world, politics lost weight.
             correct: false
             info:
               de: Politische Entscheidungen setzten den Rahmen, zum Beispiel Handelsregeln und Verträge.
@@ -360,40 +368,33 @@ blocks:
         explanation:
           de: "Eine begründete Antwort verbindet Mitspieler und Wandel. Hier: zwei Blöcke, neue Staaten, Europa und die Wirtschaft."
           en: "A reasoned answer links players and change. Here: two blocs, new states, Europe and the economy."
-      - type: multiple-choice
+      - type: single-choice
         id: heute
         text:
-          de: Du hältst ein T-Shirt in der Hand. Was kannst du aus dem Etikett und dem Preis schließen oder prüfen?
-          en: You hold a T-shirt in your hand. What can you conclude or check from the label and the price?
+          de: Ein T-Shirt kostet auffallend wenig. Was lässt sich daraus über seine Herstellung sagen?
+          en: A T-shirt costs strikingly little. What can be said from this about how it was made?
         options:
           - text:
-              de: Wo es genäht wurde, steht im Etikett.
-              en: Where it was sewn is on the label.
-            correct: true
-            info:
-              de: Das ist der letzte Schritt der Kette.
-              en: That is the last step of the chain.
-          - text:
-              de: Der niedrige Preis kann heißen, dass Löhne und Kosten in der Lieferkette niedrig waren.
-              en: A low price can mean wages and costs in the supply chain were low.
-            correct: true
-            info:
-              de: Das ist ein Hinweis, kein Beweis.
-              en: That is a hint, not proof.
-          - text:
-              de: Aus dem Etikett erfährst du, wer die Baumwolle angebaut hat.
-              en: From the label you learn who grew the cotton.
+              de: Der Preis zeigt, dass die Näherinnen ausgebeutet wurden.
+              en: The price shows that the seamstresses were exploited.
             correct: false
             info:
-              de: Das steht meist nicht darauf.
-              en: This is usually not on it.
+              de: Ein niedriger Preis kann viele Gründe haben, zum Beispiel große Mengen oder billigen Transport. Er beweist keine Ausbeutung.
+              en: A low price can have many reasons, for example large quantities or cheap transport. It does not prove exploitation.
           - text:
-              de: Aus dem Preis allein weißt du genau, wie die Näherinnen leben.
-              en: From the price alone you know exactly how the seamstresses live.
+              de: Der Preis kann auf niedrige Kosten hindeuten, belegt aber keine Arbeitsbedingungen.
+              en: The price may point to low costs, but it does not prove working conditions.
+            correct: true
+            info:
+              de: Ein Hinweis ist ein Anlass, genauer nachzufragen. Ein Beweis wäre eine Prüfung der Fabrik.
+              en: A hint is a reason to ask more closely. Proof would be an inspection of the factory.
+          - text:
+              de: Ein hoher Preis würde belegen, dass die Näherinnen fair bezahlt wurden.
+              en: A high price would show that the seamstresses were paid fairly.
             correct: false
             info:
-              de: Der Preis erlaubt keine so genaue Aussage.
-              en: The price does not allow such an exact statement.
+              de: Auch ein hoher Preis ist nur ein Hinweis. Oft verdienen Marke und Handel viel, und bei den Näherinnen kommt wenig an.
+              en: A high price is also only a hint. Often the brand and the shops earn a lot, and little reaches the seamstresses.
         explanation:
-          de: Etikett und Preis sind Hinweise. Seit 2023 gilt in Deutschland ein Lieferkettengesetz, das große Firmen zur Sorgfalt verpflichtet. Es wird derzeit überarbeitet.
-          en: Label and price are hints. Since 2023 Germany has a supply chain law that obliges large companies to take care. It is currently being revised.
+          de: Ein niedriger Preis ist ein Hinweis, kein Beweis. Seit 2023 gilt in Deutschland ein Lieferkettengesetz, das große Firmen zur Sorgfalt verpflichtet. Es wird derzeit überarbeitet.
+          en: A low price is a hint, not proof. Since 2023 Germany has a supply-chain law that obliges large companies to take care. It is currently being revised.

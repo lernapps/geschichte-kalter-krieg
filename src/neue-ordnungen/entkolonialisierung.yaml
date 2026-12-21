@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Wer bestimmte nach 1945 die Welt mit – und wie änderte sich das?**
 
-            Bisher kennst du zwei Mächte, die die Welt prägten. Auf dieser Seite lernst du eine dritte Veränderung: Du kannst an Beispielen erklären, wie eine Kolonie nach 1945 unabhängig wurde und welche Folgen das bis heute hat.
+            Bisher kennst du zwei Großmächte, die die Welt prägten: die USA und die Sowjetunion. Auf dieser Seite lernst du eine dritte Veränderung: Du kannst an Beispielen erklären, wie eine Kolonie nach 1945 unabhängig wurde und welche Folgen das bis heute hat.
           en: |
             **Key question: Who helped to shape the world after 1945 – and how did that change?**
 
-            So far you know two powers that shaped the world. On this page you learn a third change: you can explain with examples how a colony became independent after 1945 and what the consequences are to this day.
+            So far you know two great powers that shaped the world: the USA and the Soviet Union. On this page you learn a third change: you can explain with examples how a colony became independent after 1945 and what the consequences are to this day.
       - type: definition
         term:
           de: Entkolonialisierung
@@ -166,8 +166,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Der Zweite Weltkrieg hatte die Kolonialmächte Großbritannien, Frankreich und die Niederlande geschwächt. Unabhängigkeitsbewegungen wuchsen. Die UNO verankerte das Recht auf Selbstbestimmung. Die Sowjetunion lehnte die Kolonialherrschaft offen ab. Die USA taten es zurückhaltender: Bei der UN-Erklärung von 1960 enthielten sich die USA und mehrere Kolonialmächte. Beide Blöcke warben im Kalten Krieg um die neuen Staaten."
-          en: "The Second World War had weakened the colonial powers Britain, France and the Netherlands. Independence movements grew. The UN anchored the right to self-determination. The Soviet Union openly rejected colonial rule. The USA was more reserved: on the UN declaration of 1960 the USA and several colonial powers abstained. Both blocs courted the new states in the Cold War."
+          de: |
+            Der Zweite Weltkrieg hatte die Kolonialmächte Großbritannien, Frankreich und die Niederlande geschwächt. In den Kolonien wuchsen **Unabhängigkeitsbewegungen**: Gruppen, die für eine eigene Regierung kämpften. Die **UNO** (Vereinte Nationen, der Zusammenschluss fast aller Staaten) verankerte das Recht auf Selbstbestimmung.
+
+            Die Sowjetunion lehnte die Kolonialherrschaft offen ab. Die USA waren zurückhaltender: Bei der UN-Erklärung von 1960, einer **Resolution** (einem Beschluss der UNO), enthielten sich die USA und mehrere Kolonialmächte. Beide Blöcke warben im Kalten Krieg um die neuen Staaten.
+          en: |
+            The Second World War had weakened the colonial powers Britain, France and the Netherlands. In the colonies **independence movements** grew: groups that fought for their own government. The **UN** (United Nations, the union of almost all states) anchored the right to self-determination.
+
+            The Soviet Union openly rejected colonial rule. The USA was more reserved: on the UN declaration of 1960, a **resolution** (a decision of the UN), the USA and several colonial powers abstained. Both blocs courted the new states in the Cold War.
       - type: quote
         text:
           de: „Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts bestimmen sie frei ihren politischen Status und gestalten frei ihre wirtschaftliche, soziale und kulturelle Entwicklung.“
@@ -184,8 +190,14 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de: "Zwei Wege zur Unabhängigkeit: **Ghana**, bis 1957 die britische Kolonie Goldküste, erreichte sie durch Streiks, Wahlen und Verhandlungen. Der Politiker Kwame Nkrumah führte die Bewegung. **Algerien** war für Frankreich ein Teil des eigenen Landes. Dort gab es von 1954 bis 1962 einen Krieg, bis Algerien unabhängig wurde."
-          en: "Two paths to independence: **Ghana**, until 1957 the British colony Gold Coast, reached it through strikes, elections and negotiations. The politician Kwame Nkrumah led the movement. **Algeria** was for France a part of its own country. There was a war there from 1954 to 1962 until Algeria became independent."
+          de: |
+            Zwei Wege zur Unabhängigkeit: **Ghana**, bis 1957 die britische Kolonie Goldküste, erreichte sie durch Streiks, Wahlen und Verhandlungen. Der Politiker Kwame Nkrumah führte die Bewegung. **Algerien** war für Frankreich ein Teil des eigenen Landes. Dort gab es von 1954 bis 1962 einen Krieg, bis Algerien unabhängig wurde.
+
+            Schon 1947 waren Indien und Pakistan von Großbritannien unabhängig geworden. 1960 folgte das **Afrikajahr**: 17 Staaten Afrikas wurden in einem Jahr frei.
+          en: |
+            Two paths to independence: **Ghana**, until 1957 the British colony Gold Coast, reached it through strikes, elections and negotiations. The politician Kwame Nkrumah led the movement. **Algeria** was for France a part of its own country. There was a war there from 1954 to 1962 until Algeria became independent.
+
+            Already in 1947 India and Pakistan had become independent from Britain. In 1960 came the **Year of Africa**: 17 states of Africa became free in a single year.
       - type: quote
         text:
           de: „Endlich ist der Kampf vorbei! Und so ist Ghana, euer geliebtes Land, für immer frei.“
@@ -241,8 +253,8 @@ blocks:
           de: Kwame Nkrumah in Doppelreiher lächelt und schüttelt Eisenhower, der mit dem Rücken zur Kamera steht, die Hand.
           en: Kwame Nkrumah in a double-breasted suit smiles and shakes hands with Eisenhower, who stands with his back to the camera.
         caption:
-          de: "Ghanas Premierminister Kwame Nkrumah begrüßt US-Präsident Eisenhower, Washington, 23. Juli 1958. Foto: Warren K. Leffler."
-          en: "Ghana's Prime Minister Kwame Nkrumah greets US President Eisenhower, Washington, 23 July 1958. Photo: Warren K. Leffler."
+          de: "Ghanas Premierminister (Regierungschef) Kwame Nkrumah begrüßt US-Präsident Eisenhower, Washington, 23. Juli 1958. Foto: Warren K. Leffler."
+          en: "Ghana's Prime Minister (head of government) Kwame Nkrumah greets US President Eisenhower, Washington, 23 July 1958. Photo: Warren K. Leffler."
         source: https://www.loc.gov/item/2023630528/
         author:
           de: Warren K. Leffler (U.S. News & World Report)
@@ -254,8 +266,14 @@ blocks:
           en: "The photo shows how a new state appeared: in 1958 Nkrumah visited the US president. In the Cold War both blocs courted such states."
       - type: text
         text:
-          de: "**Folgen bis heute:** Die Grenzen der neuen Staaten stammten aus der Kolonialzeit und zerschnitten oft Völker. Viele Wirtschaften lieferten vor allem Rohstoffe. Einige Staaten gingen den „dritten Weg“ der Blockfreien: Auf der Konferenz in Bandung 1955 trafen sich 29 Staaten Asiens und Afrikas. Viele wollten sich nicht in die Blöcke einreihen. Daraus entstand 1961 die Bewegung der Blockfreien."
-          en: "**Consequences to this day:** The borders of the new states came from the colonial era and often cut across peoples. Many economies mainly supplied raw materials. Some states took the “third way” of the non-aligned: at the conference in Bandung in 1955, 29 states of Asia and Africa met. Many did not want to line up with the blocs. In 1961 this grew into the Non-Aligned Movement."
+          de: |
+            **Folgen bis heute:** Die Grenzen der neuen Staaten stammten aus der Kolonialzeit und zerschnitten oft Völker. Viele Wirtschaften lieferten vor allem **Rohstoffe**, zum Beispiel Erz oder Kaffee, und verdienten daran wenig. Viele Staaten erlebten Diktaturen und Bürgerkriege.
+
+            Einige Staaten gingen einen „dritten Weg“, neben den beiden Blöcken. 1955 trafen sich in **Bandung** (Indonesien) 29 Staaten Asiens und Afrikas. Viele wollten keinem Block angehören. Daraus entstand 1961 die Bewegung der **Blockfreien**: Staaten, die zu keinem der beiden Blöcke gehören.
+          en: |
+            **Consequences to this day:** The borders of the new states came from the colonial era and often cut across peoples. Many economies mainly supplied **raw materials**, for example ore or coffee, and earned little from them. Many states experienced dictatorships and civil wars.
+
+            Some states took a “third way”, beside the two blocs. In 1955, 29 states of Asia and Africa met in **Bandung** (Indonesia). Many did not want to belong to a bloc. In 1961 this grew into the Non-Aligned Movement: states that belong to neither of the two blocs.
   - type: section
     id: uebung
     title:
@@ -269,48 +287,41 @@ blocks:
           en: Which reasons helped many colonies become independent after 1945?
         options:
           - text:
-              de: Der Weltkrieg hatte die Kolonialmächte geschwächt.
-              en: The world war had weakened the colonial powers.
-            correct: true
-            info:
-              de: Sie hatten weniger Geld und Macht, ihre Kolonien zu halten.
-              en: They had less money and power to hold their colonies.
-          - text:
-              de: Unabhängigkeitsbewegungen forderten Selbstbestimmung.
-              en: Independence movements demanded self-determination.
-            correct: true
-            info:
-              de: Sie nutzten Streiks, Wahlen oder Kämpfe.
-              en: They used strikes, elections or fighting.
-          - text:
-              de: Der Druck der Weltmächte und der UNO wuchs.
-              en: The pressure of the world powers and the UN grew.
-            correct: true
-            info:
-              de: Beide Blöcke warben im Kalten Krieg um die neuen Staaten.
-              en: Both blocs courted the new states in the Cold War.
-          - text:
-              de: Die NATO befreite die Kolonien mit Truppen.
-              en: NATO freed the colonies with troops.
+              de: Die Kolonialmächte gaben ihre Kolonien meist freiwillig ab.
+              en: The colonial powers mostly gave up their colonies willingly.
             correct: false
             info:
-              de: Die Kolonialmächte gehörten selbst der NATO an.
-              en: The colonial powers themselves belonged to NATO.
+              de: Oft gaben sie erst nach Druck oder Krieg nach, so in Algerien. Gefragt waren Gründe für die Unabhängigkeit.
+              en: They often gave way only after pressure or war, as in Algeria. The question asked for causes of independence.
           - text:
-              de: Die Kolonialmächte gaben ihre Kolonien freiwillig auf, weil sie sich nicht mehr lohnten.
-              en: The colonial powers gave up their colonies voluntarily because they no longer paid off.
+              de: Der Krieg hatte Geld und Macht der Kolonialmächte verringert.
+              en: The war had reduced the money and power of the colonial powers.
+            correct: true
+            info:
+              de: Großbritannien, Frankreich und die Niederlande konnten ihre Kolonien nur noch schwer halten.
+              en: Britain, France and the Netherlands could hardly hold their colonies any more.
+          - text:
+              de: Die USA und die Sowjetunion teilten die Kolonien unter sich auf.
+              en: The USA and the Soviet Union divided the colonies between them.
             correct: false
             info:
-              de: Oft gaben sie sie erst nach Druck oder Krieg auf, wie in Algerien.
-              en: They often gave them up only after pressure or war, as in Algeria.
+              de: Beide Großmächte warben um die neuen Staaten, aber die Kolonien wurden eigene Staaten. Sie wurden nicht aufgeteilt.
+              en: Both great powers courted the new states, but the colonies became states of their own. They were not divided up.
+          - text:
+              de: Bewegungen vor Ort forderten das Recht auf Selbstbestimmung.
+              en: Movements on the spot demanded the right to self-determination.
+            correct: true
+            info:
+              de: Sie nutzten Streiks, Wahlen oder bewaffneten Kampf.
+              en: They used strikes, elections or armed struggle.
         explanation:
-          de: "Mehrere Ursachen wirkten zusammen: Schwäche der Kolonialmächte, starke Bewegungen vor Ort und der Druck der Weltmächte und der UNO."
-          en: "Several causes worked together: the weakness of the colonial powers, strong movements on the spot and the pressure of the world powers and the UN."
+          de: "Mehrere Ursachen wirkten zusammen: Die Kolonialmächte waren geschwächt, und Bewegungen vor Ort forderten Freiheit. Dazu kam das Recht auf Selbstbestimmung, das die UNO anerkannte."
+          en: "Several causes worked together: the colonial powers were weakened and movements on the spot demanded freedom. In addition came the right to self-determination, which the UN recognised."
       - type: matching
         id: beispiele
         text:
-          de: Ordne jedem Land zu, wie es unabhängig wurde.
-          en: Match each country to how it became independent.
+          de: Ordne jedem Land den Weg zu, auf dem es unabhängig wurde.
+          en: Match each country to the way in which it became independent.
         pairs:
           - left:
               de: Ghana
@@ -322,91 +333,122 @@ blocks:
               de: Algerien
               en: Algeria
             right:
-              de: 1962 nach einem langen Krieg gegen Frankreich
-              en: 1962 after a long war against France
+              de: 1962 nach einem Krieg gegen die Kolonialmacht
+              en: 1962 after a war against the colonial power
           - left:
-              de: Afrikajahr
-              en: Year of Africa
+              de: Indien
+              en: India
             right:
-              de: 1960 wurden 17 Staaten Afrikas frei
-              en: In 1960, 17 African states became free
+              de: 1947 von Großbritannien, zusammen mit Pakistan
+              en: 1947 from Britain, together with Pakistan
         distractors:
-          - de: 1975 nach der Konferenz von Bandung
-            en: 1975 after the Bandung conference
+          - de: 1960 im Afrikajahr, mit 16 anderen Staaten
+            en: 1960 in the Year of Africa, with 16 other states
+          - de: 1975 nach einem Krieg gegen Portugal
+            en: 1975 after a war against Portugal
         explanation:
-          de: "Der Weg zur Unabhängigkeit war verschieden: friedlich oder nach einem Krieg. Das prägte die Staaten danach."
-          en: "The path to independence differed: peaceful or after a war. That shaped the states afterwards."
+          de: "Die Wege waren verschieden: Verhandlungen und Wahlen in Ghana, ein langer Krieg in Algerien, die Teilung des britischen Indiens 1947. Das prägte die Staaten danach."
+          en: "The paths differed: negotiations and elections in Ghana, a long war in Algeria, the division of British India in 1947. That shaped the states afterwards."
       - type: single-choice
         id: un-quelle
         text:
-          de: "Die UNO erklärte 1960: „Alle Völker haben das Recht auf Selbstbestimmung.“ Was bewirkte dieser Satz?"
-          en: "In 1960 the UN declared: “All peoples have the right to self-determination.” What did this sentence achieve?"
+          de: Lies die Erklärung der UNO von 1960. Was bewirkte sie in der Praxis?
+          en: Read the declaration of the UN from 1960. What did it achieve in practice?
+        material:
+          - type: quote
+            text:
+              de: „Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts bestimmen sie frei ihren politischen Status und gestalten frei ihre wirtschaftliche, soziale und kulturelle Entwicklung.“
+              en: “All peoples have the right to self-determination; by virtue of that right they freely determine their political status and freely pursue their economic, social and cultural development.”
+            origin:
+              author: Vereinte Nationen
+              work:
+                de: Erklärung über die Gewährung der Unabhängigkeit an koloniale Länder und Völker (Resolution 1514), Absatz 2
+                en: Declaration on the Granting of Independence to Colonial Countries and Peoples (Resolution 1514), paragraph 2
+              year: 1960
+            source:
+              de: "Resolutionstext der UN-Generalversammlung; deutsche Fassung: eigene Übersetzung"
+              en: Resolution text of the UN General Assembly
+            licence: gemeinfrei
         options:
           - text:
-              de: Er gab den Unabhängigkeitsbewegungen eine rechtliche und moralische Begründung gegenüber den Kolonialmächten.
-              en: It gave the independence movements a legal and moral basis against the colonial powers.
+              de: Sie verpflichtete die Kolonialmächte, ihre Kolonien binnen weniger Jahre freizugeben.
+              en: It obliged the colonial powers to release their colonies within a few years.
+            correct: false
+            info:
+              de: Der Text nennt keine Frist und keine Strafe. Die Kolonialmächte konnten sich enthalten oder widersprechen.
+              en: The text sets no deadline and no penalty. The colonial powers could abstain or object.
+          - text:
+              de: Sie schickte UN-Truppen in die Kolonien, um die Herrschaft zu beenden.
+              en: It sent UN troops into the colonies to end the rule.
+            correct: false
+            info:
+              de: Eine Erklärung der UNO ist keine Armee. Der Text spricht von Rechten, nicht von Truppen.
+              en: A UN declaration is not an army. The text speaks of rights, not of troops.
+          - text:
+              de: Sie gab den Unabhängigkeitsbewegungen ein Recht, auf das sie sich berufen konnten.
+              en: It gave the independence movements a right they could appeal to.
             correct: true
             info:
-              de: Er allein beendete die Kolonialherrschaft nicht, aber er erhöhte den Druck.
-              en: It did not end colonial rule on its own, but it raised the pressure.
+              de: Die Erklärung beendete die Kolonialherrschaft nicht selbst, erhöhte aber den Druck auf die Kolonialmächte.
+              en: The declaration did not end colonial rule itself, but it raised the pressure on the colonial powers.
           - text:
-              de: Er beendete die Kolonialherrschaft sofort überall.
-              en: It ended colonial rule everywhere at once.
+              de: Sie legte fest, welche Grenzen die neuen Staaten bekommen sollten.
+              en: It fixed which borders the new states should get.
             correct: false
             info:
-              de: Viele Kolonien wurden erst Jahre später frei, einige nach Krieg.
-              en: Many colonies became free only years later, some after war.
-          - text:
-              de: Er verpflichtete die USA, Kolonien zu befreien.
-              en: It obliged the USA to liberate colonies.
-            correct: false
-            info:
-              de: Eine solche Pflicht stand nicht im Text.
-              en: No such duty was in the text.
-          - text:
-              de: Er verbot den neuen Staaten, ihre Grenzen zu ändern.
-              en: It forbade the new states to change their borders.
-            correct: false
-            info:
-              de: Davon spricht der Absatz nicht.
-              en: The paragraph does not mention this.
+              de: Von Grenzen spricht der Absatz nicht. Er nennt politischen Status und Entwicklung.
+              en: The paragraph does not speak of borders. It names political status and development.
         explanation:
-          de: Eine Erklärung der UNO ist keine Armee. Ihr Gewicht liegt im Recht und im Ansehen, auf das sich Bewegungen berufen konnten.
-          en: A UN declaration is not an army. Its weight lies in law and reputation, which movements could call upon.
+          de: Die Erklärung ist kein Befehl, sondern ein Maßstab. Ihr Gewicht liegt im Recht und im Ansehen, auf das sich Bewegungen berufen konnten.
+          en: The declaration is not an order but a yardstick. Its weight lies in law and reputation, which movements could call upon.
       - type: single-choice
         id: foto-1958
         text:
-          de: Das Foto zeigt Ghanas Premierminister Nkrumah 1958 beim US-Präsidenten. Was sagt es über die Weltlage?
-          en: The photo shows Ghana's prime minister Nkrumah with the US president in 1958. What does it say about the world situation?
+          de: Das Foto zeigt Ghanas Regierungschef Nkrumah 1958 beim US-Präsidenten. Was sagt es über die Weltlage?
+          en: The photo shows Ghana's head of government Nkrumah with the US president in 1958. What does it say about the world situation?
+        material:
+          - type: figure
+            image: images/nkrumah-eisenhower-1958.jpg
+            alt:
+              de: Kwame Nkrumah in Doppelreiher lächelt und schüttelt Eisenhower, der mit dem Rücken zur Kamera steht, die Hand.
+              en: Kwame Nkrumah in a double-breasted suit smiles and shakes hands with Eisenhower, who stands with his back to the camera.
+            caption:
+              de: "Ghanas Premierminister (Regierungschef) Kwame Nkrumah begrüßt US-Präsident Eisenhower, Washington, 23. Juli 1958. Foto: Warren K. Leffler."
+              en: "Ghana's Prime Minister (head of government) Kwame Nkrumah greets US President Eisenhower, Washington, 23 July 1958. Photo: Warren K. Leffler."
+            source: https://www.loc.gov/item/2023630528/
+            author:
+              de: Warren K. Leffler (U.S. News & World Report)
+              en: Warren K. Leffler (U.S. News & World Report)
+            licence: gemeinfrei
         options:
           - text:
-              de: "Ein neuer Staat wurde von einer Weltmacht als wichtiger Partner empfangen: Die Blöcke warben um ihn."
-              en: "A new state was received by a world power as an important partner: the blocs courted it."
+              de: Ghana bat die USA um Aufnahme in die NATO.
+              en: Ghana asked the USA to admit it to NATO.
+            correct: false
+            info:
+              de: Ghana gehörte keinem Bündnis an. Das Foto zeigt einen Staatsbesuch, keinen Beitritt.
+              en: Ghana belonged to no alliance. The photo shows a state visit, not a joining.
+          - text:
+              de: Die USA kamen zur Feier, weil sie Ghanas Unabhängigkeit erzwungen hatten.
+              en: The USA came to the celebration because they had forced Ghana's independence.
+            correct: false
+            info:
+              de: Ghana erreichte die Unabhängigkeit 1957 selbst, durch Streiks, Wahlen und Verhandlungen mit Großbritannien.
+              en: Ghana achieved independence itself in 1957, through strikes, elections and negotiations with Britain.
+          - text:
+              de: Ghana reiste in die USA, weil es noch britische Kolonie war.
+              en: Ghana travelled to the USA because it was still a British colony.
+            correct: false
+            info:
+              de: Ghana war 1958 schon seit einem Jahr unabhängig und trat als eigener Staat auf.
+              en: By 1958 Ghana had been independent for a year and acted as a state of its own.
+          - text:
+              de: Die USA warben um den neuen Staat als Partner im Kalten Krieg.
+              en: The USA courted the new state as a partner in the Cold War.
             correct: true
             info:
-              de: "Das gehört zum Kalten Krieg: Jede Seite wollte neue Staaten für sich gewinnen."
-              en: "That belongs to the Cold War: each side wanted to win the new states for itself."
-          - text:
-              de: Ghana war nach 1957 weiter Teil des Britischen Reiches.
-              en: Ghana was still part of the British Empire after 1957.
-            correct: false
-            info:
-              de: Ghana war seit 1957 unabhängig.
-              en: Ghana had been independent since 1957.
-          - text:
-              de: Ghana trat dem Warschauer Pakt bei.
-              en: Ghana joined the Warsaw Pact.
-            correct: false
-            info:
-              de: Ghana gehörte keinem Pakt an.
-              en: Ghana belonged to no pact.
-          - text:
-              de: Die USA wollten Ghana wieder zur Kolonie machen.
-              en: The USA wanted to make Ghana a colony again.
-            correct: false
-            info:
-              de: Das Foto zeigt einen Staatsbesuch.
-              en: The photo shows a state visit.
+              de: Beide Blöcke wollten neue Staaten für sich gewinnen. Ghana wurde als eigener Staat empfangen.
+              en: Both blocs wanted to win new states for themselves. Ghana was received as a state of its own.
         explanation:
           de: Ein Foto zeigt eine Szene. Was sie bedeutet, erschließt man mit Wissen über die Zeit.
           en: A photo shows a scene. What it means is worked out with knowledge of the time.
@@ -436,33 +478,33 @@ blocks:
           en: Which consequences of the colonial era and independence still have an effect today?
         options:
           - text:
+              de: Die neuen Staaten wurden bald stabile Demokratien.
+              en: The new states soon became stable democracies.
+            correct: false
+            info:
+              de: Viele neue Staaten erlebten Diktaturen und Bürgerkriege. Manche Demokratien hielten, andere nicht.
+              en: Many new states experienced dictatorships and civil wars. Some democracies lasted, others did not.
+          - text:
               de: Viele Grenzen stammen aus der Kolonialzeit und trennen Völker.
               en: Many borders come from the colonial era and divide peoples.
             correct: true
             info:
-              de: Das kann Streit und Konflikte begünstigen.
-              en: This can favour dispute and conflict.
+              de: Die Kolonialmächte zogen Grenzen nach eigenen Interessen. Das kann Streit und Konflikte begünstigen.
+              en: The colonial powers drew borders to suit their own interests. This can favour dispute and conflict.
           - text:
-              de: Manche Länder hängen stark vom Verkauf einzelner Rohstoffe ab.
-              en: Some countries depend heavily on selling single raw materials.
+              de: Die Kolonialzeit hinterließ in den neuen Staaten eine vielseitige Wirtschaft.
+              en: The colonial era left the new states with a varied economy.
+            correct: false
+            info:
+              de: Viele Wirtschaften lieferten vor allem Rohstoffe und verdienten wenig daran.
+              en: Many economies mainly supplied raw materials and earned little from them.
+          - text:
+              de: Manche Länder leben vom Verkauf weniger Rohstoffe, wie schon in der Kolonialzeit.
+              en: Some countries live from selling a few raw materials, as in the colonial era.
             correct: true
             info:
-              de: Das stammt aus der Kolonialwirtschaft.
-              en: This goes back to the colonial economy.
-          - text:
-              de: Alle neuen Staaten wurden stabile Demokratien.
-              en: All new states became stable democracies.
-            correct: false
-            info:
-              de: Viele erlebten Diktaturen und Bürgerkriege.
-              en: Many experienced dictatorships and civil wars.
-          - text:
-              de: Die ehemaligen Kolonialmächte hatten keinen Einfluss mehr.
-              en: The former colonial powers had no more influence.
-            correct: false
-            info:
-              de: Handel, Sprache und Politik blieben oft eng verbunden.
-              en: Trade, language and politics often stayed closely linked.
+              de: Das stammt aus der Kolonialwirtschaft. Schwankende Preise treffen solche Länder hart.
+              en: This goes back to the colonial economy. Changing prices hit such countries hard.
         explanation:
           de: Die Unabhängigkeit beendete die Herrschaft, aber nicht sofort ihre Folgen für Grenzen, Wirtschaft und Politik.
           en: Independence ended the rule, but not at once its consequences for borders, economy and politics.
