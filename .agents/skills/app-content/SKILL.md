@@ -37,7 +37,7 @@ Nordatlantikvertrag 1949, Warschauer Vertrag 1955, Bundeszentrale für politisch
 
 ## Adding a chapter or round
 
-Neue Seite: Datei im Kapitelordner, in `chapter.yaml` unter `pages` eintragen, `competencies` aus der Lernlandkarte, vier Übungen, Glossar nur für neue Begriffe, Deutsch und Englisch, `npx vp build`, dann `npx --no -- lernapps check`. Neue Karte: Gebiete in `src/data/kk-*-gebiete.yaml`.
+Neue Seite: Datei im Kapitelordner, in `chapter.yaml` unter `pages` eintragen, `competencies` aus der Lernlandkarte, vier Übungen, Glossar nur für neue Begriffe, Deutsch und Englisch, `npx vp build`, dann `npx --no -- lernapps check`. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Neue Karte: Gebiete in `src/data/kk-*-gebiete.yaml`.
 
 ## Rules learned from mistakes
 

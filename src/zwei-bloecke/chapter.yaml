@@ -10,3 +10,18 @@ pages:
   - stellvertreter
   - kuba-lage
   - kuba-tage
+selfAssessment:
+  pages:
+    - exercises:
+        - /zwei-bloecke/bloecke/#mitglieder
+        - /zwei-bloecke/bloecke/#reihenfolge
+        - /zwei-bloecke/bloecke/#direkt
+    - exercises:
+        - /zwei-bloecke/stellvertreter/#merkmale
+        - /zwei-bloecke/stellvertreter/#kriege
+        - /zwei-bloecke/stellvertreter/#kriegsfolge
+    - exercises:
+        - /zwei-bloecke/kuba-lage/#gruende
+        - /zwei-bloecke/kuba-lage/#reichweite
+        - /zwei-bloecke/kuba-tage/#tage
+        - /zwei-bloecke/kuba-tage/#ausweg

@@ -9,3 +9,17 @@ pages:
   - entkolonialisierung
   - einigung
   - globalisierung
+selfAssessment:
+  pages:
+    - exercises:
+        - /neue-ordnungen/entkolonialisierung/#ursachen
+        - /neue-ordnungen/entkolonialisierung/#unabhaengig
+        - /neue-ordnungen/entkolonialisierung/#beispiele
+    - exercises:
+        - /neue-ordnungen/einigung/#schritte-ordnen
+        - /neue-ordnungen/einigung/#nicht-gruender
+        - /neue-ordnungen/einigung/#osten
+    - exercises:
+        - /neue-ordnungen/globalisierung/#ursachen-glob
+        - /neue-ordnungen/globalisierung/#glob-folge
+        - /neue-ordnungen/globalisierung/#etikett
