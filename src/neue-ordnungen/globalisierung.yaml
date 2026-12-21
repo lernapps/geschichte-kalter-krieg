@@ -1,0 +1,379 @@
+title:
+  de: Die Welt wächst wirtschaftlich zusammen
+  en: The world grows together economically
+description:
+  de: Erklären, was Globalisierung ist, und am Weg eines T-Shirts zeigen, wie die Welt seit 1945 und besonders seit 1990 enger zusammenwuchs.
+  en: Explain what globalisation is and show with the route of a T-shirt how the world grew closer after 1945 and especially after 1990.
+competencies:
+  - globalisierung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Dein T-Shirt ist weit gereist
+      en: Your T-shirt has travelled far
+    blocks:
+      - type: text
+        text:
+          de: "Auf dieser Seite lernst du zu erklären, was **Globalisierung** ist. Als Beispiel dient der Weg eines Alltagsgegenstands: ein T-Shirt. Es ist ein typischer Weg, kein bestimmtes Shirt. Wo deines gemacht wurde, steht auf dem Etikett."
+          en: "On this page you learn to explain what **globalisation** is. The example is the route of an everyday object: a T-shirt. It is a typical route, not one specific shirt. Where yours was made is on its label."
+      - type: definition
+        term:
+          de: Globalisierung
+          en: Globalisation
+        explanation:
+          de: Der Prozess, in dem Handel, Geld, Wissen und Menschen über Landesgrenzen hinweg immer enger verbunden werden.
+          en: The process in which trade, money, knowledge and people are ever more closely connected across national borders.
+      - type: definition
+        term:
+          de: Lieferkette
+          en: Supply chain
+        explanation:
+          de: Der Weg einer Ware von den Rohstoffen über viele Fabriken bis zum Laden, oft durch mehrere Länder.
+          en: The route of a good from raw materials through many factories to the shop, often through several countries.
+  - type: section
+    id: karte
+    title:
+      de: Der Weg eines T-Shirts
+      en: The route of a T-shirt
+    blocks:
+      - type: text
+        text:
+          de: "Schalte durch die vier Stationen. Ein Punkt markiert, wo etwas geschieht. Die Länder sind gefärbt, durch die das Shirt kommt. Der Weg ist ein Beispiel und stützt sich auf Handelszahlen: Indien baut viel Baumwolle an, China fertigt viel Garn und Stoff, Bangladesch zählt zu den größten Kleidungsherstellern."
+          en: "Switch through the four stops. A dot marks where something happens. The countries the shirt passes through are coloured. The route is an example and rests on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, Bangladesh is one of the largest clothing makers."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: kk-welt-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: g1
+              name:
+                de: Baumwolle
+                en: Cotton
+              gebiete:
+                - g-indien
+              orte:
+                - baumwolle
+              satz:
+                de: "Station 1: Die Baumwolle wächst auf Feldern in Indien."
+                en: "Stop 1: The cotton grows in fields in India."
+            - id: g2
+              name:
+                de: Garn und Stoff
+                en: Yarn and fabric
+              gebiete:
+                - g-indien
+                - g-china
+              orte:
+                - baumwolle
+                - spinnerei
+              satz:
+                de: "Station 2: In China wird sie zu Garn gesponnen und zu Stoff gewebt."
+                en: "Stop 2: In China it is spun into yarn and woven into fabric."
+            - id: g3
+              name:
+                de: Nähen und Hafen
+                en: Sewing and port
+              gebiete:
+                - g-indien
+                - g-china
+                - g-bangladesch
+              orte:
+                - baumwolle
+                - spinnerei
+                - naeherei
+                - hafen-chittagong
+              satz:
+                de: "Station 3: In Bangladesch wird das T-Shirt genäht und im Hafen Chittagong in einen Container geladen."
+                en: "Stop 3: In Bangladesh the T-shirt is sewn and loaded into a container at the port of Chittagong."
+            - id: g4
+              name:
+                de: Verkauf
+                en: Sale
+              gebiete:
+                - g-indien
+                - g-china
+                - g-bangladesch
+                - g-deutschland
+              orte:
+                - baumwolle
+                - spinnerei
+                - naeherei
+                - hafen-chittagong
+                - hamburg
+              satz:
+                de: "Station 4: Das Containerschiff bringt es nach Hamburg. Von dort kommt es in die Läden in Deutschland."
+                en: "Stop 4: The container ship brings it to Hamburg. From there it goes to the shops in Germany."
+          start: g1
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Weltkarte mit dem Weg eines T-Shirts in vier Stationen. 1: Baumwolle aus Indien. 2: Garn und Stoff in China. 3: Nähen in Bangladesch, Hafen Chittagong. 4: Containerschiff nach Hamburg, Verkauf in Deutschland."
+          en: "World map with the route of a T-shirt in four stops. 1: Cotton from India. 2: Yarn and fabric in China. 3: Sewing in Bangladesh, port of Chittagong. 4: Container ship to Hamburg, sale in Germany."
+  - type: section
+    id: ursachen
+    title:
+      de: Was die Welt enger verband
+      en: What linked the world more closely
+    blocks:
+      - type: figure
+        image: images/containerschiff-savannah-2021.jpg
+        alt:
+          de: Ein blauer Containerschiffsrumpf liegt an der Kaimauer, ein Kran hebt einen Container, davor fahren Hafenfahrzeuge.
+          en: A blue container ship hull lies at the quay, a crane lifts a container, port vehicles drive in front.
+        caption:
+          de: Ein Containerschiff wird 2021 im Hafen von Savannah (USA) entladen. Foto der US-Zollbehörde.
+          en: A container ship is unloaded in 2021 in the port of Savannah (USA). Photo by US Customs and Border Protection.
+        source: https://www.dvidshub.net/image/6981279
+        author:
+          de: Jerry Glaser (US Customs and Border Protection)
+          en: Jerry Glaser (US Customs and Border Protection)
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "**Containerschiffe:** Seit 1956 fahren Waren in genormten Containern. Das machte den Transport billig. **China** öffnete sich ab 1978 dem Welthandel. Nach 1989 und 1991 brach der Ostblock zusammen: Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen. 1995 entstand die **Welthandelsorganisation**, die Regeln für den Handel setzt. Telefon und Internet verbinden Fabriken und Käufer in Sekunden."
+          en: "**Container ships:** Since 1956 goods travel in standard containers. That made transport cheap. **China** opened to world trade from 1978. After 1989 and 1991 the Eastern bloc collapsed: many states of Eastern Europe and Asia now traded with the West. In 1995 the **World Trade Organization** was founded, which sets rules for trade. Telephone and internet link factories and buyers in seconds."
+      - type: text
+        text:
+          de: "**Folgen:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Aber viele Menschen arbeiten unter schlechten Bedingungen. 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, mehr als 1100 Menschen starben. Die Welt wurde auch verletzlicher: Fällt ein Glied der Kette aus, fehlen Waren überall."
+          en: "**Consequences:** Clothing gets cheaper and jobs arise in Asia. But many people work in bad conditions. In 2013 the factory building Rana Plaza collapsed in Bangladesh and more than 1,100 people died. The world also became more vulnerable: if one link in the chain fails, goods are missing everywhere."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: ursachen-glob
+        text:
+          de: Welche Entwicklungen verbanden die Weltwirtschaft seit 1945 enger?
+          en: Which developments linked the world economy more closely after 1945?
+        options:
+          - text:
+              de: Containerschiffe machten den Warentransport billig.
+              en: Container ships made transporting goods cheap.
+            correct: true
+            info:
+              de: Seit 1956 fahren Waren in genormten Containern.
+              en: Since 1956 goods travel in standard containers.
+          - text:
+              de: Der Ostblock brach zusammen, und neue Märkte öffneten sich.
+              en: The Eastern bloc collapsed and new markets opened.
+            correct: true
+            info:
+              de: Das geschah nach 1989 und 1991.
+              en: This happened after 1989 and 1991.
+          - text:
+              de: Telefon und Internet verbanden Fabriken und Käufer.
+              en: Telephone and internet linked factories and buyers.
+            correct: true
+            info:
+              de: So lassen sich Aufträge in Sekunden vergeben.
+              en: Orders can be placed in seconds.
+          - text:
+              de: Alle Zölle auf der Welt wurden abgeschafft.
+              en: All tariffs in the world were abolished.
+            correct: false
+            info:
+              de: Zölle sanken oft, bestehen aber bis heute.
+              en: Tariffs often fell, but still exist today.
+          - text:
+              de: Die NATO regelte den Welthandel.
+              en: NATO regulated world trade.
+            correct: false
+            info:
+              de: Die NATO ist ein Militärbündnis. Handelsregeln setzt die Welthandelsorganisation.
+              en: NATO is a military alliance. Trade rules are set by the World Trade Organization.
+        explanation:
+          de: "Globalisierung hat technische und politische Ursachen: billiger Transport, schnelle Nachrichten und das Ende der Teilung der Welt."
+          en: "Globalisation has technical and political causes: cheap transport, fast communication and the end of the division of the world."
+      - type: ordering
+        id: glob-folge
+        text:
+          de: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put these events in order, the earliest first.
+        items:
+          - de: Das erste Containerschiff fährt
+            en: The first container ship sails
+          - de: China beginnt, sich dem Welthandel zu öffnen
+            en: China begins to open to world trade
+          - de: Der Ostblock bricht zusammen
+            en: The Eastern bloc collapses
+          - de: Die Welthandelsorganisation wird gegründet
+            en: The World Trade Organization is founded
+        explanation:
+          de: Das erste Containerschiff fuhr 1956, Chinas Öffnung begann 1978, der Ostblock brach 1989 bis 1991 zusammen, die Welthandelsorganisation entstand 1995.
+          en: The first container ship sailed in 1956, China's opening began in 1978, the Eastern bloc collapsed in 1989 to 1991, and the World Trade Organization was founded in 1995.
+      - type: single-choice
+        id: etikett
+        text:
+          de: Im T-Shirt steht „Made in Bangladesh“. Was sagt dieses Etikett über die Lieferkette?
+          en: The T-shirt label says “Made in Bangladesh”. What does this label say about the supply chain?
+        options:
+          - text:
+              de: Nur, wo es genäht wurde. Woher Baumwolle und Stoff kommen, sagt es nicht.
+              en: Only where it was sewn. It does not say where the cotton and fabric come from.
+            correct: true
+            info:
+              de: Die Lieferkette beginnt früher und führt durch mehrere Länder.
+              en: The supply chain starts earlier and leads through several countries.
+          - text:
+              de: Dass alles in Bangladesch gewachsen und hergestellt wurde.
+              en: That everything was grown and made in Bangladesh.
+            correct: false
+            info:
+              de: Meist kommen Rohstoffe und Vorprodukte aus anderen Ländern.
+              en: Raw materials and intermediate products mostly come from other countries.
+          - text:
+              de: Dass das Shirt nach Deutschland geflogen wurde.
+              en: That the shirt was flown to Germany.
+            correct: false
+            info:
+              de: Meist fahren Container auf dem Schiff.
+              en: Containers mostly go by ship.
+          - text:
+              de: Dass das Shirt fair hergestellt wurde.
+              en: That the shirt was made fairly.
+            correct: false
+            info:
+              de: Das Etikett sagt nichts über die Arbeitsbedingungen.
+              en: The label says nothing about working conditions.
+        explanation:
+          de: Ein Etikett ist eine Quelle mit begrenztem Inhalt. Es verrät den letzten Schritt, nicht die ganze Kette.
+          en: A label is a source with limited content. It reveals the last step, not the whole chain.
+      - type: single-choice
+        id: rana-plaza
+        text:
+          de: 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, in dem Kleidung für Marken in Europa genäht wurde. Was zeigt das über die Globalisierung?
+          en: In 2013 the factory building Rana Plaza collapsed in Bangladesh, where clothes were sewn for brands in Europe. What does it show about globalisation?
+        options:
+          - text:
+              de: Billige Waren hängen an Arbeitsbedingungen in fernen Ländern, die Käufer nicht sehen.
+              en: Cheap goods depend on working conditions in far-off countries that buyers do not see.
+            correct: true
+            info:
+              de: Danach wurden Sicherheitsregeln und Lieferkettengesetze stärker diskutiert.
+              en: Afterwards safety rules and supply-chain laws were discussed more.
+          - text:
+              de: Globalisierung hat nur Vorteile für alle Beteiligten.
+              en: Globalisation has only advantages for everyone involved.
+            correct: false
+            info:
+              de: Das Unglück zeigt, dass die Vorteile ungleich verteilt sind.
+              en: The disaster shows that the benefits are unevenly shared.
+          - text:
+              de: Fabriken in Asien sind grundsätzlich unsicherer als in Europa.
+              en: Factories in Asia are fundamentally less safe than in Europe.
+            correct: false
+            info:
+              de: Das hängt von Gesetzen und Kontrolle ab, nicht vom Erdteil.
+              en: That depends on laws and inspection, not on the continent.
+          - text:
+              de: Der Einsturz war eine Folge des Kalten Krieges.
+              en: The collapse was a consequence of the Cold War.
+            correct: false
+            info:
+              de: Es war ein Bauunglück in einer Fabrik der Lieferkette.
+              en: It was a building disaster in a factory of the supply chain.
+        explanation:
+          de: "Man muss Vorteile und Folgen zusammen sehen: billigere Kleidung und Arbeitsplätze, aber auch Risiken für die, die sie herstellen."
+          en: "You have to see advantages and consequences together: cheaper clothing and jobs, but also risks for those who make it."
+      - type: single-choice
+        id: urteil-kap2
+        text:
+          de: "Zurück zur Leitfrage: Wer bestimmte nach 1945 die Welt mit – und wie änderte sich das? Welche Antwort ist am besten begründet?"
+          en: "Back to the key question: Who helped to shape the world after 1945 – and how did that change? Which answer is best supported?"
+        options:
+          - text:
+              de: Zuerst bestimmten die zwei Blöcke, dann kamen neue Staaten, ein geeintes Westeuropa und die weltweit verflochtene Wirtschaft dazu.
+              en: First the two blocs decided, then new states, a united Western Europe and the worldwide interwoven economy joined in.
+            correct: true
+            info:
+              de: Die Antwort nennt mehrere Mitspieler und eine Veränderung.
+              en: The answer names several players and a change.
+          - text:
+              de: Die beiden Blöcke bestimmten bis heute allein.
+              en: The two blocs alone decided up to today.
+            correct: false
+            info:
+              de: Die Blöcke gibt es seit 1991 nicht mehr, und neue Staaten wurden wichtig.
+              en: The blocs have not existed since 1991, and new states became important.
+          - text:
+              de: Die Kolonialmächte bestimmten nach 1945 weiter die Welt wie vorher.
+              en: The colonial powers continued to shape the world after 1945 as before.
+            correct: false
+            info:
+              de: Die Kolonialreiche lösten sich bis 1975 weitgehend auf.
+              en: The colonial empires largely dissolved by 1975.
+          - text:
+              de: Nur die Wirtschaft bestimmte die Welt, die Politik spielte keine Rolle mehr.
+              en: Only the economy shaped the world, politics no longer mattered.
+            correct: false
+            info:
+              de: Politische Entscheidungen setzten den Rahmen, zum Beispiel Handelsregeln und Verträge.
+              en: Political decisions set the frame, for example trade rules and treaties.
+        explanation:
+          de: "Eine begründete Antwort verbindet Mitspieler und Wandel. Hier: zwei Blöcke, neue Staaten, Europa und die Wirtschaft."
+          en: "A reasoned answer links players and change. Here: two blocs, new states, Europe and the economy."
+      - type: multiple-choice
+        id: heute
+        text:
+          de: Du hältst ein T-Shirt in der Hand. Was kannst du aus dem Etikett und dem Preis schließen oder prüfen?
+          en: You hold a T-shirt in your hand. What can you conclude or check from the label and the price?
+        options:
+          - text:
+              de: Wo es genäht wurde, steht im Etikett.
+              en: Where it was sewn is on the label.
+            correct: true
+            info:
+              de: Das ist der letzte Schritt der Kette.
+              en: That is the last step of the chain.
+          - text:
+              de: Der niedrige Preis kann heißen, dass Löhne und Kosten in der Lieferkette niedrig waren.
+              en: A low price can mean wages and costs in the supply chain were low.
+            correct: true
+            info:
+              de: Das ist ein Hinweis, kein Beweis.
+              en: That is a hint, not proof.
+          - text:
+              de: Aus dem Etikett erfährst du, wer die Baumwolle angebaut hat.
+              en: From the label you learn who grew the cotton.
+            correct: false
+            info:
+              de: Das steht meist nicht darauf.
+              en: This is usually not on it.
+          - text:
+              de: Aus dem Preis allein weißt du genau, wie die Näherinnen leben.
+              en: From the price alone you know exactly how the seamstresses live.
+            correct: false
+            info:
+              de: Der Preis erlaubt keine so genaue Aussage.
+              en: The price does not allow such an exact statement.
+        explanation:
+          de: Etikett und Preis sind Hinweise. Seit 2023 gilt in Deutschland ein Lieferkettengesetz, das große Firmen zur Sorgfalt verpflichtet.
+          en: Label and price are hints. Since 2023 Germany has a supply chain law that obliges large companies to take care.

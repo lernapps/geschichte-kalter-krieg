@@ -1,0 +1,468 @@
+title:
+  de: Vom Kolonialreich zu neuen Staaten
+  en: From colonial empire to new states
+description:
+  de: An Beispielen erklären, wie Kolonien nach 1945 unabhängig wurden und welche Folgen das bis heute hat.
+  en: Explain with examples how colonies became independent after 1945 and what the consequences are to this day.
+competencies:
+  - entkolonialisierung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine zweite Teilung der Welt
+      en: A second shift in the world
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer bestimmte nach 1945 die Welt mit – und wie änderte sich das?**
+
+            Bisher kennst du zwei Mächte, die die Welt prägten. Auf dieser Seite lernst du eine dritte Veränderung: Du kannst an Beispielen erklären, wie eine Kolonie nach 1945 unabhängig wurde und welche Folgen das bis heute hat.
+          en: |
+            **Key question: Who helped to shape the world after 1945 – and how did that change?**
+
+            So far you know two powers that shaped the world. On this page you learn a third change: you can explain with examples how a colony became independent after 1945 and what the consequences are to this day.
+      - type: definition
+        term:
+          de: Entkolonialisierung
+          en: Decolonisation
+        explanation:
+          de: Der Prozess, in dem Kolonien unabhängige Staaten wurden. Er geschah vor allem zwischen 1945 und 1975.
+          en: The process in which colonies became independent states. It happened mainly between 1945 and 1975.
+      - type: definition
+        term:
+          de: Kolonie
+          en: Colony
+        explanation:
+          de: Ein Gebiet, das von einem fremden Staat beherrscht wird und seine Gesetze nicht selbst macht.
+          en: A territory ruled by a foreign state that does not make its own laws.
+      - type: definition
+        term:
+          de: Selbstbestimmung
+          en: Self-determination
+        explanation:
+          de: Das Recht eines Volkes, selbst über seine Regierung und sein Leben zu entscheiden.
+          en: The right of a people to decide about its own government and life.
+  - type: section
+    id: karte
+    title:
+      de: Die Welt der Kolonien verschwindet
+      en: The world of colonies disappears
+    blocks:
+      - type: text
+        text:
+          de: "Schalte die Karte durch. **Orange** sind Kolonien, die anderen Farben sind neue Staaten nach dem Jahr ihrer Unabhängigkeit. Ein dicker Rand zeigt die neue Welle. Die Karte ist grob: Sie zeigt die heutigen Grenzen, nicht die damaligen."
+          en: "Switch through the map. **Orange** are colonies, the other colours are new states by the year of their independence. A thick border shows the new wave. The map is rough: it shows today's borders, not the borders of the time."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: kk-welt-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: e45
+              name:
+                de: "1945"
+                en: "1945"
+              gebiete:
+                - w60-kol
+                - w75-kol
+                - w90-kol
+              orte:
+                - delhi
+                - jakarta
+              satz:
+                de: "1945: Große Teile Afrikas und Asiens sind Kolonien europäischer Staaten."
+                en: "1945: Large parts of Africa and Asia are colonies of European states."
+              ausschnitt:
+                west: -20
+                ost: 150
+                sued: -35
+                nord: 50
+            - id: e60
+              name:
+                de: "1960"
+                en: "1960"
+              gebiete:
+                - w60-frei
+                - w75-kol
+                - w90-kol
+              orte:
+                - accra
+                - delhi
+                - jakarta
+              satz:
+                de: "Bis 1960: Viele Staaten Asiens und Nordafrikas sind unabhängig. 1960 allein werden 17 Staaten Afrikas unabhängig."
+                en: "By 1960: Many states of Asia and North Africa are independent. In 1960 alone 17 African states become independent."
+              ausschnitt:
+                west: -20
+                ost: 150
+                sued: -35
+                nord: 50
+            - id: e75
+              name:
+                de: "1975"
+                en: "1975"
+              gebiete:
+                - w60-frei
+                - w75-frei
+                - w90-kol
+              orte:
+                - algier
+              satz:
+                de: "Bis 1975: Auch Algerien, Kenia, Angola und Mosambik sind unabhängig."
+                en: "By 1975: Algeria, Kenya, Angola and Mozambique are independent too."
+              ausschnitt:
+                west: -20
+                ost: 150
+                sued: -35
+                nord: 50
+            - id: e90
+              name:
+                de: "1990"
+                en: "1990"
+              gebiete:
+                - w60-frei
+                - w75-frei
+                - w90-frei
+              satz:
+                de: "Bis 1990: Fast alle Kolonien sind unabhängig. Namibia wird 1990 als letzte große Kolonie Afrikas frei."
+                en: "By 1990: Almost all colonies are independent. Namibia becomes free in 1990 as the last large colony in Africa."
+          start: e45
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Karte Afrikas und Asiens in vier Ständen. 1945: Große Gebiete in Orange als Kolonien. 1960: Staaten Asiens und Nordafrikas in Grün unabhängig, 17 Staaten Afrikas. 1975: dazu Algerien, Kenia, Angola und Mosambik in Blaugrün. 1990: auch Namibia und Simbabwe in Violett. Fast alle Kolonien sind unabhängig."
+          en: "Map of Africa and Asia in four states. 1945: large areas in orange as colonies. 1960: states of Asia and North Africa independent in green, 17 states of Africa. 1975: also Algeria, Kenya, Angola and Mozambique in teal. 1990: Namibia and Zimbabwe in purple too. Almost all colonies are independent."
+  - type: section
+    id: gruende
+    title:
+      de: Warum jetzt?
+      en: Why now?
+    blocks:
+      - type: text
+        text:
+          de: Der Zweite Weltkrieg hatte die Kolonialmächte Großbritannien, Frankreich und die Niederlande geschwächt. Unabhängigkeitsbewegungen wuchsen. Die UNO verankerte das Recht auf Selbstbestimmung. Auch die USA und die Sowjetunion lehnten die Kolonialherrschaft offiziell ab. Beide warben im Kalten Krieg um die neuen Staaten.
+          en: The Second World War had weakened the colonial powers Britain, France and the Netherlands. Independence movements grew. The UN anchored the right to self-determination. The USA and the Soviet Union also officially rejected colonial rule. Both courted the new states in the Cold War.
+      - type: quote
+        text:
+          de: „Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts bestimmen sie frei ihren politischen Status und gestalten frei ihre wirtschaftliche, soziale und kulturelle Entwicklung.“
+          en: “All peoples have the right to self-determination; by virtue of that right they freely determine their political status and freely pursue their economic, social and cultural development.”
+        origin:
+          author: Vereinte Nationen
+          work:
+            de: Erklärung zur Unabhängigkeit der Kolonien (Resolution 1514), Absatz 2
+            en: Declaration on the Granting of Independence to Colonial Countries and Peoples (Resolution 1514), paragraph 2
+          year: 1960
+        source:
+          de: "Resolutionstext der UN-Generalversammlung; deutsche Fassung: eigene Übersetzung"
+          en: Resolution text of the UN General Assembly
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Zwei Wege zur Unabhängigkeit: **Ghana**, bis 1957 die britische Kolonie Goldküste, erreichte sie durch Streiks, Wahlen und Verhandlungen. Der Politiker Kwame Nkrumah führte die Bewegung. **Algerien** war für Frankreich ein Teil des eigenen Landes. Dort gab es von 1954 bis 1962 einen Krieg, bis Algerien unabhängig wurde."
+          en: "Two paths to independence: **Ghana**, until 1957 the British colony Gold Coast, reached it through strikes, elections and negotiations. The politician Kwame Nkrumah led the movement. **Algeria** was for France a part of its own country. There was a war there from 1954 to 1962 until Algeria became independent."
+      - type: quote
+        text:
+          de: „Endlich ist der Kampf vorbei! Und so ist Ghana, euer geliebtes Land, für immer frei.“
+          en: “At long last the battle has ended! And thus Ghana, your beloved country, is free for ever.”
+        origin:
+          author: Kwame Nkrumah
+          work:
+            de: Rede zur Unabhängigkeit Ghanas, 6. März 1957
+            en: Speech on Ghana's independence, 6 March 1957
+          year: 1957
+        source:
+          de: "Redeausschnitt, vielfach wiedergegeben; deutsche Fassung: eigene Übersetzung"
+          en: Extract of the speech, widely reproduced
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Nkrumahs Rede
+          en: Source card for Nkrumah's speech
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Ausschnitt aus einer Rede
+              en: An extract from a speech
+          - - de: Wer?
+              en: Who?
+            - de: Kwame Nkrumah, Regierungschef von Ghana
+              en: Kwame Nkrumah, head of government of Ghana
+          - - de: Wann?
+              en: When?
+            - de: 6. März 1957
+              en: 6 March 1957
+          - - de: Für wen?
+              en: For whom?
+            - de: Für die Menschen in Ghana und für die Welt
+              en: For the people of Ghana and for the world
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte die Unabhängigkeit als Sieg feiern
+              en: He wanted to celebrate independence as a victory
+          - - de: Überrest oder Tradition?
+              en: Relic or tradition?
+            - de: "Überrest: Der Wortlaut ist durch Mitschnitte und Berichte belegt."
+              en: "Relic: the wording is documented by recordings and reports."
+      - type: figure
+        image: images/nkrumah-eisenhower-1958.jpg
+        alt:
+          de: Kwame Nkrumah in Doppelreiher lächelt und schüttelt Eisenhower, der mit dem Rücken zur Kamera steht, die Hand.
+          en: Kwame Nkrumah in a double-breasted suit smiles and shakes hands with Eisenhower, who stands with his back to the camera.
+        caption:
+          de: "Ghanas Premierminister Kwame Nkrumah begrüßt US-Präsident Eisenhower, Washington, 23. Juli 1958. Foto: Warren K. Leffler."
+          en: "Ghana's Prime Minister Kwame Nkrumah greets US President Eisenhower, Washington, 23 July 1958. Photo: Warren K. Leffler."
+        source: https://www.loc.gov/item/2023630528/
+        author:
+          de: Warren K. Leffler (U.S. News & World Report)
+          en: Warren K. Leffler (U.S. News & World Report)
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Das Foto zeigt, wie ein neuer Staat auftrat: Nkrumah besuchte 1958 den US-Präsidenten. Im Kalten Krieg warben beide Blöcke um solche Staaten."
+          en: "The photo shows how a new state appeared: in 1958 Nkrumah visited the US president. In the Cold War both blocs courted such states."
+      - type: text
+        text:
+          de: "**Folgen bis heute:** Die Grenzen der neuen Staaten stammten aus der Kolonialzeit und zerschnitten oft Völker. Viele Wirtschaften lieferten vor allem Rohstoffe. Einige Staaten gingen den „dritten Weg“ der Blockfreien: Auf der Konferenz in Bandung 1955 trafen sich 29 Staaten Asiens und Afrikas, die zu keinem Block gehören wollten."
+          en: "**Consequences to this day:** The borders of the new states came from the colonial era and often cut across peoples. Many economies mainly supplied raw materials. Some states took the “third way” of the non-aligned: at the conference in Bandung in 1955, 29 states of Asia and Africa met that did not want to belong to either bloc."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: ursachen
+        text:
+          de: Welche Gründe trugen dazu bei, dass viele Kolonien nach 1945 unabhängig wurden?
+          en: Which reasons helped many colonies become independent after 1945?
+        options:
+          - text:
+              de: Der Weltkrieg hatte die Kolonialmächte geschwächt.
+              en: The world war had weakened the colonial powers.
+            correct: true
+            info:
+              de: Sie hatten weniger Geld und Macht, ihre Kolonien zu halten.
+              en: They had less money and power to hold their colonies.
+          - text:
+              de: Unabhängigkeitsbewegungen forderten Selbstbestimmung.
+              en: Independence movements demanded self-determination.
+            correct: true
+            info:
+              de: Sie nutzten Streiks, Wahlen oder Kämpfe.
+              en: They used strikes, elections or fighting.
+          - text:
+              de: Beide Weltmächte lehnten Kolonialherrschaft offiziell ab.
+              en: Both world powers officially rejected colonial rule.
+            correct: true
+            info:
+              de: Sie warben im Kalten Krieg um die neuen Staaten.
+              en: They courted the new states in the Cold War.
+          - text:
+              de: Die NATO befreite die Kolonien mit Truppen.
+              en: NATO freed the colonies with troops.
+            correct: false
+            info:
+              de: Die Kolonialmächte gehörten selbst der NATO an.
+              en: The colonial powers themselves belonged to NATO.
+          - text:
+              de: Die Kolonialmächte gaben ihre Kolonien freiwillig auf, weil sie sich nicht mehr lohnten.
+              en: The colonial powers gave up their colonies voluntarily because they no longer paid off.
+            correct: false
+            info:
+              de: Oft gaben sie sie erst nach Druck oder Krieg auf, wie in Algerien.
+              en: They often gave them up only after pressure or war, as in Algeria.
+        explanation:
+          de: "Mehrere Ursachen wirkten zusammen: Schwäche der Kolonialmächte, starke Bewegungen vor Ort und der Druck der Weltmächte und der UNO."
+          en: "Several causes worked together: the weakness of the colonial powers, strong movements on the spot and the pressure of the world powers and the UN."
+      - type: matching
+        id: beispiele
+        text:
+          de: Ordne jedem Land zu, wie es unabhängig wurde.
+          en: Match each country to how it became independent.
+        pairs:
+          - left:
+              de: Ghana
+              en: Ghana
+            right:
+              de: 1957 durch Streiks, Wahlen und Verhandlungen
+              en: 1957 through strikes, elections and negotiations
+          - left:
+              de: Algerien
+              en: Algeria
+            right:
+              de: 1962 nach einem langen Krieg gegen Frankreich
+              en: 1962 after a long war against France
+          - left:
+              de: Afrikajahr
+              en: Year of Africa
+            right:
+              de: 1960 wurden 17 Staaten Afrikas frei
+              en: In 1960, 17 African states became free
+        distractors:
+          - de: 1975 nach der Konferenz von Bandung
+            en: 1975 after the Bandung conference
+        explanation:
+          de: "Der Weg zur Unabhängigkeit war verschieden: friedlich oder nach einem Krieg. Das prägte die Staaten danach."
+          en: "The path to independence differed: peaceful or after a war. That shaped the states afterwards."
+      - type: single-choice
+        id: un-quelle
+        text:
+          de: "Die UNO erklärte 1960: „Alle Völker haben das Recht auf Selbstbestimmung.“ Was bewirkte dieser Satz?"
+          en: "In 1960 the UN declared: “All peoples have the right to self-determination.” What did this sentence achieve?"
+        options:
+          - text:
+              de: Er gab den Unabhängigkeitsbewegungen eine rechtliche und moralische Begründung gegenüber den Kolonialmächten.
+              en: It gave the independence movements a legal and moral basis against the colonial powers.
+            correct: true
+            info:
+              de: Er allein beendete die Kolonialherrschaft nicht, aber er erhöhte den Druck.
+              en: It did not end colonial rule on its own, but it raised the pressure.
+          - text:
+              de: Er beendete die Kolonialherrschaft sofort überall.
+              en: It ended colonial rule everywhere at once.
+            correct: false
+            info:
+              de: Viele Kolonien wurden erst Jahre später frei, einige nach Krieg.
+              en: Many colonies became free only years later, some after war.
+          - text:
+              de: Er verpflichtete die USA, Kolonien zu befreien.
+              en: It obliged the USA to liberate colonies.
+            correct: false
+            info:
+              de: Eine solche Pflicht stand nicht im Text.
+              en: No such duty was in the text.
+          - text:
+              de: Er verbot den neuen Staaten, ihre Grenzen zu ändern.
+              en: It forbade the new states to change their borders.
+            correct: false
+            info:
+              de: Davon spricht der Absatz nicht.
+              en: The paragraph does not mention this.
+        explanation:
+          de: Eine Erklärung der UNO ist keine Armee. Ihr Gewicht liegt im Recht und im Ansehen, auf das sich Bewegungen berufen konnten.
+          en: A UN declaration is not an army. Its weight lies in law and reputation, which movements could call upon.
+      - type: single-choice
+        id: foto-1958
+        text:
+          de: Das Foto zeigt Ghanas Premierminister Nkrumah 1958 beim US-Präsidenten. Was sagt es über die Weltlage?
+          en: The photo shows Ghana's prime minister Nkrumah with the US president in 1958. What does it say about the world situation?
+        options:
+          - text:
+              de: "Ein neuer Staat wurde von einer Weltmacht als wichtiger Partner empfangen: Die Blöcke warben um ihn."
+              en: "A new state was received by a world power as an important partner: the blocs courted it."
+            correct: true
+            info:
+              de: "Das gehört zum Kalten Krieg: Jede Seite wollte neue Staaten für sich gewinnen."
+              en: "That belongs to the Cold War: each side wanted to win the new states for itself."
+          - text:
+              de: Ghana war nach 1957 weiter Teil des Britischen Reiches.
+              en: Ghana was still part of the British Empire after 1957.
+            correct: false
+            info:
+              de: Ghana war seit 1957 unabhängig.
+              en: Ghana had been independent since 1957.
+          - text:
+              de: Ghana trat dem Warschauer Pakt bei.
+              en: Ghana joined the Warsaw Pact.
+            correct: false
+            info:
+              de: Ghana gehörte keinem Pakt an.
+              en: Ghana belonged to no pact.
+          - text:
+              de: Die USA wollten Ghana wieder zur Kolonie machen.
+              en: The USA wanted to make Ghana a colony again.
+            correct: false
+            info:
+              de: Das Foto zeigt einen Besuch auf Augenhöhe.
+              en: The photo shows a visit on equal terms.
+        explanation:
+          de: Ein Foto zeigt eine Szene. Was sie bedeutet, erschließt man mit Wissen über die Zeit.
+          en: A photo shows a scene. What it means is worked out with knowledge of the time.
+      - type: ordering
+        id: unabhaengig
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put the events in order, the earliest first.
+        items:
+          - de: Indien und Pakistan werden unabhängig
+            en: India and Pakistan become independent
+          - de: Ghana wird unabhängig
+            en: Ghana becomes independent
+          - de: Viele Staaten Afrikas werden im Afrikajahr unabhängig
+            en: Many African states become independent in the Year of Africa
+          - de: Algerien wird unabhängig
+            en: Algeria becomes independent
+          - de: Angola und Mosambik werden unabhängig
+            en: Angola and Mozambique become independent
+        explanation:
+          de: Indien und Pakistan 1947, Ghana 1957, das Afrikajahr 1960, Algerien 1962, Angola und Mosambik 1975.
+          en: India and Pakistan 1947, Ghana 1957, the Year of Africa 1960, Algeria 1962, Angola and Mozambique 1975.
+      - type: multiple-choice
+        id: folgen
+        text:
+          de: Welche Folgen der Kolonialzeit und der Unabhängigkeit wirken bis heute?
+          en: Which consequences of the colonial era and independence still have an effect today?
+        options:
+          - text:
+              de: Viele Grenzen stammen aus der Kolonialzeit und trennen Völker.
+              en: Many borders come from the colonial era and divide peoples.
+            correct: true
+            info:
+              de: Das kann Streit und Konflikte begünstigen.
+              en: This can favour dispute and conflict.
+          - text:
+              de: Manche Länder hängen stark vom Verkauf einzelner Rohstoffe ab.
+              en: Some countries depend heavily on selling single raw materials.
+            correct: true
+            info:
+              de: Das stammt aus der Kolonialwirtschaft.
+              en: This goes back to the colonial economy.
+          - text:
+              de: Alle neuen Staaten wurden stabile Demokratien.
+              en: All new states became stable democracies.
+            correct: false
+            info:
+              de: Viele erlebten Diktaturen und Bürgerkriege.
+              en: Many experienced dictatorships and civil wars.
+          - text:
+              de: Die ehemaligen Kolonialmächte hatten keinen Einfluss mehr.
+              en: The former colonial powers had no more influence.
+            correct: false
+            info:
+              de: Handel, Sprache und Politik blieben oft eng verbunden.
+              en: Trade, language and politics often stayed closely linked.
+        explanation:
+          de: Die Unabhängigkeit beendete die Herrschaft, aber nicht sofort ihre Folgen für Grenzen, Wirtschaft und Politik.
+          en: Independence ended the rule, but not at once its consequences for borders, economy and politics.

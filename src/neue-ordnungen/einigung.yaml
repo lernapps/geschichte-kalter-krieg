@@ -1,0 +1,418 @@
+title:
+  de: Europa wächst zusammen
+  en: Europe grows together
+description:
+  de: Die wichtigsten Schritte der europäischen Einigung von der Montanunion bis zur Europäischen Union beschreiben.
+  en: Describe the main steps of European integration from the Coal and Steel Community to the European Union.
+competencies:
+  - europaeische-einigung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Aus Feinden werden Partner
+      en: From enemies to partners
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite lernst du die wichtigsten Schritte der **europäischen Einigung** von 1951 bis heute. Dazu gehört die Frage: Wie wurde aus verfeindeten Staaten ein Zusammenschluss?
+
+            Nach zwei Weltkriegen wollten viele Menschen in Westeuropa nie wieder Krieg. Außerdem sahen sie sich im Kalten Krieg zwischen den Blöcken. Ein enger Zusammenschluss sollte sie sicherer und stärker machen.
+          en: |
+            On this page you learn the main steps of **European integration** from 1951 to today. This includes the question: how did enemy states become a union?
+
+            After two world wars many people in Western Europe wanted never to have war again. In the Cold War they also saw themselves between the blocs. A close union was meant to make them safer and stronger.
+      - type: definition
+        term:
+          de: Europäische Einigung
+          en: European integration
+        explanation:
+          de: Der Weg, auf dem europäische Staaten seit 1951 immer enger zusammenarbeiten. Heute gehören dazu die Europäische Union und ihre Regeln.
+          en: The path on which European states have worked ever more closely together since 1951. Today this includes the European Union and its rules.
+      - type: definition
+        term:
+          de: Europäische Union (EU)
+          en: European Union (EU)
+        explanation:
+          de: Der Zusammenschluss von heute 27 Staaten, seit 1993 mit diesem Namen. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt.
+          en: The union of today 27 states, with this name since 1993. The states have common rules and a single market.
+  - type: section
+    id: karte
+    title:
+      de: Die Union wächst
+      en: The union grows
+    blocks:
+      - type: text
+        text:
+          de: Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Staaten, die nie dazugehörten, sind nicht gefärbt.
+          en: Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that never belonged are not coloured.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: europa-grundkarte
+          gebiete:
+            data: kk-europa-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: eu51
+              name:
+                de: 1951 bis 1957
+                en: 1951 to 1957
+              gebiete:
+                - eu-57
+              satz:
+                de: "Die sechs Gründerstaaten: Bundesrepublik Deutschland, Frankreich, Italien, Belgien, die Niederlande und Luxemburg."
+                en: "The six founding states: West Germany, France, Italy, Belgium, the Netherlands and Luxembourg."
+            - id: eu73
+              name:
+                de: "1973"
+                en: "1973"
+              gebiete:
+                - eu-57
+                - eu-73
+                - eu-uk
+              satz:
+                de: "1973: Dänemark, Irland und das Vereinigte Königreich treten bei."
+                en: "1973: Denmark, Ireland and the United Kingdom join."
+            - id: eu86
+              name:
+                de: 1981 und 1986
+                en: 1981 and 1986
+              gebiete:
+                - eu-57
+                - eu-73
+                - eu-uk
+                - eu-81
+              satz:
+                de: Griechenland (1981) sowie Spanien und Portugal (1986) treten bei.
+                en: Greece (1981) and Spain and Portugal (1986) join.
+            - id: eu95
+              name:
+                de: "1995"
+                en: "1995"
+              gebiete:
+                - eu-57
+                - eu-73
+                - eu-uk
+                - eu-81
+                - eu-95
+              satz:
+                de: "1995: Österreich, Finnland und Schweden treten bei. Seit 1993 heißt der Zusammenschluss Europäische Union."
+                en: "1995: Austria, Finland and Sweden join. Since 1993 the union has been called the European Union."
+            - id: eu04
+              name:
+                de: 2004 und 2007
+                en: 2004 and 2007
+              gebiete:
+                - eu-57
+                - eu-73
+                - eu-uk
+                - eu-81
+                - eu-95
+                - eu-04
+              satz:
+                de: 2004 treten zehn Staaten bei, vor allem aus Osteuropa. 2007 folgen Bulgarien und Rumänien.
+                en: In 2004 ten states join, mostly from Eastern Europe. Bulgaria and Romania follow in 2007.
+            - id: eu13
+              name:
+                de: "2013"
+                en: "2013"
+              gebiete:
+                - eu-57
+                - eu-73
+                - eu-uk
+                - eu-81
+                - eu-95
+                - eu-04
+                - eu-13
+              satz:
+                de: "2013: Kroatien tritt bei. Es sind 28 Mitglieder."
+                en: "2013: Croatia joins. There are 28 members."
+            - id: eu20
+              name:
+                de: "2020"
+                en: "2020"
+              gebiete:
+                - eu-57
+                - eu-73
+                - eu-81
+                - eu-95
+                - eu-04
+                - eu-13
+              satz:
+                de: "2020: Das Vereinigte Königreich verlässt die EU. Es bleiben 27 Mitglieder."
+                en: "2020: The United Kingdom leaves the EU. 27 members remain."
+          start: eu51
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Karte Europas.
+              en: Map of Europe.
+        nojs:
+          de: "Karte Europas in sieben Ständen. 1951: sechs Gründerstaaten. 1973: dazu Dänemark, Irland und das Vereinigte Königreich. 1981 und 1986: Griechenland, Spanien, Portugal. 1995: Österreich, Finnland, Schweden. 2004 und 2007: zehn Staaten, dazu Bulgarien und Rumänien. 2013: Kroatien. 2020: ohne das Vereinigte Königreich, 27 Mitglieder."
+          en: "Map of Europe in seven states. 1951: six founding states. 1973: Denmark, Ireland and the United Kingdom added. 1981 and 1986: Greece, Spain, Portugal. 1995: Austria, Finland, Sweden. 2004 and 2007: ten states, plus Bulgaria and Romania. 2013: Croatia. 2020: without the United Kingdom, 27 members."
+  - type: section
+    id: schritte
+    title:
+      de: Die Schritte
+      en: The steps
+    blocks:
+      - type: text
+        text:
+          de: "**1950/51 Montanunion:** Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung. Sechs Staaten gründeten 1951 die Montanunion. **1957 Römische Verträge:** Die sechs gründeten die Europäische Wirtschaftsgemeinschaft mit einem gemeinsamen Markt. **1993 Europäische Union:** Der Vertrag von Maastricht schuf die EU mit gemeinsamer Politik. **2002 Euro:** Der Euro wurde Bargeld. **2004 Osterweiterung:** Nach dem Ende des Ostblocks traten Staaten Osteuropas bei."
+          en: "**1950/51 Coal and Steel Community:** France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament. Six states founded the Coal and Steel Community in 1951. **1957 Treaties of Rome:** The six founded the European Economic Community with a common market. **1993 European Union:** The Maastricht Treaty created the EU with common policies. **2002 Euro:** The euro became cash. **2004 Eastern enlargement:** After the end of the Eastern bloc, states of Eastern Europe joined."
+      - type: quote
+        text:
+          de: "„Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen.“"
+          en: “Europe will not be made all at once, or according to a single plan. It will be built through concrete achievements which first create a de facto solidarity.”
+        origin:
+          author: Robert Schuman
+          work:
+            de: Schuman-Erklärung, 9. Mai 1950
+            en: Schuman Declaration, 9 May 1950
+          year: 1950
+        source:
+          de: Erklärung des französischen Außenministers, Europäische Union (europa.eu)
+          en: Declaration by the French foreign minister, European Union (europa.eu)
+        licence: CC-BY-4.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Schuman-Erklärung
+          en: Source card for the Schuman Declaration
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einer Erklärung
+              en: A sentence from a declaration
+          - - de: Wer?
+              en: Who?
+            - de: Robert Schuman, französischer Außenminister
+              en: Robert Schuman, French foreign minister
+          - - de: Wann?
+              en: When?
+            - de: 9. Mai 1950
+              en: 9 May 1950
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Regierungen und die Öffentlichkeit in Europa
+              en: For governments and the public in Europe
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte Frankreich und Deutschland so verbinden, dass ein Krieg unmöglich wird
+              en: He wanted to link France and Germany so that war becomes impossible
+          - - de: Überrest oder Tradition?
+              en: Relic or tradition?
+            - de: "Überrest: Der Text ist erhalten. Der 9. Mai ist heute der Europatag."
+              en: "Relic: the text survives. 9 May is Europe Day today."
+      - type: text
+        text:
+          de: Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine spätere Deutung.
+          en: The declaration is the source. That it was the beginning of integration is a later interpretation.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: schritte-ordnen
+        text:
+          de: Bringe die Schritte der europäischen Einigung in die richtige Reihenfolge, den frühesten zuerst.
+          en: Put the steps of European integration in the right order, the earliest first.
+        items:
+          - de: Gründung der Montanunion
+            en: Founding of the Coal and Steel Community
+          - de: Römische Verträge
+            en: Treaties of Rome
+          - de: Vertrag von Maastricht
+            en: Maastricht Treaty
+          - de: Euro als Bargeld
+            en: Euro as cash
+          - de: Beitritt von zehn Staaten, vor allem aus Osteuropa
+            en: Ten states join, mostly from Eastern Europe
+        explanation:
+          de: Die Montanunion entstand 1951, die Römischen Verträge 1957, der Vertrag von Maastricht 1992 und die EU 1993. Das Euro-Bargeld kam 2002, die Osterweiterung 2004.
+          en: The Coal and Steel Community arose in 1951, the Treaties of Rome in 1957, the Maastricht Treaty in 1992 and the EU in 1993. Euro cash came in 2002, the eastern enlargement in 2004.
+      - type: single-choice
+        id: kohle-stahl
+        text:
+          de: Warum begann die Einigung ausgerechnet mit Kohle und Stahl?
+          en: Why did integration begin with coal and steel of all things?
+        options:
+          - text:
+              de: Kohle und Stahl waren die einzigen Rohstoffe Europas.
+              en: Coal and steel were the only raw materials in Europe.
+            correct: false
+            info:
+              de: Es gab viele Rohstoffe. Diese beiden waren für die Rüstung entscheidend.
+              en: There were many raw materials. These two were decisive for armament.
+          - text:
+              de: Wer sie gemeinsam verwaltet, kann kaum heimlich aufrüsten. Das machte einen neuen Krieg zwischen Frankreich und Deutschland schwerer.
+              en: Whoever runs them together can hardly arm in secret. That made a new war between France and Germany harder.
+            correct: true
+            info:
+              de: So sollte Vertrauen entstehen.
+              en: This was meant to build trust.
+          - text:
+              de: Die Sowjetunion hatte es verlangt.
+              en: The Soviet Union had demanded it.
+            correct: false
+            info:
+              de: Die Sowjetunion stand dem Westeuropa-Zusammenschluss feindlich gegenüber.
+              en: The Soviet Union was hostile to the union of Western Europe.
+          - text:
+              de: Nur in Frankreich gab es Kohle und Stahl.
+              en: Only France had coal and steel.
+            correct: false
+            info:
+              de: Auch Deutschland, Belgien und Luxemburg hatten viel Kohle und Stahl.
+              en: Germany, Belgium and Luxembourg also had a lot of coal and steel.
+        explanation:
+          de: Der erste Schritt band die Rüstungsrohstoffe zusammen. Aus der wirtschaftlichen Zusammenarbeit sollte politisches Vertrauen wachsen.
+          en: The first step tied the armament raw materials together. Economic cooperation was meant to grow into political trust.
+      - type: single-choice
+        id: solidaritaet
+        text:
+          de: "Schuman sagt: Europa entsteht „durch konkrete Tatsachen, die zunächst eine Solidarität der Tat schaffen“. Was meint er?"
+          en: "Schuman says: Europe will be built “through concrete achievements which first create a de facto solidarity”. What does he mean?"
+        options:
+          - text:
+              de: Statt eines großen Plans zuerst kleine Schritte, bei denen Staaten zusammenarbeiten müssen.
+              en: Instead of one big plan, first small steps in which states have to cooperate.
+            correct: true
+            info:
+              de: Die gemeinsame Verwaltung von Kohle und Stahl war so ein Schritt.
+              en: Running coal and steel together was such a step.
+          - text:
+              de: Alle Staaten Europas sollen sofort zu einem Staat werden.
+              en: All states of Europe should become one state at once.
+            correct: false
+            info:
+              de: "Genau das lehnt der Satz ab: „nicht mit einem Schlage“."
+              en: "That is exactly what the sentence rejects: “not all at once”."
+          - text:
+              de: Europa soll durch Siege im Krieg entstehen.
+              en: Europe should arise through victories in war.
+            correct: false
+            info:
+              de: Es geht um Zusammenarbeit statt Krieg.
+              en: It is about cooperation instead of war.
+          - text:
+              de: Die USA sollen Europa regieren.
+              en: The USA should rule Europe.
+            correct: false
+            info:
+              de: Davon steht nichts im Satz.
+              en: Nothing of this is in the sentence.
+        explanation:
+          de: "Der Satz beschreibt eine Strategie: Vertrauen durch gemeinsame Aufgaben, nicht durch einen Gründungsakt."
+          en: "The sentence describes a strategy: trust through shared tasks, not through a founding act."
+      - type: multiple-choice
+        id: nicht-gruender
+        text:
+          de: Welche dieser Staaten gehörten nicht zu den sechs Gründern der Montanunion?
+          en: Which of these states were not among the six founders of the Coal and Steel Community?
+        options:
+          - text:
+              de: Vereinigtes Königreich
+              en: United Kingdom
+            correct: true
+            info:
+              de: Es trat erst 1973 bei und verließ die EU 2020.
+              en: It joined only in 1973 and left the EU in 2020.
+          - text:
+              de: Spanien
+              en: Spain
+            correct: true
+            info:
+              de: Spanien war bis 1975 eine Diktatur und trat 1986 bei.
+              en: Spain was a dictatorship until 1975 and joined in 1986.
+          - text:
+              de: Italien
+              en: Italy
+            correct: false
+            info:
+              de: Italien war Gründer.
+              en: Italy was a founder.
+          - text:
+              de: Belgien
+              en: Belgium
+            correct: false
+            info:
+              de: Belgien war Gründer.
+              en: Belgium was a founder.
+        explanation:
+          de: Die Gründer waren Frankreich, die Bundesrepublik, Italien, Belgien, die Niederlande und Luxemburg.
+          en: The founders were France, West Germany, Italy, Belgium, the Netherlands and Luxembourg.
+      - type: single-choice
+        id: osten
+        text:
+          de: Warum konnten Staaten Osteuropas erst 2004 beitreten und nicht schon in den 1950er-Jahren?
+          en: Why could states of Eastern Europe join only in 2004 and not in the 1950s?
+        options:
+          - text:
+              de: Sie wollten nie beitreten.
+              en: They never wanted to join.
+            correct: false
+            info:
+              de: Nach 1989 bewarben sich viele Staaten Osteuropas.
+              en: After 1989 many states of Eastern Europe applied.
+          - text:
+              de: Bis 1989 gehörten sie zum Ostblock und waren kommunistisch regiert. Erst danach konnten sie die Aufnahmebedingungen erfüllen.
+              en: Until 1989 they belonged to the Eastern bloc and were ruled by communists. Only afterwards could they meet the conditions for joining.
+            correct: true
+            info:
+              de: Die Einigung des Westens und die Teilung der Blöcke hängen zusammen.
+              en: The unification of the West and the division of the blocs are linked.
+          - text:
+              de: Die EU nahm nie Staaten auf.
+              en: The EU never took in states.
+            correct: false
+            info:
+              de: Sie wuchs mehrfach.
+              en: It grew several times.
+          - text:
+              de: Die Sowjetunion hatte sie 2004 neu gegründet.
+              en: The Soviet Union had founded them anew in 2004.
+            correct: false
+            info:
+              de: Die Sowjetunion gab es seit 1991 nicht mehr.
+              en: The Soviet Union had not existed since 1991.
+        explanation:
+          de: Der Kalte Krieg teilte Europa. Die Erweiterung nach Osten war erst nach seinem Ende möglich.
+          en: The Cold War divided Europe. The enlargement to the east was only possible after it ended.
+      - type: true-false
+        id: gruender-uk
+        text:
+          de: Das Vereinigte Königreich gehörte zu den sechs Gründern der Montanunion.
+          en: The United Kingdom was one of the six founders of the Coal and Steel Community.
+        answer: false
+        explanation:
+          de: Es trat erst 1973 der Europäischen Gemeinschaft bei und verließ die EU 2020.
+          en: It only joined the European Community in 1973 and left the EU in 2020.

@@ -1,0 +1,126 @@
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: Leben unter Kolonialherrschaft und der Welthandel seit 1492."
+  en: "A short recap: life under colonial rule and world trade since 1492."
+recap:
+  - geschichte/leben-in-den-kolonien
+  - geschichte/welthandel
+blocks:
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: familie
+      abschnitt:
+        von: 1945
+        bis: 2005
+        name:
+          de: Neue Ordnungen
+          en: New orders
+      ereignisse:
+        - name:
+            de: Ghana unabhängig, Römische Verträge
+            en: Ghana independent, Treaties of Rome
+          jahr: 1957
+        - name:
+            de: Afrikajahr
+            en: Year of Africa
+          jahr: 1960
+        - name:
+            de: Europäische Union
+            en: European Union
+          jahr: 1993
+        - name:
+            de: Osterweiterung der EU
+            en: EU enlargement to the east
+          jahr: 2004
+      texte:
+        massstab:
+          de: "Maßstab: eine Familie"
+          en: "Scale: a family"
+        kaestchen:
+          de: Ein Kästchen sind zehn Jahre.
+          en: One box is ten years.
+        satz:
+          de: Zeitstrahl von 1945 bis 2005. Eingetragen sind 1957 Ghana wird unabhängig und die Römischen Verträge, 1960 das Afrikajahr, 1993 die Europäische Union und 2004 die Erweiterung der EU nach Osten.
+          en: Timeline from 1945 to 2005. Marked are 1957 Ghana becomes independent and the Treaties of Rome, 1960 the Year of Africa, 1993 the European Union and 2004 the enlargement of the EU to the east.
+        ur:
+          de: Ur­ge­schich­te
+          en: Pre­his­tory
+        antike:
+          de: Antike
+          en: Ancient times
+        mittelalter:
+          de: Mittel­alter
+          en: Middle Ages
+        neuzeit:
+          de: Neuzeit
+          en: Modern times
+        schrift:
+          de: ca. 3000 v. Chr.
+          en: about 3000 BC
+        christi:
+          de: Christi Geburt
+          en: Birth of Christ
+        heute:
+          de: heute
+          en: today
+        vChr:
+          de: v. Chr.
+          en: BC
+        ereignisse:
+          de: "Eingetragen:"
+          en: "Marked:"
+        davor:
+          de: "Davor schon eingetragen:"
+          en: "Already marked before:"
+    nojs:
+      de: "Zeitstrahl von 1945 bis 2005 in Jahrzehnten. Eingetragen: 1957 Ghana unabhängig und Römische Verträge, 1960 Afrikajahr, 1993 Europäische Union, 2004 Osterweiterung der EU."
+      en: "Timeline from 1945 to 2005 in decades. Marked: 1957 Ghana independent and Treaties of Rome, 1960 Year of Africa, 1993 European Union, 2004 EU enlargement to the east."
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Dieses Kapitel baut darauf auf.
+
+        **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete. Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens. Die Menschen dort hatten wenig Rechte. Rohstoffe und Gewinne gingen nach Europa.
+
+        **Entstehung des Welthandels:** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden. Kurz: Schiffe brachten Waren, Pflanzen und Menschen über die Meere. Daraus wuchs ein Handel, der Kontinente verband.
+      en: |
+        Can you do this already? This chapter builds on it.
+
+        **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies. In short: European states ruled large parts of Africa and Asia. The people there had few rights. Raw materials and profits went to Europe.
+
+        **Emergence of global trade:** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely. In short: ships carried goods, plants and people across the seas. From this grew a trade that connected continents.
+  - type: self-test
+    question:
+      de: Wohin gingen in den Kolonien die Gewinne meist?
+      en: Where did the profits from the colonies mostly go?
+    options:
+      - text:
+          de: Nach Europa, in die Kolonialmächte.
+          en: To Europe, to the colonial powers.
+        correct: true
+        info:
+          de: Ja, darum gab es später Streit um die Folgen.
+          en: Yes, so there was later dispute about the consequences.
+      - text:
+          de: Zu den Menschen in den Kolonien.
+          en: To the people in the colonies.
+        correct: false
+        info:
+          de: Sie hatten wenig davon.
+          en: They had little of it.
+      - text:
+          de: In die USA und die Sowjetunion.
+          en: To the USA and the Soviet Union.
+        correct: false
+        info:
+          de: Das war die Zeit nach 1945, nicht die Kolonialzeit.
+          en: That was the time after 1945, not the colonial era.
+    right:
+      de: Gut. Du kannst weitermachen.
+      en: Good. You can go on.
+    wrong:
+      de: Lies oben noch einmal nach. Dann geht es weiter.
+      en: Read the text above once more. Then go on.
