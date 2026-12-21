@@ -1,0 +1,495 @@
+title:
+  de: Stellvertreterkriege
+  en: Proxy wars
+description:
+  de: Erklären, was ein Stellvertreterkrieg ist, an den Beispielen Korea, Vietnam und Afghanistan.
+  en: Explain what a proxy war is, using the examples of Korea, Vietnam and Afghanistan.
+competencies:
+  - stellvertreterkrieg
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Kein Krieg zwischen den Großmächten
+      en: No war between the great powers
+    blocks:
+      - type: text
+        text:
+          de: |
+            Du weißt: Die USA und die Sowjetunion haben nie direkt gegeneinander Krieg geführt. Aber es gab viele Kriege. Auf dieser Seite lernst du, warum, und du kannst danach erklären, was ein **Stellvertreterkrieg** ist.
+
+            Beide Großmächte hatten **Atomwaffen**. Ein Krieg zwischen ihnen hätte beide zerstören können. Darum kämpften sie in anderen Ländern. Dort unterstützten sie verschiedene Seiten mit Waffen, Geld, Beratern oder Soldaten.
+          en: |
+            You know: the USA and the Soviet Union never fought each other directly. But there were many wars. On this page you learn why, and afterwards you can explain what a **proxy war** is.
+
+            Both great powers had **nuclear weapons**. A war between them could have destroyed both. So they fought in other countries. There they supported different sides with weapons, money, advisers or soldiers.
+      - type: definition
+        term:
+          de: Stellvertreterkrieg
+          en: Proxy war
+        explanation:
+          de: Ein Krieg in einem anderen Land, in dem Großmächte nicht selbst gegeneinander kämpfen, sondern verschiedene Seiten unterstützen.
+          en: A war in another country in which great powers do not fight each other themselves but support different sides.
+      - type: definition
+        term:
+          de: Atomwaffen
+          en: Nuclear weapons
+        explanation:
+          de: Waffen, die durch Kernspaltung eine riesige Sprengkraft haben. Die USA hatten sie seit 1945, die Sowjetunion seit 1949.
+          en: Weapons with huge explosive power from nuclear fission. The USA had them from 1945, the Soviet Union from 1949.
+  - type: section
+    id: karte
+    title:
+      de: Drei Schauplätze
+      en: Three battlefields
+    blocks:
+      - type: text
+        text:
+          de: |
+            Schalte durch die drei Kriege. **Korea 1950 bis 1953:** Nordkorea griff Südkorea an. China schickte ab Herbst 1950 Soldaten in den Norden. Die USA führten die UNO-Truppen im Süden. Der Krieg endete mit einem Waffenstillstand, Korea blieb geteilt. Es starben mehrere Millionen Menschen.
+
+            **Vietnam bis 1975:** Das Land war seit 1954 geteilt. Die USA schickten ab 1965 eigene Kampftruppen nach Südvietnam. Sie zogen 1973 ab, 1975 fiel Südvietnam. **Afghanistan 1979 bis 1989:** Hier marschierte die Sowjetunion selbst ein. Die USA unterstützten ihre Gegner mit Waffen.
+          en: |
+            Switch through the three wars. **Korea 1950 to 1953:** North Korea attacked South Korea. China sent soldiers to the North from autumn 1950. The USA led the UN troops in the South. The war ended with a ceasefire and Korea stayed divided. Several million people died.
+
+            **Vietnam until 1975:** The country had been divided since 1954. From 1965 the USA sent its own combat troops to South Vietnam. They left in 1973, and South Vietnam fell in 1975. **Afghanistan 1979 to 1989:** Here the Soviet Union invaded itself. The USA supported its opponents with weapons.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: kk-welt-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: korea
+              name:
+                de: Korea 1950
+                en: Korea 1950
+              gebiete:
+                - s-nordkorea
+                - s-suedkorea
+                - s-china
+              orte:
+                - seoul
+                - pjoengjang
+              satz:
+                de: "Korea 1950: Nordkorea greift Südkorea an. Die Sowjetunion und China helfen dem Norden. Die USA führen die UNO-Truppen im Süden an."
+                en: "Korea 1950: North Korea attacks South Korea. The Soviet Union and China help the North. The USA leads the UN troops in the South."
+              ausschnitt:
+                west: 95
+                ost: 150
+                sued: 15
+                nord: 55
+            - id: vietnam
+              name:
+                de: Vietnam 1965
+                en: Vietnam 1965
+              gebiete:
+                - s-vietnam-nord
+                - s-vietnam-sued
+              orte:
+                - hanoi
+                - saigon
+              satz:
+                de: "Vietnam 1965: Das kommunistische Nordvietnam kämpft gegen Südvietnam. Die Sowjetunion und China liefern Waffen in den Norden. Die USA schicken eigene Soldaten in den Süden."
+                en: "Vietnam 1965: Communist North Vietnam fights South Vietnam. The Soviet Union and China send weapons to the North. The USA sends its own soldiers to the South."
+              ausschnitt:
+                west: 95
+                ost: 125
+                sued: 5
+                nord: 30
+            - id: afghanistan
+              name:
+                de: Afghanistan 1979
+                en: Afghanistan 1979
+              gebiete:
+                - s-afghanistan
+                - s-udssr
+              orte:
+                - kabul
+              satz:
+                de: "Afghanistan 1979: Die Sowjetunion marschiert ein. Die USA liefern den Gegnern der Sowjets Waffen."
+                en: "Afghanistan 1979: The Soviet Union invades. The USA supplies weapons to the opponents of the Soviets."
+              ausschnitt:
+                west: 40
+                ost: 100
+                sued: 15
+                nord: 52
+          start: korea
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Karte mit drei Schauplätzen. Korea 1950: Nordkorea mit Hauptstadt Pjöngjang in Rot, Südkorea mit Seoul in Blau, China in Orange. Vietnam 1965: Nordvietnam mit Hanoi in Rot, Südvietnam mit Saigon in Blau. Afghanistan 1979 in Grün, die Sowjetunion in Rot."
+          en: "Map with three battlefields. Korea 1950: North Korea with Pyongyang in red, South Korea with Seoul in blue, China in orange. Vietnam 1965: North Vietnam with Hanoi in red, South Vietnam with Saigon in blue. Afghanistan 1979 in green, the Soviet Union in red."
+  - type: section
+    id: quelle
+    title:
+      de: Warum half die USA in Vietnam?
+      en: Why did the USA help in Vietnam?
+    blocks:
+      - type: text
+        text:
+          de: "Präsident Eisenhower erklärte 1954, warum seine Regierung Südostasien wichtig fand. Er benutzte ein Bild:"
+          en: "In 1954 President Eisenhower explained why his government thought Southeast Asia mattered. He used an image:"
+      - type: quote
+        text:
+          de: „Ihr habt eine Reihe aufgestellter Dominosteine. Ihr stoßt den ersten um, und dann ist sicher, dass der letzte sehr schnell umfällt.“
+          en: “You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly.”
+        origin:
+          author: Dwight D. Eisenhower
+          work:
+            de: Pressekonferenz, 7. April 1954
+            en: Press conference, 7 April 1954
+          year: 1954
+        source:
+          de: "Public Papers of the Presidents; deutsche Fassung: eigene Übersetzung"
+          en: Public Papers of the Presidents
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Eisenhowers Rede
+          en: Source card for Eisenhower's remark
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einer Pressekonferenz
+              en: A sentence from a press conference
+          - - de: Wer?
+              en: Who?
+            - de: Dwight D. Eisenhower, Präsident der USA
+              en: Dwight D. Eisenhower, President of the USA
+          - - de: Wann?
+              en: When?
+            - de: 7. April 1954
+              en: 7 April 1954
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Journalisten und die amerikanische Öffentlichkeit
+              en: For journalists and the American public
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte erklären, warum die USA in Indochina helfen sollten
+              en: He wanted to explain why the USA should help in Indochina
+          - - de: Überrest oder Tradition?
+              en: Relic or tradition?
+            - de: "Überrest: Das Protokoll ist erhalten. Der Satz heißt später „Domino-Theorie“."
+              en: "Relic: the transcript survives. The sentence later became known as the “domino theory”."
+      - type: text
+        text:
+          de: "Die Idee heißt **Domino-Theorie**: Wird ein Land kommunistisch, folgen die Nachbarländer. Aus dieser Angst unterstützte die USA Südvietnam. Ob die Theorie stimmte, ist unter Fachleuten bis heute umstritten."
+          en: "The idea is called the **domino theory**: if one country becomes communist, its neighbours follow. Out of this fear the USA supported South Vietnam. Whether the theory was right is still disputed among experts."
+  - type: section
+    id: foto
+    title:
+      de: Ein Foto lesen
+      en: Reading a photo
+    blocks:
+      - type: figure
+        image: images/vietnam-huey-landung-1966.jpg
+        alt:
+          de: Drei bewaffnete US-Soldaten laufen geduckt über ein Feld, hinter ihnen landen und starten mehrere Hubschrauber vom Typ Huey.
+          en: Three armed US soldiers run crouching across a field, several Huey helicopters landing and taking off behind them.
+        caption:
+          de: "Foto der US-Armee: Soldaten springen 1966 bei Cu Chi in Südvietnam aus Hubschraubern. Die Armee veröffentlichte es später."
+          en: "US Army photo: soldiers jump from helicopters near Cu Chi in South Vietnam in 1966. The army published it later."
+        source: https://www.dvidshub.net/image/8754359/wasnt-just-napalm-tale-huey-and-cobra-vietnam
+        author:
+          de: US-Armee (Fotograf unbekannt)
+          en: US Army (photographer unknown)
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: Ein Foto zeigt nur einen Ausschnitt. Dieses Foto hat die US-Armee gemacht, und sie hat es veröffentlicht. Es zeigt die Soldaten bei der Arbeit.
+          en: A photo only shows a part. The US Army took this photo and published it. It shows the soldiers at work.
+  - type: section
+    id: barometer
+    title:
+      de: Dein Krisenbarometer
+      en: Your crisis barometer
+    blocks:
+      - type: text
+        text:
+          de: Der Koreakrieg ist die zweite Krise auf deinem Barometer. Du hast vorher die Berlin-Blockade eingestuft.
+          en: The Korean War is the second crisis on your barometer. Before, you rated the Berlin Blockade.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: Entspannung
+              en: Détente
+            - de: Spannung
+              en: Tension
+            - de: Gefährliche Krise
+              en: Dangerous crisis
+            - de: Kriegsgefahr
+              en: Danger of war
+            - de: Am Rand eines Atomkriegs
+              en: On the brink of nuclear war
+          punkte:
+            - jahr: 1948
+              name:
+                de: Berlin-Blockade
+                en: Berlin Blockade
+              stufe: 3
+            - jahr: 1950
+              name:
+                de: Koreakrieg
+                en: Korean War
+              stufe: 4
+          texte:
+            titel:
+              de: Krisenbarometer
+              en: Crisis barometer
+            satz:
+              de: "Krisenbarometer mit zwei Punkten: Berlin-Blockade 1948 auf Stufe 3 und Koreakrieg 1950 auf Stufe 4. Als Nächstes: Kubakrise 1962."
+              en: "Crisis barometer with two points: Berlin Blockade 1948 at level 3 and Korean War 1950 at level 4. Next: Cuban Missile Crisis 1962."
+            offen:
+              de: "Als Nächstes schätzt du:"
+              en: "Next you rate:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+          offen:
+            jahr: 1962
+            name:
+              de: Kubakrise
+              en: Cuban Missile Crisis
+        nojs:
+          de: "Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade, Stufe 3. 1950 Koreakrieg, Stufe 4. Als Nächstes: 1962 Kubakrise."
+          en: "Crisis barometer with five levels. Marked: 1948 Berlin Blockade, level 3. 1950 Korean War, level 4. Next: 1962 Cuban Missile Crisis."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: merkmale
+        text:
+          de: Welche Merkmale machen den Koreakrieg zu einem Stellvertreterkrieg?
+          en: Which features make the Korean War a proxy war?
+        options:
+          - text:
+              de: Die Großmächte unterstützten verschiedene Seiten.
+              en: The great powers supported different sides.
+            correct: true
+            info:
+              de: Die Sowjetunion und China halfen dem Norden, die USA dem Süden.
+              en: The Soviet Union and China helped the North, the USA the South.
+          - text:
+              de: Gekämpft wurde in einem anderen Land, nicht in den USA oder der Sowjetunion.
+              en: The fighting took place in another country, not in the USA or the Soviet Union.
+            correct: true
+            info:
+              de: Das Land und seine Bevölkerung trugen die Folgen.
+              en: The country and its people bore the consequences.
+          - text:
+              de: Die USA und die Sowjetunion erklärten sich gegenseitig den Krieg.
+              en: The USA and the Soviet Union declared war on each other.
+            correct: false
+            info:
+              de: Es gab nie eine Kriegserklärung zwischen den Großmächten.
+              en: There was never a declaration of war between the great powers.
+          - text:
+              de: Die Großmächte hielten sich völlig heraus.
+              en: The great powers stayed completely out of it.
+            correct: false
+            info:
+              de: Sie halfen mit Waffen, Beratern oder Soldaten und waren stark beteiligt.
+              en: They helped with weapons, advisers or soldiers and were deeply involved.
+        explanation:
+          de: Ein Stellvertreterkrieg verlegt den Streit der Großmächte in ein anderes Land. Das Risiko eines direkten Atomkriegs sinkt, die Opfer vor Ort tragen die Last.
+          en: A proxy war moves the dispute of the great powers into another country. The risk of a direct nuclear war falls, and the people there bear the burden.
+      - type: single-choice
+        id: domino
+        text:
+          de: "Eisenhower sagt 1954: „Ihr stoßt den ersten Dominostein um, und der letzte fällt sehr schnell.“ Was folgte für die USA aus dieser Sicht?"
+          en: "Eisenhower says in 1954: “You knock over the first domino, and the last one falls very quickly.” What followed for the USA from this view?"
+        options:
+          - text:
+              de: Sie wollten verhindern, dass ein Land nach dem anderen kommunistisch wird, und halfen deshalb Südvietnam.
+              en: They wanted to stop one country after another turning communist, so they helped South Vietnam.
+            correct: true
+            info:
+              de: Das ist die Domino-Theorie.
+              en: This is the domino theory.
+          - text:
+              de: Sie wollten Vietnam erobern und zu einer amerikanischen Kolonie machen.
+              en: They wanted to conquer Vietnam and make it an American colony.
+            correct: false
+            info:
+              de: Eine Eroberung war nicht das erklärte Ziel. Kritiker sahen andere Motive, aber nicht dieses Zitat.
+              en: Conquest was not the stated aim. Critics saw other motives, but not in this quote.
+          - text:
+              de: Sie wollten Rohstoffe in Vietnam für die eigene Industrie sichern.
+              en: They wanted to secure raw materials in Vietnam for their own industry.
+            correct: false
+            info:
+              de: Davon spricht das Zitat nicht. Es geht um die Ausbreitung des Kommunismus.
+              en: The quote does not mention this. It is about the spread of communism.
+          - text:
+              de: Sie wollten die Sowjetunion zu einem Krieg auf eigenem Boden zwingen.
+              en: They wanted to force the Soviet Union into a war on its own soil.
+            correct: false
+            info:
+              de: Das Zitat nennt Nachbarländer, nicht die Sowjetunion selbst.
+              en: The quote names neighbouring countries, not the Soviet Union itself.
+        explanation:
+          de: "Das Bild vom Dominostein meint eine Kettenreaktion: Fällt ein Land an den Kommunismus, folgen die anderen. So begründeten die USA ihr Eingreifen."
+          en: "The domino image means a chain reaction: if one country falls to communism, the others follow. This is how the USA justified its intervention."
+      - type: single-choice
+        id: foto-lesen
+        text:
+          de: Das Foto zeigt US-Soldaten in Südvietnam 1966. Die US-Armee hat es aufgenommen und veröffentlicht. Was lässt sich daraus sagen?
+          en: The photo shows US soldiers in South Vietnam in 1966. The US Army took and published it. What can be said from it?
+        options:
+          - text:
+              de: Es zeigt die Sicht der US-Armee auf ihren Einsatz. Die Menschen in Vietnam und die Opfer des Krieges sieht man nicht.
+              en: It shows the US Army's view of its operation. The people of Vietnam and the victims of the war are not seen.
+            correct: true
+            info:
+              de: Wer ein Foto aufnimmt und veröffentlicht, wählt den Ausschnitt.
+              en: Whoever takes and publishes a photo chooses the frame.
+          - text:
+              de: Es zeigt neutral den ganzen Vietnamkrieg.
+              en: It shows the whole Vietnam War neutrally.
+            correct: false
+            info:
+              de: Ein Foto zeigt nur einen Augenblick und einen Ort.
+              en: A photo shows only a moment and a place.
+          - text:
+              de: Es beweist, dass der Krieg für die USA leicht zu gewinnen war.
+              en: It proves that the war was easy for the USA to win.
+            correct: false
+            info:
+              de: Das Foto sagt nichts über Sieg oder Niederlage.
+              en: The photo says nothing about victory or defeat.
+          - text:
+              de: Es stammt von der nordvietnamesischen Seite.
+              en: It comes from the North Vietnamese side.
+            correct: false
+            info:
+              de: Die Quelle ist die US-Armee.
+              en: The source is the US Army.
+        explanation:
+          de: "Eine Quelle wird erst durch ihre Herkunft lesbar: Wer hat sie gemacht, und was zeigt sie bewusst nicht?"
+          en: "A source becomes readable through its origin: who made it, and what does it deliberately not show?"
+      - type: matching
+        id: kriege
+        text:
+          de: Ordne jedem Krieg zu, was seine Besonderheit war.
+          en: Match each war to what made it special.
+        pairs:
+          - left:
+              de: Koreakrieg
+              en: Korean War
+            right:
+              de: China schickte Soldaten an die Seite des Nordens
+              en: China sent soldiers to the side of the North
+          - left:
+              de: Vietnamkrieg
+              en: Vietnam War
+            right:
+              de: Die USA schickten ab 1965 eigene Kampftruppen
+              en: From 1965 the USA sent its own combat troops
+          - left:
+              de: Afghanistankrieg
+              en: Afghanistan war
+            right:
+              de: Die Sowjetunion marschierte selbst ein
+              en: The Soviet Union invaded itself
+        distractors:
+          - de: Die NATO schickte ihre gesamte Armee
+            en: NATO sent its entire army
+        explanation:
+          de: In jedem Krieg war eine Großmacht stärker beteiligt als in den anderen. Trotzdem standen sich Soldaten der USA und der Sowjetunion nie offen gegenüber.
+          en: In each war a great power was more directly involved than in the others. Still, soldiers of the USA and the Soviet Union never faced each other openly.
+      - type: true-false
+        id: frieden
+        text:
+          de: Der Koreakrieg endete 1953 mit einem Friedensvertrag, danach war Korea wieder ein Staat.
+          en: The Korean War ended in 1953 with a peace treaty, and afterwards Korea was one state again.
+        answer: false
+        explanation:
+          de: Es gab nur einen Waffenstillstand, bis heute keinen Friedensvertrag. Nordkorea und Südkorea sind getrennte Staaten.
+          en: There was only a ceasefire, and still no peace treaty today. North and South Korea are separate states.
+      - type: ordering
+        id: kriegsfolge
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put the events in order, the earliest first.
+        items:
+          - de: Nordkorea greift Südkorea an
+            en: North Korea attacks South Korea
+          - de: Die USA schicken Kampftruppen nach Südvietnam
+            en: The USA sends combat troops to South Vietnam
+          - de: Die Sowjetunion marschiert in Afghanistan ein
+            en: The Soviet Union invades Afghanistan
+        explanation:
+          de: Der Koreakrieg begann 1950. Die USA schickten ab 1965 Kampftruppen nach Vietnam. Die Sowjetunion marschierte im Dezember 1979 in Afghanistan ein.
+          en: The Korean War began in 1950. The USA sent combat troops to Vietnam from 1965. The Soviet Union invaded Afghanistan in December 1979.
+      - type: multiple-choice
+        id: barometer-korea
+        text:
+          de: Du ordnest den Koreakrieg auf Stufe 4 „Kriegsgefahr“ ein. Welche Argumente stützen diese Stufe besser als Stufe 2 „Spannung“?
+          en: You rate the Korean War at level 4 “danger of war”. Which arguments support this level better than level 2 “tension”?
+        options:
+          - text:
+              de: Soldaten der USA und Chinas kämpften gegeneinander, zum ersten Mal in großem Umfang.
+              en: Soldiers of the USA and China fought each other, for the first time on a large scale.
+            correct: true
+            info:
+              de: Das war ein direkter Zusammenstoß von Großmächten, auch wenn die USA und China nicht offiziell im Krieg waren.
+              en: This was a direct clash between great powers, even if the USA and China were not officially at war.
+          - text:
+              de: Beide Seiten hatten Atomwaffen, und in den USA wurde ihr Einsatz erwogen.
+              en: Both sides had nuclear weapons, and in the USA their use was considered.
+            correct: true
+            info:
+              de: Präsident Truman sagte im November 1950, ein Einsatz werde geprüft. Er wurde nicht beschlossen.
+              en: President Truman said in November 1950 that their use was under consideration. It was not decided.
+          - text:
+              de: Die Großmächte griffen nicht ein.
+              en: The great powers did not intervene.
+            correct: false
+            info:
+              de: Sie griffen ein, das war gerade das Problem.
+              en: They did intervene, which was the very problem.
+          - text:
+              de: Es starben nur wenige Menschen.
+              en: Only a few people died.
+            correct: false
+            info:
+              de: Es starben mehrere Millionen. Aber die Zahl der Toten sagt nicht allein, wie nah die Welt am Atomkrieg war.
+              en: Several million died. But the number of dead alone does not say how close the world was to nuclear war.
+        explanation:
+          de: Die Kriegsgefahr war hoch, weil sich Großmächte direkt gegenüberstanden und Atomwaffen im Spiel waren. Ein Atomkrieg wurde aber vermieden.
+          en: The danger of war was high because great powers faced each other directly and nuclear weapons were involved. A nuclear war was avoided.

@@ -181,44 +181,31 @@ blocks:
           de: NATO und Warschauer Pakt im Vergleich
           en: NATO and the Warsaw Pact compared
         header:
-          - de: Merkmal
-            en: Feature
           - de: NATO
             en: NATO
-          - de: Pakt
-            en: Pact
-        rowHeaders: true
+          - de: Warschauer Pakt
+            en: Warsaw Pact
         rows:
-          - - de: Gegründet
-              en: Founded
-            - de: 1949, Washington
-              en: 1949, Washington
-            - de: 1955, Warschau
-              en: 1955, Warsaw
-          - - de: Führungsmacht
-              en: Leading power
-            - de: USA
-              en: USA
-            - de: Sowjetunion
-              en: Soviet Union
-          - - de: Mitglieder
-              en: Members
-            - de: 12 zu Beginn
-              en: 12 at first
-            - de: 8 zu Beginn
-              en: 8 at first
-          - - de: Anlass
-              en: Occasion
-            - de: Angst vor dem Osten
-              en: Fear of the East
-            - de: BRD in der NATO
-              en: West Germany in NATO
-          - - de: Ende
-              en: End
-            - de: besteht noch
-              en: still exists
+          - - de: Gegründet 1949, Washington
+              en: Founded 1949, Washington
+            - de: Gegründet 1955, Warschau
+              en: Founded 1955, Warsaw
+          - - de: "Führung: USA"
+              en: Led by the USA
+            - de: "Führung: Sowjetunion"
+              en: Led by the Soviet Union
+          - - de: 12 Mitglieder zu Beginn
+              en: 12 members at first
+            - de: 8 Mitglieder zu Beginn
+              en: 8 members at first
+          - - de: "Anlass: Angst vor dem Osten"
+              en: "Reason: fear of the East"
+            - de: "Anlass: BRD in der NATO"
+              en: "Reason: West Germany in NATO"
+          - - de: Besteht noch
+              en: Still exists
             - de: 1991 aufgelöst
-              en: dissolved 1991
+              en: Dissolved in 1991
       - type: text
         text:
           de: "Beide Bündnisse versprachen sich Hilfe. So steht es in ihren Verträgen:"
