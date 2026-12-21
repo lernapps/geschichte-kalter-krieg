@@ -1,0 +1,469 @@
+title:
+  de: "Kubakrise: 13 Tage im Oktober 1962"
+  en: "Cuban Missile Crisis: 13 days in October 1962"
+description:
+  de: Die Entscheidungen der 13 Tage nachvollziehen, die Lösung erklären und die Krise beurteilen.
+  en: Retrace the decisions of the 13 days, explain the solution and judge the crisis.
+competencies:
+  - kuba-krise
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Du bist bei den Beratungen dabei
+      en: You are in the meetings
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie?** Hier beantwortest du sie am Beispiel der Kubakrise.
+
+            Vom 16. bis 28. Oktober 1962 liefen **13 Tage**, in denen Politiker beider Seiten entscheiden mussten. Bei jeder Entscheidung wählst du, was die Berater abwägten. Du bekommst danach erklärt, was wirklich geschah. Punkte gibt es nicht: Es geht darum, die Gründe zu verstehen. Wichtig ist: Hier sprichst du nicht als Kennedy. Du prüfst, welche Wege es gab.
+          en: |
+            **Key question: How close did the world come to war in the Cold War – and why did it never happen?** Here you answer it with the example of the Cuban Missile Crisis.
+
+            From 16 to 28 October 1962 there were **13 days** in which politicians on both sides had to decide. At each decision you choose what the advisers weighed up. Afterwards you are told what really happened. There are no points: the aim is to understand the reasons. You do not speak as Kennedy. You check which paths there were.
+  - type: section
+    id: sperre
+    title:
+      de: "16. bis 22. Oktober: Was tun?"
+      en: "16 to 22 October: what to do?"
+    blocks:
+      - type: text
+        text:
+          de: "Am 16. Oktober sahen Kennedy und seine Berater die Fotos. Sie berieten in einer kleinen Gruppe im Geheimen. Es gab fünf Wege: nichts tun, nur verhandeln, die Anlagen aus der Luft bombardieren, Kuba besetzen oder die Insel mit Schiffen absperren."
+          en: "On 16 October Kennedy and his advisers saw the photos. They met in a small group in secret. There were five paths: do nothing, only negotiate, bomb the sites from the air, invade Cuba or cut the island off with ships."
+      - type: single-choice
+        id: sperre-entscheid
+        text:
+          de: Die Berater wogen die Wege gegeneinander ab. Wofür entschied sich Kennedy am Ende?
+          en: The advisers weighed the paths against each other. What did Kennedy decide in the end?
+        options:
+          - text:
+              de: Er wartete ab und tat zunächst nichts.
+              en: He waited and did nothing at first.
+            correct: false
+            info:
+              de: Das hätte der Sowjetunion Zeit gegeben, die Raketen einsatzbereit zu machen.
+              en: That would have given the Soviet Union time to make the missiles ready.
+          - text:
+              de: Er ließ die Raketenanlagen aus der Luft bombardieren.
+              en: He had the missile sites bombed from the air.
+            correct: false
+            info:
+              de: Das forderten Militärs. Es hätte sowjetische Soldaten getötet und eine Antwort auslösen können.
+              en: Military men demanded it. It would have killed Soviet soldiers and could have triggered a response.
+          - text:
+              de: Er ließ Kuba mit Truppen besetzen.
+              en: He had Cuba invaded with troops.
+            correct: false
+            info:
+              de: Eine Invasion hätte sehr viele Opfer gefordert und die sowjetischen Truppen auf Kuba getroffen.
+              en: An invasion would have cost many lives and hit the Soviet troops on Cuba.
+          - text:
+              de: Er ließ Kuba mit Schiffen absperren und bot Verhandlungen an.
+              en: He had Cuba cut off by ships and offered negotiations.
+            correct: true
+            info:
+              de: Er nannte es „Quarantäne“, weil „Blockade“ nach Krieg klingt. Es war ein Mittelweg ohne sofortige Gewalt.
+              en: He called it a “quarantine” because “blockade” sounds like war. It was a middle way without immediate violence.
+        explanation:
+          de: Kennedy wählte die Seesperre. Sie zeigte Entschlossenheit, ließ aber Zeit für Verhandlungen. Am 22. Oktober verkündete er sie im Fernsehen.
+          en: Kennedy chose the naval blockade. It showed resolve but left time for negotiations. On 22 October he announced it on television.
+  - type: section
+    id: schiffe
+    title:
+      de: "24. Oktober: Die Schiffe"
+      en: "24 October: the ships"
+    blocks:
+      - type: text
+        text:
+          de: Am 24. Oktober trat die Seesperre in Kraft. Sowjetische Frachter fuhren auf die Sperrlinie zu. US-Kriegsschiffe lagen bereit.
+          en: On 24 October the naval blockade began. Soviet freighters sailed towards the blockade line. US warships lay ready.
+      - type: single-choice
+        id: schiffe-geschah
+        text:
+          de: Was geschah an der Sperrlinie?
+          en: What happened at the blockade line?
+        options:
+          - text:
+              de: Die US-Marine beschoss ein sowjetisches Schiff.
+              en: The US Navy fired at a Soviet ship.
+            correct: false
+            info:
+              de: Es fielen keine Schüsse auf sowjetische Schiffe.
+              en: No shots were fired at Soviet ships.
+          - text:
+              de: Alle Frachter durchbrachen die Sperre.
+              en: All freighters broke through the blockade.
+            correct: false
+            info:
+              de: Die Schiffe, die als Gefahr galten, kamen nicht durch.
+              en: The ships seen as a danger did not get through.
+          - text:
+              de: Mehrere sowjetische Schiffe stoppten oder drehten ab.
+              en: Several Soviet ships stopped or turned back.
+            correct: true
+            info:
+              de: Das gab beiden Seiten Zeit. Die Krise war damit nicht vorbei, denn die Raketen auf Kuba blieben.
+              en: That gave both sides time. The crisis was not over, because the missiles on Cuba stayed.
+          - text:
+              de: Die US-Marine durchsuchte jedes Schiff.
+              en: The US Navy searched every ship.
+            correct: false
+            info:
+              de: Nur ein gemietetes Schiff wurde kontrolliert und dann durchgelassen.
+              en: Only one chartered ship was inspected and then let through.
+        explanation:
+          de: Dass die Schiffe abdrehten, vermied den ersten Zusammenstoß. Aber auf Kuba wurde weiter an den Raketenanlagen gearbeitet.
+          en: That the ships turned back avoided the first clash. But work on the missile sites on Cuba went on.
+  - type: section
+    id: briefe
+    title:
+      de: "26. und 27. Oktober: Zwei Briefe"
+      en: "26 and 27 October: two letters"
+    blocks:
+      - type: text
+        text:
+          de: "Am 26. Oktober schrieb Chruschtschow einen Brief: Wenn die USA versprechen, Kuba nicht anzugreifen, holt er die Raketen zurück. Am 27. Oktober kam ein zweiter, härterer Brief mit einer weiteren Forderung. Am selben Tag wurde über Kuba ein US-Aufklärungsflugzeug abgeschossen, der Pilot starb. Die Militärs forderten einen Gegenschlag."
+          en: "On 26 October Khrushchev wrote a letter: if the USA promised not to attack Cuba, he would withdraw the missiles. On 27 October a second, tougher letter followed with a further demand. The same day a US reconnaissance plane was shot down over Cuba and the pilot died. The military demanded a counterstrike."
+      - type: multiple-choice
+        id: briefe-forderungen
+        text:
+          de: Welche Forderungen stellte Chruschtschow in den beiden Briefen?
+          en: Which demands did Khrushchev make in the two letters?
+        options:
+          - text:
+              de: Die USA sollen versprechen, Kuba nicht anzugreifen.
+              en: The USA should promise not to attack Cuba.
+            correct: true
+            info:
+              de: Das stand im ersten Brief.
+              en: This was in the first letter.
+          - text:
+              de: Die USA sollen ihre Raketen aus der Türkei abziehen.
+              en: The USA should withdraw its missiles from Turkey.
+            correct: true
+            info:
+              de: Das stand im zweiten Brief. Er wurde im Radio verlesen.
+              en: This was in the second letter. It was read out on the radio.
+          - text:
+              de: Die USA sollen West-Berlin aufgeben.
+              en: The USA should give up West Berlin.
+            correct: false
+            info:
+              de: Berlin war nicht Teil der Briefe.
+              en: Berlin was not part of the letters.
+          - text:
+              de: Die USA sollen die NATO auflösen.
+              en: The USA should dissolve NATO.
+            correct: false
+            info:
+              de: Diese Forderung stand nicht in den Briefen.
+              en: This demand was not in the letters.
+        explanation:
+          de: Chruschtschow suchte einen Ausweg, ohne das Gesicht zu verlieren. Er verband den Raketenabzug mit einer Gegenleistung der USA.
+          en: Khrushchev looked for a way out without losing face. He tied the withdrawal of the missiles to something in return from the USA.
+      - type: single-choice
+        id: kennedy-antwort
+        text:
+          de: Kennedy hatte zwei Briefe vor sich und einen Gegenschlag auf Kuba im Raum. Wie ging er vor?
+          en: Kennedy had two letters in front of him and a strike on Cuba on the table. What did he do?
+        options:
+          - text:
+              de: Er lehnte beide ab und ließ Kuba bombardieren.
+              en: He rejected both and had Cuba bombed.
+            correct: false
+            info:
+              de: Das forderten Militärs. Kennedy tat es nicht.
+              en: Military men demanded this. Kennedy did not do it.
+          - text:
+              de: Er beantwortete nur den ersten Brief und sagte über den Bruder heimlich zu, auch die Raketen in der Türkei abzuziehen.
+              en: He answered only the first letter and secretly promised through his brother to withdraw the missiles from Turkey too.
+            correct: true
+            info:
+              de: So bekam Chruschtschow einen Ausweg. Die Zusage wurde jahrelang geheim gehalten. Die Raketen verließen die Türkei bis April 1963.
+              en: This gave Khrushchev a way out. The promise was kept secret for years. The missiles left Turkey by April 1963.
+          - text:
+              de: Er nahm beide Forderungen öffentlich an.
+              en: He accepted both demands publicly.
+            correct: false
+            info:
+              de: Öffentlich ging er nur auf die erste Forderung ein.
+              en: In public he only answered the first demand.
+          - text:
+              de: Er forderte die Auflösung des Warschauer Pakts.
+              en: He demanded the dissolution of the Warsaw Pact.
+            correct: false
+            info:
+              de: Das hätte keinen Ausweg geöffnet.
+              en: That would have opened no way out.
+        explanation:
+          de: Kennedy ging auf das Angebot ein und zeigte Härte nach außen. Über die Türkei wurde heimlich verhandelt. So konnten beide Seiten sagen, sie hätten nicht nachgegeben.
+          en: Kennedy took up the offer and showed toughness in public. Turkey was negotiated in secret. So both sides could say they had not given in.
+  - type: section
+    id: loesung
+    title:
+      de: "28. Oktober: Die Lösung"
+      en: "28 October: the solution"
+    blocks:
+      - type: text
+        text:
+          de: Am 28. Oktober gab Chruschtschow nach. Sein Brief wurde im Radio verlesen. Die Raketen wurden abgebaut, die USA versprachen, Kuba nicht anzugreifen. Später richteten beide Regierungen einen direkten Draht zwischen Washington und Moskau ein, damit sie in einer Krise schnell sprechen konnten.
+          en: On 28 October Khrushchev gave in. His letter was read out on the radio. The missiles were dismantled and the USA promised not to attack Cuba. Later both governments set up a direct line between Washington and Moscow so they could talk quickly in a crisis.
+      - type: quote
+        text:
+          de: „[…] hat die Sowjetregierung einen neuen Befehl gegeben, die Waffen abzubauen, die Sie als Angriffswaffen bezeichnet haben, sie zu verpacken und in die Sowjetunion zurückzubringen.“
+          en: “[…] has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union.”
+        origin:
+          author: Nikita Chruschtschow
+          work:
+            de: Brief an John F. Kennedy, 28. Oktober 1962
+            en: Letter to John F. Kennedy, 28 October 1962
+          year: 1962
+        source:
+          de: "Briefauszug, US-Außenministerium (Foreign Relations of the United States); deutsche Fassung: eigene Übersetzung"
+          en: Letter extract, US Department of State (Foreign Relations of the United States)
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Chruschtschows Brief
+          en: Source card for Khrushchev's letter
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Brief, hier ein Auszug
+              en: A letter, here an extract
+          - - de: Wer?
+              en: Who?
+            - de: Nikita Chruschtschow, Regierungschef der Sowjetunion
+              en: Nikita Khrushchev, head of the Soviet government
+          - - de: Wann?
+              en: When?
+            - de: 28. Oktober 1962
+              en: 28 October 1962
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Kennedy, zugleich im Radio für die Weltöffentlichkeit
+              en: For Kennedy, and on the radio for the world public
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte die Krise beenden und den Rückzug als Entgegenkommen zeigen
+              en: He wanted to end the crisis and present the withdrawal as a concession
+          - - de: Überrest oder Tradition?
+              en: Relic or tradition?
+            - de: "Überrest: Der Brief ist erhalten."
+              en: "Relic: the letter survives."
+      - type: text
+        text:
+          de: "Auch Kennedy hatte eine Sicht: Er stellte die Lösung als Erfolg der Standhaftigkeit dar. Beide Seiten erzählten die Krise so, dass sie nicht als Verlierer dastanden."
+          en: "Kennedy also had a view: he presented the solution as a success of firmness. Both sides told the crisis in a way that did not make them look like losers."
+  - type: section
+    id: barometer
+    title:
+      de: Dein Krisenbarometer
+      en: Your crisis barometer
+    blocks:
+      - type: text
+        text:
+          de: Die Kubakrise ist die dritte Krise auf deinem Barometer. Sie steht ganz oben.
+          en: The Cuban Missile Crisis is the third crisis on your barometer. It stands at the very top.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: Entspannung
+              en: Détente
+            - de: Spannung
+              en: Tension
+            - de: Gefährliche Krise
+              en: Dangerous crisis
+            - de: Kriegsgefahr
+              en: Danger of war
+            - de: Am Rand eines Atomkriegs
+              en: On the brink of nuclear war
+          punkte:
+            - jahr: 1948
+              name:
+                de: Berlin-Blockade
+                en: Berlin Blockade
+              stufe: 3
+            - jahr: 1950
+              name:
+                de: Koreakrieg
+                en: Korean War
+              stufe: 4
+            - jahr: 1962
+              name:
+                de: Kubakrise
+                en: Cuban Missile Crisis
+              stufe: 5
+          texte:
+            titel:
+              de: Krisenbarometer
+              en: Crisis barometer
+            satz:
+              de: "Krisenbarometer mit drei Punkten: Berlin-Blockade 1948 Stufe 3, Koreakrieg 1950 Stufe 4, Kubakrise 1962 Stufe 5."
+              en: "Crisis barometer with three points: Berlin Blockade 1948 level 3, Korean War 1950 level 4, Cuban Missile Crisis 1962 level 5."
+            offen:
+              de: "Als Nächstes schätzt du:"
+              en: "Next you rate:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Krisenbarometer mit drei Punkten: 1948 Berlin-Blockade, Stufe 3. 1950 Koreakrieg, Stufe 4. 1962 Kubakrise, Stufe 5, am Rand eines Atomkriegs."
+          en: "Crisis barometer with three points: 1948 Berlin Blockade, level 3. 1950 Korean War, level 4. 1962 Cuban Missile Crisis, level 5, on the brink of nuclear war."
+      - type: single-choice
+        id: barometer-kuba
+        text:
+          de: Die Kubakrise steht auf Stufe 5 „Am Rand eines Atomkriegs“. Was begründet das besser als Stufe 4 „Kriegsgefahr“?
+          en: The Cuban Missile Crisis stands at level 5 “on the brink of nuclear war”. What justifies this better than level 4 “danger of war”?
+        options:
+          - text:
+              de: Atomwaffen standen auf beiden Seiten bereit, und Zwischenfälle konnten den Krieg auslösen, ohne dass die Staatschefs ihn wollten.
+              en: Nuclear weapons stood ready on both sides, and incidents could start the war without the leaders wanting it.
+            correct: true
+            info:
+              de: So ein Zwischenfall war der Abschuss des Flugzeugs am 27. Oktober. Auf einem sowjetischen U-Boot beriet man nach späteren Berichten, einen Atomtorpedo einzusetzen.
+              en: One such incident was the shooting down of the plane on 27 October. On a Soviet submarine, later reports say, officers debated using a nuclear torpedo.
+          - text:
+              de: Es starben schon Millionen Menschen.
+              en: Millions of people had already died.
+            correct: false
+            info:
+              de: In der Krise selbst starb nur eine Handvoll Menschen. Die Gefahr lag im Möglichen, nicht im Geschehenen.
+              en: In the crisis itself only a handful of people died. The danger lay in what could happen, not in what did.
+          - text:
+              de: Beide Seiten hatten schon den Krieg erklärt.
+              en: Both sides had already declared war.
+            correct: false
+            info:
+              de: Es gab keine Kriegserklärung.
+              en: There was no declaration of war.
+          - text:
+              de: Die NATO und der Warschauer Pakt kämpften schon gegeneinander.
+              en: NATO and the Warsaw Pact were already fighting each other.
+            correct: false
+            info:
+              de: Es fiel kein Schuss zwischen den Blöcken.
+              en: No shot was fired between the blocs.
+        explanation:
+          de: Die höchste Stufe steht für eine Lage, in der ein Fehler oder ein Zufall den Atomkrieg hätte auslösen können. Das war am 27. Oktober der Fall.
+          en: The highest level stands for a situation in which a mistake or an accident could have started nuclear war. That was the case on 27 October.
+  - type: section
+    id: urteil
+    title:
+      de: Dein Urteil
+      en: Your judgement
+    blocks:
+      - type: text
+        text:
+          de: "**Zurück zur Leitfrage:** Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie? Eine begründete Antwort hat drei Teile: eine Einschätzung, zwei Belege und einen Grund, warum es nicht zum Krieg kam."
+          en: "**Back to the key question:** How close did the world come to war in the Cold War – and why did it never happen? A reasoned answer has three parts: an assessment, two pieces of evidence and a reason why war did not come."
+      - type: multiple-choice
+        id: ausweg
+        text:
+          de: Was trug dazu bei, dass die Kubakrise ohne Atomkrieg endete?
+          en: What helped the Cuban Missile Crisis end without nuclear war?
+        options:
+          - text:
+              de: "Beide Seiten ließen dem anderen einen Ausweg: der Raketenabzug gegen das Versprechen, Kuba nicht anzugreifen."
+              en: "Both sides left the other a way out: withdrawing the missiles in return for a promise not to attack Cuba."
+            correct: true
+            info:
+              de: So konnte keine Seite als Verlierer erscheinen.
+              en: So neither side had to appear as the loser.
+          - text:
+              de: Kennedy wählte die Seesperre statt eines Angriffs.
+              en: Kennedy chose the naval blockade instead of an attack.
+            correct: true
+            info:
+              de: Das ließ Zeit für Verhandlungen.
+              en: That left time for negotiations.
+          - text:
+              de: Beide Seiten wussten, dass ein Atomkrieg beide zerstört hätte.
+              en: Both sides knew that a nuclear war would have destroyed both.
+            correct: true
+            info:
+              de: Diese Abschreckung hielt die Staatschefs zurück.
+              en: This deterrence held the leaders back.
+          - text:
+              de: Die UNO stoppte die Schiffe mit eigenen Truppen.
+              en: The UN stopped the ships with its own troops.
+            correct: false
+            info:
+              de: Die UNO spielte eine Rolle als Bühne, hatte aber keine Truppen dafür.
+              en: The UN played a role as a stage, but had no troops for this.
+          - text:
+              de: Die Raketen auf Kuba waren noch gar nicht einsatzbereit.
+              en: The missiles on Cuba were not ready for use at all.
+            correct: false
+            info:
+              de: Einige Raketen standen kurz vor der Einsatzbereitschaft. Das machte die Lage so gefährlich.
+              en: Some missiles were close to being ready for use. That made the situation so dangerous.
+        explanation:
+          de: Der Krieg kam nicht, weil beide Seiten Auswege suchten und ein Atomkrieg für beide zu teuer war. Zufall und Glück spielten auch eine Rolle.
+          en: The war did not come because both sides looked for ways out and a nuclear war was too costly for both. Chance and luck also played a part.
+      - type: ordering
+        id: tage
+        text:
+          de: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put these events in order, the earliest first.
+        items:
+          - de: Kennedy verkündet die Seesperre
+            en: Kennedy announces the naval blockade
+          - de: Sowjetische Schiffe drehen vor der Sperrlinie ab
+            en: Soviet ships turn back at the blockade line
+          - de: Chruschtschow schreibt seinen ersten Brief
+            en: Khrushchev writes his first letter
+          - de: Über Kuba wird ein US-Aufklärungsflugzeug abgeschossen
+            en: A US reconnaissance plane is shot down over Cuba
+          - de: Chruschtschow erklärt den Abbau der Raketen
+            en: Khrushchev declares the dismantling of the missiles
+        explanation:
+          de: Die Seesperre wurde am 22. Oktober verkündet und trat am 24. Oktober in Kraft. Der erste Brief stammt vom 26. Oktober. Der Abschuss geschah am 27. Oktober, die Lösung wurde am 28. Oktober verkündet.
+          en: The blockade was announced on 22 October and began on 24 October. The first letter is from 26 October. The shoot-down was on 27 October and the solution was announced on 28 October.
+      - type: single-choice
+        id: urteil-frage
+        text:
+          de: Welche Aussage über die Kubakrise ist am besten begründet?
+          en: Which statement about the Cuban Missile Crisis is best supported?
+        options:
+          - text:
+              de: Die Welt war gar nicht in Gefahr, denn beide Seiten wollten nie Krieg.
+              en: The world was never in danger, because neither side ever wanted war.
+            correct: false
+            info:
+              de: Auch ohne Willen zum Krieg konnten Zwischenfälle ihn auslösen.
+              en: Even without a will to war, incidents could have started it.
+          - text:
+              de: "Die Welt war sehr nah am Krieg: Atomwaffen waren bereit, Zwischenfälle drohten, und nur Auswege auf beiden Seiten verhinderten ihn."
+              en: "The world was very close to war: nuclear weapons were ready, incidents threatened, and only ways out on both sides prevented it."
+            correct: true
+            info:
+              de: Das verbindet Gefahr und Grund für das gute Ende.
+              en: This links the danger and the reason for the good ending.
+          - text:
+              de: Der Atomkrieg war nach dem ersten Brief nicht mehr möglich.
+              en: Nuclear war was no longer possible after the first letter.
+            correct: false
+            info:
+              de: Nach dem ersten Brief kam noch ein zweiter, härterer, und der Abschuss.
+              en: After the first letter a second, tougher one came, and the shoot-down.
+          - text:
+              de: Kennedy allein hat den Krieg verhindert.
+              en: Kennedy alone prevented the war.
+            correct: false
+            info:
+              de: Auch Chruschtschow lenkte ein, und viele Berater beider Seiten wirkten mit.
+              en: Khrushchev also gave way, and many advisers on both sides took part.
+        explanation:
+          de: "Ein Urteil verbindet Einschätzung und Belege. Hier: sehr nah, wegen der Atomwaffen und Zwischenfälle, abgewendet durch Auswege."
+          en: "A judgement links assessment and evidence. Here: very close, because of nuclear weapons and incidents, averted by ways out."

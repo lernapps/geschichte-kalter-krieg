@@ -56,6 +56,114 @@ blocks:
           de: Das Bündnis des Ostblocks, gegründet 1955 in Warschau. Die Sowjetunion führte es.
           en: The alliance of the Eastern bloc, founded in 1955 in Warsaw. The Soviet Union led it.
   - type: section
+    id: sichten
+    title:
+      de: Zwei Sichten auf die Welt
+      en: Two views of the world
+    blocks:
+      - type: text
+        text:
+          de: 1947 beschrieben beide Seiten die Welt so, dass sie selbst im Recht waren. Lies beide Sichten nebeneinander.
+          en: In 1947 both sides described the world so that they themselves were in the right. Read both views side by side.
+      - type: quote
+        text:
+          de: „Ich glaube, die Politik der Vereinigten Staaten muss sein, freie Völker zu unterstützen, die sich dagegen wehren, von bewaffneten Minderheiten oder von außen unterworfen zu werden.“
+          en: “I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”
+        origin:
+          author: Harry S. Truman
+          work:
+            de: Rede vor dem Kongress, 12. März 1947
+            en: Address to Congress, 12 March 1947
+          year: 1947
+        source:
+          de: "Redetext, Public Papers of the Presidents; deutsche Fassung: eigene Übersetzung"
+          en: Speech text, Public Papers of the Presidents
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Trumans Rede (Westsicht)
+          en: Source card for Truman's speech (Western view)
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einer Rede
+              en: A sentence from a speech
+          - - de: Wer?
+              en: Who?
+            - de: Harry S. Truman, Präsident der USA
+              en: Harry S. Truman, President of the USA
+          - - de: Wann?
+              en: When?
+            - de: 12. März 1947
+              en: 12 March 1947
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den Kongress und die amerikanische Öffentlichkeit
+              en: For Congress and the American public
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte Geld für Griechenland und die Türkei bekommen und den Kommunismus zurückdrängen
+              en: He wanted money for Greece and Turkey and to push back communism
+          - - de: Überrest oder Tradition?
+              en: Relic or tradition?
+            - de: "Überrest: Der Redetext ist erhalten."
+              en: "Relic: the text of the speech survives."
+      - type: quote
+        text:
+          de: "„So sind zwei Lager entstanden: das imperialistische und antidemokratische Lager [...] und das antiimperialistische und demokratische Lager.“"
+          en: "“Thus two camps were formed: the imperialist and anti-democratic camp [...] and the anti-imperialist and democratic camp.”"
+        origin:
+          author: Andrej Schdanow
+          work:
+            de: Bericht zur internationalen Lage, September 1947
+            en: Report on the international situation, September 1947
+          year: 1947
+        source:
+          de: "Rede bei der Gründung des Kominform, Auszug; deutsche Fassung: eigene Übersetzung"
+          en: Speech at the founding of the Cominform, extract
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Schdanows Bericht (Ostsicht)
+          en: Source card for Zhdanov's report (Eastern view)
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einem Bericht
+              en: A sentence from a report
+          - - de: Wer?
+              en: Who?
+            - de: Andrej Schdanow, Funktionär der Kommunistischen Partei der Sowjetunion
+              en: Andrei Zhdanov, official of the Soviet Communist Party
+          - - de: Wann?
+              en: When?
+            - de: September 1947
+              en: September 1947
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Vertreter der kommunistischen Parteien Europas
+              en: For representatives of the communist parties of Europe
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte die Parteien auf die Linie der Sowjetunion bringen
+              en: He wanted to bring the parties into line with the Soviet Union
+          - - de: Überrest oder Tradition?
+              en: Relic or tradition?
+            - de: "Überrest: Der Bericht ist erhalten."
+              en: "Relic: the report survives."
+  - type: section
     id: karte
     title:
       de: Die Welt in zwei Farben
@@ -254,6 +362,19 @@ blocks:
         text:
           de: Auf dem Krisenbarometer trägst du in diesem Kapitel jede Krise ein. Unten steht die Stufe 1 „Entspannung“, oben die Stufe 5 „Am Rand eines Atomkriegs“. Die erste Krise ist die **Berlin-Blockade**. Von Juni 1948 bis Mai 1949 sperrte die Sowjetunion alle Wege nach West-Berlin. Die Westmächte versorgten die Stadt aus der Luft. Niemand schoss.
           en: On the crisis barometer you enter every crisis of this chapter. Level 1 “détente” is at the bottom, level 5 “on the brink of nuclear war” at the top. The first crisis is the **Berlin Blockade**. From June 1948 to May 1949 the Soviet Union closed all routes to West Berlin. The Western powers supplied the city by air. Nobody fired a shot.
+      - type: figure
+        image: images/luftbruecke-tempelhof-1948.jpg
+        alt:
+          de: Auf dem Rollfeld des Flughafens Tempelhof stehen mehrere Transportflugzeuge, Lastwagen fahren an die Maschinen heran, Soldaten laufen über das Feld.
+          en: Several transport planes stand on the airfield at Tempelhof, trucks drive up to the aircraft and soldiers walk across the field.
+        caption:
+          de: "Die Luftbrücke: Flugzeuge der US-Luftwaffe werden am 2. Juli 1948 in Berlin-Tempelhof entladen. Foto der US-Streitkräfte."
+          en: "The airlift: US Air Force planes are unloaded at Berlin-Tempelhof on 2 July 1948. Photo by the US armed forces."
+        source: https://www.dvidshub.net/image/9156056/airlift-supplies-arrive-tempelhof-airport-during-berlin-blockade
+        author:
+          de: US-Streitkräfte
+          en: US armed forces
+        licence: gemeinfrei
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -301,6 +422,43 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: single-choice
+        id: sichten-gemeinsam
+        text:
+          de: Truman und Schdanow beschreiben 1947 beide die Welt. Was haben beide Sichten gemeinsam?
+          en: In 1947 Truman and Zhdanov both describe the world. What do both views have in common?
+        options:
+          - text:
+              de: Jede Seite stellt sich als Verteidigerin von Freiheit und Frieden dar und den Gegner als Bedrohung.
+              en: Each side presents itself as defender of freedom and peace and its opponent as a threat.
+            correct: true
+            info:
+              de: Beide benutzen starke Wörter. Daran erkennt man, dass es Reden für das eigene Publikum waren.
+              en: Both use strong words. This shows they were speeches for their own audience.
+          - text:
+              de: Beide Seiten wollten die Welt in Blöcke aufteilen.
+              en: Both sides wanted to divide the world into blocs.
+            correct: false
+            info:
+              de: Beide Reden beschreiben schon eine geteilte Welt, sie fordern sie nicht.
+              en: Both speeches describe an already divided world, they do not demand it.
+          - text:
+              de: Beide Seiten bieten dem Gegner Verhandlungen an.
+              en: Both sides offer negotiations to the opponent.
+            correct: false
+            info:
+              de: Von Verhandlungen steht in beiden Sätzen nichts.
+              en: Neither sentence mentions negotiations.
+          - text:
+              de: Beide Reden waren für die Öffentlichkeit der ganzen Welt bestimmt.
+              en: Both speeches were meant for the public of the whole world.
+            correct: false
+            info:
+              de: Trumans Rede ging an den Kongress, Schdanows Bericht an Parteivertreter.
+              en: Truman's speech went to Congress, Zhdanov's report to party representatives.
+        explanation:
+          de: Quellen sind selten neutral. Wer eine Rede liest, fragt, für wen sie gehalten wurde und was sie bewirken sollte.
+          en: Sources are rarely neutral. When you read a speech, you ask who it was meant for and what it was supposed to achieve.
       - type: multiple-choice
         id: beistand
         text:
