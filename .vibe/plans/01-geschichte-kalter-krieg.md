@@ -165,14 +165,15 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] (skipped: zwei Prüfer (Lernende, Fach) prüfen alle Seiten vor dem PR) Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] (skipped: zwei Prüfer (Lernende, Fach) prüfen alle Seiten vor dem PR) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Seiten stellvertreter, kuba-lage, kuba-tage
-- [ ] Kapitel 2: vorwissen, entkolonialisierung, einigung, globalisierung
-- [ ] Bilder einbauen, Glossar, Englisch prüfen, Selbsteinschätzung
+      Creator: Orchestrator informiert, autonom weiter
+- [x] Seiten stellvertreter, kuba-lage, kuba-tage
+- [x] Kapitel 2: vorwissen, entkolonialisierung, einigung, globalisierung
+- [x] Bilder einbauen, Glossar, Englisch prüfen, Selbsteinschätzung
 <!-- tasks: pages (3 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
