@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie?** Hier beantwortest du sie am Beispiel der Kubakrise.
 
-            Vom 16. bis 28. Oktober 1962 liefen **13 Tage**, in denen Politiker beider Seiten entscheiden mussten. Bei jeder Entscheidung wählst du, was die Berater abwägten. Du bekommst danach erklärt, was wirklich geschah. Punkte gibt es nicht: Es geht darum, die Gründe zu verstehen. Wichtig ist: Hier sprichst du nicht als Kennedy. Du prüfst, welche Wege es gab.
+            Vom 16. bis 28. Oktober 1962 liefen **13 Tage**, in denen Politiker beider Seiten entscheiden mussten. Bei jeder Entscheidung wählst du, was die Berater abwägten. Du rätst, was geschah, und bekommst danach erklärt, wie es wirklich war. Punkte gibt es nicht: Es geht darum, die Gründe zu verstehen.
           en: |
             **Key question: How close did the world come to war in the Cold War – and why did it never happen?** Here you answer it with the example of the Cuban Missile Crisis.
 
-            From 16 to 28 October 1962 there were **13 days** in which politicians on both sides had to decide. At each decision you choose what the advisers weighed up. Afterwards you are told what really happened. There are no points: the aim is to understand the reasons. You do not speak as Kennedy. You check which paths there were.
+            From 16 to 28 October 1962 there were **13 days** in which politicians on both sides had to decide. At each decision you guess what happened and afterwards you are told how it really was. There are no points: the aim is to understand the reasons.
   - type: section
     id: sperre
     title:
@@ -178,8 +178,8 @@ blocks:
               de: Das forderten Militärs. Kennedy tat es nicht.
               en: Military men demanded this. Kennedy did not do it.
           - text:
-              de: Er beantwortete nur den ersten Brief und sagte über den Bruder heimlich zu, auch die Raketen in der Türkei abzuziehen.
-              en: He answered only the first letter and secretly promised through his brother to withdraw the missiles from Turkey too.
+              de: Er beantwortete nur den ersten Brief und sagte über seinen Bruder Robert, den Justizminister, heimlich zu, auch die Raketen in der Türkei abzuziehen.
+              en: He answered only the first letter and secretly promised through his brother Robert, the attorney general, to withdraw the missiles from Turkey too.
             correct: true
             info:
               de: So bekam Chruschtschow einen Ausweg. Die Zusage wurde jahrelang geheim gehalten. Die Raketen verließen die Türkei bis April 1963.
@@ -209,8 +209,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Am 28. Oktober gab Chruschtschow nach. Sein Brief wurde im Radio verlesen. Die Raketen wurden abgebaut, die USA versprachen, Kuba nicht anzugreifen. Später richteten beide Regierungen einen direkten Draht zwischen Washington und Moskau ein, damit sie in einer Krise schnell sprechen konnten.
-          en: On 28 October Khrushchev gave in. His letter was read out on the radio. The missiles were dismantled and the USA promised not to attack Cuba. Later both governments set up a direct line between Washington and Moscow so they could talk quickly in a crisis.
+          de: Am 28. Oktober gab Chruschtschow nach. Sein Brief wurde im Radio verlesen. Die Raketen wurden abgebaut. Die USA sagten zu, Kuba nicht anzugreifen. Dieses Versprechen galt unter Bedingungen, ein förmlicher Vertrag kam nie zustande. Später richteten beide Regierungen einen direkten Draht zwischen Washington und Moskau ein, damit sie in einer Krise schnell sprechen konnten.
+          en: On 28 October Khrushchev gave in. His letter was read out on the radio. The missiles were dismantled. The USA pledged not to attack Cuba. The pledge came with conditions and no formal treaty was ever signed. Later both governments set up a direct line between Washington and Moscow so they could talk quickly in a crisis.
       - type: quote
         text:
           de: „[…] hat die Sowjetregierung einen neuen Befehl gegeben, die Waffen abzubauen, die Sie als Angriffswaffen bezeichnet haben, sie zu verpacken und in die Sowjetunion zurückzubringen.“
@@ -254,10 +254,10 @@ blocks:
               en: For Kennedy, and on the radio for the world public
           - - de: Warum?
               en: Why?
-            - de: Er wollte die Krise beenden und den Rückzug als Entgegenkommen zeigen
+            - de: Er wollte die Krise beenden und den Rückzug als Zugeständnis an Frieden zeigen
               en: He wanted to end the crisis and present the withdrawal as a concession
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Brief ist erhalten."
               en: "Relic: the letter survives."
       - type: text
@@ -331,8 +331,8 @@ blocks:
               en: Nuclear weapons stood ready on both sides, and incidents could start the war without the leaders wanting it.
             correct: true
             info:
-              de: So ein Zwischenfall war der Abschuss des Flugzeugs am 27. Oktober. Auf einem sowjetischen U-Boot beriet man nach späteren Berichten, einen Atomtorpedo einzusetzen.
-              en: One such incident was the shooting down of the plane on 27 October. On a Soviet submarine, later reports say, officers debated using a nuclear torpedo.
+              de: So ein Zwischenfall war der Abschuss des Flugzeugs am 27. Oktober. Auf dem sowjetischen U-Boot B-59 beriet die Führung am 27. Oktober nach späteren Berichten von Beteiligten, einen Atomtorpedo einzusetzen. Der Stabschef Wassili Archipow soll dagegen gestimmt haben. Die Einzelheiten sind unter Fachleuten umstritten.
+              en: One such incident was the shooting down of the plane on 27 October. On the Soviet submarine B-59, later accounts by participants say, the leadership debated using a nuclear torpedo on 27 October. Chief of staff Vasili Arkhipov is said to have voted against. Details are disputed among experts.
           - text:
               de: Es starben schon Millionen Menschen.
               en: Millions of people had already died.
@@ -406,8 +406,8 @@ blocks:
               en: The missiles on Cuba were not ready for use at all.
             correct: false
             info:
-              de: Einige Raketen standen kurz vor der Einsatzbereitschaft. Das machte die Lage so gefährlich.
-              en: Some missiles were close to being ready for use. That made the situation so dangerous.
+              de: Die Mittelstreckenraketen galten Ende Oktober als fast oder ganz einsatzbereit. Auf Kuba standen auch Zehntausende sowjetische Soldaten. Das machte die Lage so gefährlich.
+              en: The medium-range missiles were seen as nearly or fully ready by late October. Tens of thousands of Soviet soldiers were also on Cuba. That made the situation so dangerous.
         explanation:
           de: Der Krieg kam nicht, weil beide Seiten Auswege suchten und ein Atomkrieg für beide zu teuer war. Zufall und Glück spielten auch eine Rolle.
           en: The war did not come because both sides looked for ways out and a nuclear war was too costly for both. Chance and luck also played a part.

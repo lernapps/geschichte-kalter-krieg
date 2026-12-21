@@ -10,7 +10,7 @@ blocks:
   - type: section
     id: einstieg
     title:
-      de: Eine zweite Teilung der Welt
+      de: Eine zweite Veränderung der Welt
       en: A second shift in the world
     blocks:
       - type: text
@@ -28,8 +28,8 @@ blocks:
           de: Entkolonialisierung
           en: Decolonisation
         explanation:
-          de: Der Prozess, in dem Kolonien unabhängige Staaten wurden. Er geschah vor allem zwischen 1945 und 1975.
-          en: The process in which colonies became independent states. It happened mainly between 1945 and 1975.
+          de: Der Prozess, in dem Kolonien unabhängige Staaten wurden. Er geschah vor allem zwischen 1945 und 1975, einzelne Kolonien wurden bis 1990 frei.
+          en: The process in which colonies became independent states. It happened mainly between 1945 and 1975, some colonies became free up to 1990.
       - type: definition
         term:
           de: Kolonie
@@ -166,8 +166,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Der Zweite Weltkrieg hatte die Kolonialmächte Großbritannien, Frankreich und die Niederlande geschwächt. Unabhängigkeitsbewegungen wuchsen. Die UNO verankerte das Recht auf Selbstbestimmung. Auch die USA und die Sowjetunion lehnten die Kolonialherrschaft offiziell ab. Beide warben im Kalten Krieg um die neuen Staaten.
-          en: The Second World War had weakened the colonial powers Britain, France and the Netherlands. Independence movements grew. The UN anchored the right to self-determination. The USA and the Soviet Union also officially rejected colonial rule. Both courted the new states in the Cold War.
+          de: "Der Zweite Weltkrieg hatte die Kolonialmächte Großbritannien, Frankreich und die Niederlande geschwächt. Unabhängigkeitsbewegungen wuchsen. Die UNO verankerte das Recht auf Selbstbestimmung. Die Sowjetunion lehnte die Kolonialherrschaft offen ab. Die USA taten es zurückhaltender: Bei der UN-Erklärung von 1960 enthielten sich die USA und mehrere Kolonialmächte. Beide Blöcke warben im Kalten Krieg um die neuen Staaten."
+          en: "The Second World War had weakened the colonial powers Britain, France and the Netherlands. Independence movements grew. The UN anchored the right to self-determination. The Soviet Union openly rejected colonial rule. The USA was more reserved: on the UN declaration of 1960 the USA and several colonial powers abstained. Both blocs courted the new states in the Cold War."
       - type: quote
         text:
           de: „Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts bestimmen sie frei ihren politischen Status und gestalten frei ihre wirtschaftliche, soziale und kulturelle Entwicklung.“
@@ -175,7 +175,7 @@ blocks:
         origin:
           author: Vereinte Nationen
           work:
-            de: Erklärung zur Unabhängigkeit der Kolonien (Resolution 1514), Absatz 2
+            de: Erklärung über die Gewährung der Unabhängigkeit an koloniale Länder und Völker (Resolution 1514), Absatz 2
             en: Declaration on the Granting of Independence to Colonial Countries and Peoples (Resolution 1514), paragraph 2
           year: 1960
         source:
@@ -231,8 +231,8 @@ blocks:
               en: Why?
             - de: Er wollte die Unabhängigkeit als Sieg feiern
               en: He wanted to celebrate independence as a victory
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Wortlaut ist durch Mitschnitte und Berichte belegt."
               en: "Relic: the wording is documented by recordings and reports."
       - type: figure
@@ -254,8 +254,8 @@ blocks:
           en: "The photo shows how a new state appeared: in 1958 Nkrumah visited the US president. In the Cold War both blocs courted such states."
       - type: text
         text:
-          de: "**Folgen bis heute:** Die Grenzen der neuen Staaten stammten aus der Kolonialzeit und zerschnitten oft Völker. Viele Wirtschaften lieferten vor allem Rohstoffe. Einige Staaten gingen den „dritten Weg“ der Blockfreien: Auf der Konferenz in Bandung 1955 trafen sich 29 Staaten Asiens und Afrikas, die zu keinem Block gehören wollten."
-          en: "**Consequences to this day:** The borders of the new states came from the colonial era and often cut across peoples. Many economies mainly supplied raw materials. Some states took the “third way” of the non-aligned: at the conference in Bandung in 1955, 29 states of Asia and Africa met that did not want to belong to either bloc."
+          de: "**Folgen bis heute:** Die Grenzen der neuen Staaten stammten aus der Kolonialzeit und zerschnitten oft Völker. Viele Wirtschaften lieferten vor allem Rohstoffe. Einige Staaten gingen den „dritten Weg“ der Blockfreien: Auf der Konferenz in Bandung 1955 trafen sich 29 Staaten Asiens und Afrikas. Viele wollten sich nicht in die Blöcke einreihen. Daraus entstand 1961 die Bewegung der Blockfreien."
+          en: "**Consequences to this day:** The borders of the new states came from the colonial era and often cut across peoples. Many economies mainly supplied raw materials. Some states took the “third way” of the non-aligned: at the conference in Bandung in 1955, 29 states of Asia and Africa met. Many did not want to line up with the blocs. In 1961 this grew into the Non-Aligned Movement."
   - type: section
     id: uebung
     title:
@@ -283,12 +283,12 @@ blocks:
               de: Sie nutzten Streiks, Wahlen oder Kämpfe.
               en: They used strikes, elections or fighting.
           - text:
-              de: Beide Weltmächte lehnten Kolonialherrschaft offiziell ab.
-              en: Both world powers officially rejected colonial rule.
+              de: Der Druck der Weltmächte und der UNO wuchs.
+              en: The pressure of the world powers and the UN grew.
             correct: true
             info:
-              de: Sie warben im Kalten Krieg um die neuen Staaten.
-              en: They courted the new states in the Cold War.
+              de: Beide Blöcke warben im Kalten Krieg um die neuen Staaten.
+              en: Both blocs courted the new states in the Cold War.
           - text:
               de: Die NATO befreite die Kolonien mit Truppen.
               en: NATO freed the colonies with troops.
@@ -405,8 +405,8 @@ blocks:
               en: The USA wanted to make Ghana a colony again.
             correct: false
             info:
-              de: Das Foto zeigt einen Besuch auf Augenhöhe.
-              en: The photo shows a visit on equal terms.
+              de: Das Foto zeigt einen Staatsbesuch.
+              en: The photo shows a state visit.
         explanation:
           de: Ein Foto zeigt eine Szene. Was sie bedeutet, erschließt man mit Wissen über die Zeit.
           en: A photo shows a scene. What it means is worked out with knowledge of the time.

@@ -16,7 +16,7 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite lernst du, warum es 1962 zur **Kubakrise** kam. Auf der nächsten Seite entscheidest du Schritt für Schritt wie die Politiker.
+            Auf dieser Seite lernst du, warum es 1962 zur **Kubakrise** kam. Auf der nächsten Seite entscheidest du Schritt für Schritt, so wie die Politiker damals.
 
             1959 stürzte Fidel Castro auf Kuba die Regierung. Er verbündete sich mit der Sowjetunion. 1961 scheiterte die Landung von Exilkubanern in der Schweinebucht, die die USA unterstützt hatten. Kuba fürchtete einen neuen Angriff.
           en: |
@@ -28,8 +28,8 @@ blocks:
           de: Kubakrise
           en: Cuban Missile Crisis
         explanation:
-          de: Eine Krise im Oktober 1962. Die Sowjetunion stellte Atomraketen auf Kuba auf, die USA verlangten ihren Abzug. Die Welt stand kurz vor einem Atomkrieg.
-          en: A crisis in October 1962. The Soviet Union put nuclear missiles on Cuba and the USA demanded their removal. The world came close to nuclear war.
+          de: Eine Krise im Oktober 1962. Die Sowjetunion stellte Atomraketen auf Kuba auf, die USA verlangten ihren Abzug. Viele sahen die Welt in Gefahr eines Atomkriegs.
+          en: A crisis in October 1962. The Soviet Union put nuclear missiles on Cuba and the USA demanded their removal. Many saw the world in danger of nuclear war.
   - type: section
     id: karte
     title:
@@ -38,8 +38,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Die **Karte** zeigt, wer wo stand. Die USA hatten schon Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Die Sowjetunion beschloss im Sommer 1962, selbst Raketen auf Kuba aufzustellen. Im zweiten Stand siehst du die **Reichweite**: rund 2000 Kilometer. Der Kreis ist eine grobe Darstellung."
-          en: "The **map** shows who stood where. The USA had already put missiles in Turkey and Italy, close to the Soviet Union. In summer 1962 the Soviet Union decided to put missiles on Cuba itself. In the second state you see the **range**: about 2,000 kilometres. The circle is a rough representation."
+          de: "Die **Karte** zeigt, wer wo stand. Die USA hatten schon Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Die Sowjetunion beschloss im Mai 1962, selbst Raketen auf Kuba aufzustellen. Ab Juli kamen sie. Beim Knopf „Reichweite“ siehst du die **Reichweite**: rund 2000 Kilometer. Der Kreis ist eine grobe Darstellung."
+          en: "The **map** shows who stood where. The USA had already put missiles in Turkey and Italy, close to the Soviet Union. In May 1962 the Soviet Union decided to put missiles on Cuba itself. They arrived from July. With the button “Range” you see the **range**: about 2,000 kilometres. The circle is a rough representation."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -197,8 +197,8 @@ blocks:
               en: Why?
             - de: Die USA wollten beweisen, dass die Sowjetunion Raketen auf Kuba aufstellte
               en: The USA wanted to prove that the Soviet Union was putting missiles on Cuba
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Das Foto selbst ist erhalten. Die Beschriftungen sind die Deutung der US-Regierung."
               en: "Relic: the photo itself survives. The labels are the interpretation of the US government."
       - type: text
@@ -207,7 +207,7 @@ blocks:
           en: On 22 October 1962 President Kennedy spoke to Americans on television. The Soviet Union had set up the missiles in secret. It said publicly that its weapons on Cuba served only to defend Cuba.
       - type: quote
         text:
-          de: „Jede Atomrakete, die von Kuba aus gegen irgendein Land der westlichen Hemisphäre abgefeuert wird, gilt als Angriff der Sowjetunion auf die Vereinigten Staaten. Darauf folgt die volle Vergeltung gegen die Sowjetunion.“
+          de: „Es wird die Politik dieser Nation sein, jede Atomrakete, die von Kuba aus gegen irgendein Land der westlichen Hemisphäre abgefeuert wird, als Angriff der Sowjetunion zu werten. Er erfordert die volle Vergeltung gegen die Sowjetunion.“
           en: “It shall be the policy of this Nation to regard any nuclear missile launched from Cuba against any nation in the Western Hemisphere as an attack by the Soviet Union on the United States, requiring a full retaliatory response upon the Soviet Union.”
         origin:
           author: John F. Kennedy

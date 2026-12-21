@@ -179,8 +179,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**1950/51 Montanunion:** Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung. Sechs Staaten gründeten 1951 die Montanunion. **1957 Römische Verträge:** Die sechs gründeten die Europäische Wirtschaftsgemeinschaft mit einem gemeinsamen Markt. **1993 Europäische Union:** Der Vertrag von Maastricht schuf die EU mit gemeinsamer Politik. **2002 Euro:** Der Euro wurde Bargeld. **2004 Osterweiterung:** Nach dem Ende des Ostblocks traten Staaten Osteuropas bei."
-          en: "**1950/51 Coal and Steel Community:** France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament. Six states founded the Coal and Steel Community in 1951. **1957 Treaties of Rome:** The six founded the European Economic Community with a common market. **1993 European Union:** The Maastricht Treaty created the EU with common policies. **2002 Euro:** The euro became cash. **2004 Eastern enlargement:** After the end of the Eastern bloc, states of Eastern Europe joined."
+          de: "**1950/51 Montanunion:** Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung. Sechs Staaten unterzeichneten 1951 den Vertrag über die Montanunion, er galt ab 1952. **1957 Römische Verträge:** Die sechs gründeten die Europäische Wirtschaftsgemeinschaft mit einem gemeinsamen Markt. **1993 Europäische Union:** Der Vertrag von Maastricht schuf die EU mit gemeinsamer Politik. **2002 Euro:** Der Euro wurde Bargeld. **2004 Osterweiterung:** Nach dem Ende des Ostblocks traten Staaten Osteuropas bei."
+          en: "**1950/51 Coal and Steel Community:** France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament. Six states signed the treaty on the Coal and Steel Community in 1951, in force from 1952. **1957 Treaties of Rome:** The six founded the European Economic Community with a common market. **1993 European Union:** The Maastricht Treaty created the EU with common policies. **2002 Euro:** The euro became cash. **2004 Eastern enlargement:** After the end of the Eastern bloc, states of Eastern Europe joined."
       - type: quote
         text:
           de: "„Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen.“"
@@ -226,8 +226,8 @@ blocks:
               en: Why?
             - de: Er wollte Frankreich und Deutschland so verbinden, dass ein Krieg unmöglich wird
               en: He wanted to link France and Germany so that war becomes impossible
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Text ist erhalten. Der 9. Mai ist heute der Europatag."
               en: "Relic: the text survives. 9 May is Europe Day today."
       - type: text
@@ -254,8 +254,8 @@ blocks:
             en: Maastricht Treaty
           - de: Euro als Bargeld
             en: Euro as cash
-          - de: Beitritt von zehn Staaten, vor allem aus Osteuropa
-            en: Ten states join, mostly from Eastern Europe
+          - de: Beitritt vieler Staaten, vor allem aus Osteuropa
+            en: Many states join, mostly from Eastern Europe
         explanation:
           de: Die Montanunion entstand 1951, die Römischen Verträge 1957, der Vertrag von Maastricht 1992 und die EU 1993. Das Euro-Bargeld kam 2002, die Osterweiterung 2004.
           en: The Coal and Steel Community arose in 1951, the Treaties of Rome in 1957, the Maastricht Treaty in 1992 and the EU in 1993. Euro cash came in 2002, the eastern enlargement in 2004.

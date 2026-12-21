@@ -46,13 +46,13 @@ blocks:
       - type: text
         text:
           de: |
-            Schalte durch die drei Kriege. **Korea 1950 bis 1953:** Nordkorea griff Südkorea an. China schickte ab Herbst 1950 Soldaten in den Norden. Die USA führten die UNO-Truppen im Süden. Der Krieg endete mit einem Waffenstillstand, Korea blieb geteilt. Es starben mehrere Millionen Menschen.
+            Schalte durch die drei Kriege. **Korea 1950 bis 1953:** Nordkorea griff Südkorea an. China schickte ab Herbst 1950 Soldaten in den Norden. Die USA führten die UNO-Truppen im Süden. Der Krieg endete mit einem Waffenstillstand, Korea blieb geteilt. Schätzungen nennen etwa 2,5 bis 4 Millionen Tote.
 
-            **Vietnam bis 1975:** Das Land war seit 1954 geteilt. Die USA schickten ab 1965 eigene Kampftruppen nach Südvietnam. Sie zogen 1973 ab, 1975 fiel Südvietnam. **Afghanistan 1979 bis 1989:** Hier marschierte die Sowjetunion selbst ein. Die USA unterstützten ihre Gegner mit Waffen.
+            **Vietnam bis 1975:** Das Land war seit 1954 geteilt. Die USA schickten ab 1965 eigene Kampftruppen nach Südvietnam. Sie zogen 1973 ab, 1975 fiel Südvietnam. **Afghanistan 1979 bis 1989:** Hier marschierte die Sowjetunion selbst ein, auf Bitte der kommunistischen Regierung in Kabul. Die USA unterstützten die Gegner der Sowjets mit Waffen.
           en: |
-            Switch through the three wars. **Korea 1950 to 1953:** North Korea attacked South Korea. China sent soldiers to the North from autumn 1950. The USA led the UN troops in the South. The war ended with a ceasefire and Korea stayed divided. Several million people died.
+            Switch through the three wars. **Korea 1950 to 1953:** North Korea attacked South Korea. China sent soldiers to the North from autumn 1950. The USA led the UN troops in the South. The war ended with a ceasefire and Korea stayed divided. Estimates give about 2.5 to 4 million dead.
 
-            **Vietnam until 1975:** The country had been divided since 1954. From 1965 the USA sent its own combat troops to South Vietnam. They left in 1973, and South Vietnam fell in 1975. **Afghanistan 1979 to 1989:** Here the Soviet Union invaded itself. The USA supported its opponents with weapons.
+            **Vietnam until 1975:** The country had been divided since 1954. From 1965 the USA sent its own combat troops to South Vietnam. They left in 1973, and South Vietnam fell in 1975. **Afghanistan 1979 to 1989:** Here the Soviet Union invaded with its own troops, at the request of the communist government in Kabul. The USA supported its opponents with weapons.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -146,8 +146,8 @@ blocks:
   - type: section
     id: quelle
     title:
-      de: Warum half die USA in Vietnam?
-      en: Why did the USA help in Vietnam?
+      de: Warum half die USA in Südostasien?
+      en: Why did the USA help in Southeast Asia?
     blocks:
       - type: text
         text:
@@ -169,7 +169,7 @@ blocks:
         licence: gemeinfrei
       - type: table
         caption:
-          de: Quellenkärtchen zu Eisenhowers Rede
+          de: Quellenkärtchen zu Eisenhowers Äußerung
           en: Source card for Eisenhower's remark
         header:
           - de: Frage
@@ -198,8 +198,8 @@ blocks:
               en: Why?
             - de: Er wollte erklären, warum die USA in Indochina helfen sollten
               en: He wanted to explain why the USA should help in Indochina
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Das Protokoll ist erhalten. Der Satz heißt später „Domino-Theorie“."
               en: "Relic: the transcript survives. The sentence later became known as the “domino theory”."
       - type: text
@@ -218,8 +218,8 @@ blocks:
           de: Drei bewaffnete US-Soldaten laufen geduckt über ein Feld, hinter ihnen landen und starten mehrere Hubschrauber vom Typ Huey.
           en: Three armed US soldiers run crouching across a field, several Huey helicopters landing and taking off behind them.
         caption:
-          de: "Foto der US-Armee: Soldaten springen 1966 bei Cu Chi in Südvietnam aus Hubschraubern. Die Armee veröffentlichte es später."
-          en: "US Army photo: soldiers jump from helicopters near Cu Chi in South Vietnam in 1966. The army published it later."
+          de: "Foto der US-Armee: Soldaten laufen 1966 bei Cu Chi in Südvietnam zwischen landenden Hubschraubern. Die Armee veröffentlichte es später."
+          en: "US Army photo: soldiers run between landing helicopters near Cu Chi in South Vietnam in 1966. The army published it later."
         source: https://www.dvidshub.net/image/8754359/wasnt-just-napalm-tale-huey-and-cobra-vietnam
         author:
           de: US-Armee (Fotograf unbekannt)
@@ -353,7 +353,7 @@ blocks:
               en: They wanted to secure raw materials in Vietnam for their own industry.
             correct: false
             info:
-              de: Davon spricht das Zitat nicht. Es geht um die Ausbreitung des Kommunismus.
+              de: Der zitierte Satz handelt von der Ausbreitung des Kommunismus, nicht von Rohstoffen.
               en: The quote does not mention this. It is about the spread of communism.
           - text:
               de: Sie wollten die Sowjetunion zu einem Krieg auf eigenem Boden zwingen.
@@ -425,7 +425,7 @@ blocks:
               en: Afghanistan war
             right:
               de: Die Sowjetunion marschierte selbst ein
-              en: The Soviet Union invaded itself
+              en: The Soviet Union invaded with its own troops
         distractors:
           - de: Die NATO schickte ihre gesamte Armee
             en: NATO sent its entire army
@@ -488,8 +488,8 @@ blocks:
               en: Only a few people died.
             correct: false
             info:
-              de: Es starben mehrere Millionen. Aber die Zahl der Toten sagt nicht allein, wie nah die Welt am Atomkrieg war.
-              en: Several million died. But the number of dead alone does not say how close the world was to nuclear war.
+              de: Schätzungen nennen 2,5 bis 4 Millionen. Aber die Zahl der Toten sagt nicht allein, wie nah die Welt am Atomkrieg war.
+              en: Estimates say 2.5 to 4 million. But the number of dead alone does not say how close the world was to nuclear war.
         explanation:
           de: Die Kriegsgefahr war hoch, weil sich Großmächte direkt gegenüberstanden und Atomwaffen im Spiel waren. Ein Atomkrieg wurde aber vermieden.
           en: The danger of war was high because great powers faced each other directly and nuclear weapons were involved. A nuclear war was avoided.

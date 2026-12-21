@@ -176,12 +176,12 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de: "**Containerschiffe:** Seit 1956 fahren Waren in genormten Containern. Das machte den Transport billig. **China** öffnete sich ab 1978 dem Welthandel. Nach 1989 und 1991 brach der Ostblock zusammen: Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen. 1995 entstand die **Welthandelsorganisation**, die Regeln für den Handel setzt. Telefon und Internet verbinden Fabriken und Käufer in Sekunden."
-          en: "**Container ships:** Since 1956 goods travel in standard containers. That made transport cheap. **China** opened to world trade from 1978. After 1989 and 1991 the Eastern bloc collapsed: many states of Eastern Europe and Asia now traded with the West. In 1995 the **World Trade Organization** was founded, which sets rules for trade. Telephone and internet link factories and buyers in seconds."
+          de: "**Containerschiffe:** Seit 1956 fahren Waren in Containern. Das machte den Transport billig. **China** öffnete sich ab 1978 dem Welthandel. Nach 1989 und 1991 brach der Ostblock zusammen: Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen. 1995 entstand die **Welthandelsorganisation**, die Regeln für den Handel setzt. Telefon und Internet verbinden Fabriken und Käufer in Sekunden."
+          en: "**Container ships:** Since 1956 goods travel in containers. That made transport cheap. **China** opened to world trade from 1978. After 1989 and 1991 the Eastern bloc collapsed: many states of Eastern Europe and Asia now traded with the West. In 1995 the **World Trade Organization** was founded, which sets rules for trade. Telephone and internet link factories and buyers in seconds."
       - type: text
         text:
-          de: "**Folgen:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Aber viele Menschen arbeiten unter schlechten Bedingungen. 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, mehr als 1100 Menschen starben. Die Welt wurde auch verletzlicher: Fällt ein Glied der Kette aus, fehlen Waren überall."
-          en: "**Consequences:** Clothing gets cheaper and jobs arise in Asia. But many people work in bad conditions. In 2013 the factory building Rana Plaza collapsed in Bangladesh and more than 1,100 people died. The world also became more vulnerable: if one link in the chain fails, goods are missing everywhere."
+          de: "**Folgen:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Aber viele Menschen arbeiten unter schlechten Bedingungen. 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, nach offiziellen Angaben 1134 Menschen starben. Die Welt wurde auch verletzlicher: Fällt ein Glied der Kette aus, fehlen Waren überall."
+          en: "**Consequences:** Clothing gets cheaper and jobs arise in Asia. But many people work in bad conditions. In 2013 the factory building Rana Plaza collapsed in Bangladesh and 1,134 people died according to official figures. The world also became more vulnerable: if one link in the chain fails, goods are missing everywhere."
   - type: section
     id: uebung
     title:
@@ -199,8 +199,8 @@ blocks:
               en: Container ships made transporting goods cheap.
             correct: true
             info:
-              de: Seit 1956 fahren Waren in genormten Containern.
-              en: Since 1956 goods travel in standard containers.
+              de: Seit 1956 fahren Waren in Containern.
+              en: Since 1956 goods travel in containers.
           - text:
               de: Der Ostblock brach zusammen, und neue Märkte öffneten sich.
               en: The Eastern bloc collapsed and new markets opened.
@@ -395,5 +395,5 @@ blocks:
               de: Der Preis erlaubt keine so genaue Aussage.
               en: The price does not allow such an exact statement.
         explanation:
-          de: Etikett und Preis sind Hinweise. Seit 2023 gilt in Deutschland ein Lieferkettengesetz, das große Firmen zur Sorgfalt verpflichtet.
-          en: Label and price are hints. Since 2023 Germany has a supply chain law that obliges large companies to take care.
+          de: Etikett und Preis sind Hinweise. Seit 2023 gilt in Deutschland ein Lieferkettengesetz, das große Firmen zur Sorgfalt verpflichtet. Es wird derzeit überarbeitet.
+          en: Label and price are hints. Since 2023 Germany has a supply chain law that obliges large companies to take care. It is currently being revised.

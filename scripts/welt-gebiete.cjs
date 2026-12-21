@@ -154,22 +154,13 @@ add(
   "Communist, not in the Pact",
   5,
   "K",
-  get(F110, ["China", "Mongolia"]),
+  get(F110, ["China", "Mongolia", "North Korea"]),
   103,
   35,
 );
 const NV = () => clipBox(polys(F110, "Vietnam"), [100, 17, 115, 25]);
 const SV = () => clipBox(polys(F110, "Vietnam"), [100, 5, 115, 17]);
-add(
-  "komm-62",
-  "Weitere kommunistische Staaten",
-  "More communist-ruled states",
-  5,
-  "K",
-  [].concat(get(F110, ["Cuba", "North Korea"]), NV()),
-  -70,
-  15,
-);
+add("komm-62", "Kuba und Nordvietnam", "Cuba and North Vietnam", 5, "K", [].concat(get(F110, ["Cuba"]), NV()), -70, 15);
 // Kuba-Seite
 add("k-usa", "USA", "USA", 1, "US", get(F110, ["United States of America"]), -98, 39, "welt");
 add("k-kuba", "Kuba", "Cuba", 5, "K", get(F110, ["Cuba"]), -79, 21.5);
@@ -397,6 +388,7 @@ const EU = [
       "Estonia",
       "Latvia",
       "Lithuania",
+      "Malta",
       "Cyprus",
       "Romania",
       "Bulgaria",

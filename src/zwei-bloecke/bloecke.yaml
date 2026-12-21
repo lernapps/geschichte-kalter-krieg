@@ -110,8 +110,8 @@ blocks:
               en: Why?
             - de: Er wollte Geld für Griechenland und die Türkei bekommen und den Kommunismus zurückdrängen
               en: He wanted money for Greece and Turkey and to push back communism
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Redetext ist erhalten."
               en: "Relic: the text of the speech survives."
       - type: quote
@@ -125,7 +125,7 @@ blocks:
             en: Report on the international situation, September 1947
           year: 1947
         source:
-          de: "Rede bei der Gründung des Kominform, Auszug; deutsche Fassung: eigene Übersetzung"
+          de: "Rede bei einem Treffen kommunistischer Parteien (Kominform), Auszug; deutsche Fassung: eigene Übersetzung"
           en: Speech at the founding of the Cominform, extract
         licence: gemeinfrei
       - type: table
@@ -145,7 +145,7 @@ blocks:
               en: A sentence from a report
           - - de: Wer?
               en: Who?
-            - de: Andrej Schdanow, Funktionär der Kommunistischen Partei der Sowjetunion
+            - de: Andrej Schdanow, Führender Politiker der Kommunistischen Partei der Sowjetunion
               en: Andrei Zhdanov, official of the Soviet Communist Party
           - - de: Wann?
               en: When?
@@ -159,8 +159,8 @@ blocks:
               en: Why?
             - de: Er wollte die Parteien auf die Linie der Sowjetunion bringen
               en: He wanted to bring the parties into line with the Soviet Union
-          - - de: Überrest oder Tradition?
-              en: Relic or tradition?
+          - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
+              en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Bericht ist erhalten."
               en: "Relic: the report survives."
   - type: section
@@ -171,8 +171,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Blau** ist der Westen, **Rot** der sowjetische Osten, **Orange** sind kommunistisch regierte Staaten, die nicht im Pakt waren. Schalte durch die Stände. Ein **dicker Rand** zeigt, was neu dazukam. Die Karte ist vereinfacht: Albanien gehörte 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber blockfrei."
-          en: "**Blue** is the West, **red** is the Soviet East, **orange** are communist-ruled states that were not in the pact. Switch through the states of the map. A **thick border** shows what is new. The map is simplified: Albania was in the pact from 1955 to 1968. Yugoslavia was communist but non-aligned."
+          de: "**Blau** ist der Westen, **Rot** der sowjetische Osten, **Orange** sind kommunistisch regierte Staaten, die nicht im Pakt waren. Klicke dich durch die Jahre. Ein **dicker Rand** zeigt, was neu dazukam. Die Karte ist vereinfacht: Albanien gehörte 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber blockfrei, also in keinem Block. Kommunistisch heißt: Der Staat und die Wirtschaft werden von einer Partei gelenkt."
+          en: "**Blue** is the West, **red** is the Soviet East, **orange** are communist-ruled states that were not in the pact. Click through the years. A **thick border** shows what is new. The map is simplified: Albania was in the pact from 1955 to 1968. Yugoslavia was communist but non-aligned, so in neither bloc. Communist means: one party directs the state and the economy."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -192,8 +192,8 @@ blocks:
                 - ost-49
                 - komm-49
               satz:
-                de: "1949: Zwölf Staaten gründen die NATO. Die Sowjetunion und ihre Nachbarn in Osteuropa bilden den sowjetischen Machtbereich. In China übernehmen die Kommunisten die Macht."
-                en: "1949: Twelve states found NATO. The Soviet Union and its neighbours in Eastern Europe form the Soviet sphere. In China the communists take power."
+                de: "1949: Zwölf Staaten gründen die NATO. Die Sowjetunion und ihre Nachbarn in Osteuropa bilden den sowjetischen Machtbereich. In China übernehmen die Kommunisten die Macht. Auch Nordkorea wird kommunistisch regiert."
+                en: "1949: Twelve states found NATO. The Soviet Union and its neighbours in Eastern Europe form the Soviet sphere. In China the communists take power. North Korea is also ruled by communists."
             - id: s55e
               name:
                 de: 1955, Europa
@@ -226,8 +226,8 @@ blocks:
                 - komm-49
                 - komm-62
               satz:
-                de: "1962: Kuba, Nordkorea und Nordvietnam werden kommunistisch regiert. Sie sind mit der Sowjetunion oder China verbündet, aber nicht im Warschauer Pakt."
-                en: "1962: Cuba, North Korea and North Vietnam are ruled by communists. They are allied with the Soviet Union or China, but are not in the Warsaw Pact."
+                de: "1962: Auch Kuba und Nordvietnam werden kommunistisch regiert. Sie sind mit der Sowjetunion oder China verbündet, aber nicht im Warschauer Pakt."
+                en: "1962: Cuba and North Vietnam are also ruled by communists. They are allied with the Soviet Union or China, but are not in the Warsaw Pact."
             - id: s82
               name:
                 de: "1982"
@@ -267,8 +267,8 @@ blocks:
               de: Weltkarte.
               en: World map.
         nojs:
-          de: "Weltkarte in zwei Farben. 1949: NATO mit zwölf Staaten (Nordamerika, Westeuropa, Island, Norwegen, Dänemark, Portugal, Italien) in Blau. Sowjetunion, Polen, DDR, Tschechoslowakei, Ungarn, Rumänien und Bulgarien in Rot. China und die Mongolei kommunistisch regiert in Orange. 1955: dazu Griechenland, Türkei und Bundesrepublik in der NATO, der Warschauer Pakt wird gegründet. 1962: Kuba, Nordkorea und Nordvietnam in Orange. 1982: Spanien in der NATO."
-          en: "World map in two colours. 1949: NATO with twelve states (North America, Western Europe, Iceland, Norway, Denmark, Portugal, Italy) in blue. The Soviet Union, Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria in red. China and Mongolia, ruled by communists, in orange. 1955: Greece, Turkey and West Germany join NATO and the Warsaw Pact is founded. 1962: Cuba, North Korea and North Vietnam in orange. 1982: Spain joins NATO."
+          de: "Weltkarte in zwei Farben. 1949: NATO mit zwölf Staaten (Nordamerika, Westeuropa, Island, Norwegen, Dänemark, Portugal, Italien) in Blau. Sowjetunion, Polen, DDR, Tschechoslowakei, Ungarn, Rumänien und Bulgarien in Rot. China, die Mongolei und Nordkorea kommunistisch regiert in Orange. 1955: dazu Griechenland, Türkei und Bundesrepublik in der NATO, der Warschauer Pakt wird gegründet. 1962: auch Kuba und Nordvietnam in Orange. 1982: Spanien in der NATO."
+          en: "World map in two colours. 1949: NATO with twelve states (North America, Western Europe, Iceland, Norway, Denmark, Portugal, Italy) in blue. The Soviet Union, Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria in red. China, Mongolia and North Korea, ruled by communists, in orange. 1955: Greece, Turkey and West Germany join NATO and the Warsaw Pact is founded. 1962: Cuba and North Vietnam in orange too. 1982: Spain joins NATO."
       - type: note
         title:
           de: Merke
@@ -321,8 +321,8 @@ blocks:
       - &id001
         type: quote
         text:
-          de: „Ein bewaffneter Angriff gegen eine oder mehrere von ihnen in Europa oder Nordamerika wird als ein Angriff gegen sie alle angesehen.“
-          en: “an armed attack against one or more of them in Europe or North America shall be considered an attack against them all”
+          de: „Ein bewaffneter Angriff gegen eine oder mehrere von ihnen in Europa oder Nordamerika wird als ein Angriff gegen sie alle angesehen. […] Jeder von ihnen wird die angegriffene Partei unterstützen und die Maßnahmen ergreifen, die er für erforderlich hält, einschließlich der Anwendung von Waffengewalt.“
+          en: “an armed attack against one or more of them in Europe or North America shall be considered an attack against them all […] such action as it deems necessary, including the use of armed force”
         origin:
           author: Nordatlantikvertrag (NATO)
           work:
@@ -336,8 +336,8 @@ blocks:
       - &id002
         type: quote
         text:
-          de: „Im Falle eines bewaffneten Überfalls in Europa auf einen oder mehrere Teilnehmerstaaten leistet jeder Teilnehmerstaat dem überfallenen Staat sofort Beistand, auch mit Waffengewalt.“
-          en: “In the event of an armed attack in Europe on one or more of the States signatory to the Treaty [...] render the State or States so attacked immediate assistance [...] including armed force.”
+          de: „Im Falle eines bewaffneten Überfalls in Europa auf einen oder mehrere Teilnehmerstaaten […] leistet jeder Teilnehmerstaat dem überfallenen Staat sofort Beistand […] mit allen Mitteln, die er für nötig hält, auch mit Waffengewalt.“
+          en: “In the event of an armed attack in Europe on one or more of the States signatory to the Treaty […] render the State or States so attacked immediate assistance […] by all the means it deems necessary, including armed force.”
         origin:
           author: Warschauer Vertrag
           work:
@@ -345,13 +345,13 @@ blocks:
             en: Article 4
           year: 1955
         source:
-          de: Vertragstext, gekürzt, eigene Übersetzung (Auslassungen nicht gekennzeichnet im deutschen Satz)
+          de: Vertragstext, gekürzt (Auslassungen in […]), eigene Übersetzung
           en: Treaty text, shortened
         licence: gemeinfrei
       - type: text
         text:
-          de: "Beide Verträge sprechen von Verteidigung. Kein Vertrag erlaubt, zuerst anzugreifen. Aber jeder Block rüstete auf, weil er den anderen fürchtete. Darum gaben die Staaten ihre Armeen in die Hand der Führungsmacht: Auf beiden Seiten standen Truppen und Raketen direkt an der Grenze."
-          en: "Both treaties speak of defence. Neither allows an attack first. But each bloc armed itself because it feared the other. So the states put their armies under the command of the leading power: on both sides, troops and missiles stood right at the border."
+          de: "Beide Verträge sprechen von Verteidigung. Kein Vertrag erlaubt, zuerst anzugreifen. Aber jeder Block rüstete auf, weil er den anderen fürchtete. Darum stellten die Mitglieder Truppen unter gemeinsames Kommando: Auf beiden Seiten standen Truppen und Raketen direkt an der Grenze."
+          en: "Both treaties speak of defence. Neither allows an attack first. But each bloc armed itself because it feared the other. So the members put troops under a joint command: on both sides, troops and missiles stood right at the border."
   - type: section
     id: barometer
     title:
@@ -517,7 +517,7 @@ blocks:
               en: NATO had attacked the Soviet Union.
             correct: false
             info:
-              de: Die NATO hat nie angegriffen.
+              de: Im Kalten Krieg griff die NATO nie an.
               en: NATO never attacked.
           - text:
               de: Die DDR wollte aus dem Ostblock austreten.
@@ -561,8 +561,8 @@ blocks:
               en: Yugoslavia
             correct: false
             info:
-              de: Jugoslawien war kommunistisch, aber blockfrei. Es hatte sich 1948 von Stalin gelöst.
-              en: Yugoslavia was communist but non-aligned. It had broken with Stalin in 1948.
+              de: "Jugoslawien war kommunistisch, aber blockfrei, also in keinem Block. Kommunistisch heißt: Der Staat und die Wirtschaft werden von einer Partei gelenkt. Es hatte sich 1948 von Stalin gelöst."
+              en: "Yugoslavia was communist but non-aligned, so in neither bloc. Communist means: one party directs the state and the economy. It had broken with Stalin in 1948."
           - text:
               de: Österreich
               en: Austria
