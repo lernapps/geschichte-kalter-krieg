@@ -73,7 +73,7 @@ Wie sahen die beiden die Welt? Lies beide Sichten nebeneinander.
 >
 > – Harry S. Truman, Rede vor dem Kongress, 12. März 1947, 1947
 
-Wer sprach hier wann, zu wem und wozu? Das beantwortet das Quellenkärtchen zu Truman.
+Wer sprach hier wann, zu wem und wozu? Das beantwortet das **Quellenkärtchen** zu Truman, eine kleine Tabelle mit Fragen an eine Quelle.
 
 Quellenkärtchen zu Trumans Rede (Westsicht):
 - Frage | Antwort
@@ -101,13 +101,15 @@ Quellenkärtchen zu Schdanows Bericht (Ostsicht):
 
 ### Die Welt in zwei Farben
 
-Welche Staaten standen auf welcher Seite, und wie änderte sich das mit den Jahren? Das zeigt die Karte.
+Welche Staaten standen auf welcher Seite, und wie änderte sich das mit den Jahren? Das zeigt die **Karte**.
 
-**Blau** ist der Westen, **Rot** der Osten unter Führung der Sowjetunion. **Orange** sind Staaten, die kommunistisch regiert wurden, aber nicht im Warschauer Pakt waren. **Kommunistisch** heißt: Eine Partei lenkt den Staat und die Wirtschaft.
+Über der Karte stehen Knöpfe mit Jahren. Tippe einen an (oder nutze die Pfeiltasten), dann zeigt die Karte diesen Stand. Unter der Karte stehen ein Satz dazu und eine Liste, die jede Farbe und jedes Muster nennt. Auf einem schmalen Bildschirm stehen auf der Karte nur Buchstaben, die Liste erklärt sie.
 
-Klicke dich durch die Jahre. Ein **dicker Rand** zeigt, was neu dazukam.
+**Blau** ist der Westen, **Rot** der Osten unter Führung der Sowjetunion. 1949 heißt Rot „Sowjetischer Machtbereich“: die Sowjetunion und die Länder, die sie beherrschte. **Orange** sind Staaten, die kommunistisch regiert wurden, aber nicht im Warschauer Pakt waren. **Kommunistisch** heißt: Eine Partei lenkt den Staat und die Wirtschaft.
 
-Die Karte ist vereinfacht. Albanien gehörte nur von 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber **blockfrei**, gehörte also zu keinem Block.
+Ein **dicker Rand** zeigt, was gegenüber dem Knopf davor neu ist.
+
+Die Karte ist vereinfacht. Albanien gehörte nur von 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber **blockfrei**, gehörte also zu keinem Block. Österreich wurde 1955 **neutral**: Es trat keinem Bündnis bei.
 
 Interaktiv: Weltkarte in zwei Farben. 1949: NATO mit zwölf Staaten (Nordamerika, Westeuropa, Island, Norwegen, Dänemark, Portugal, Italien) in Blau. Sowjetunion, Polen, DDR, Tschechoslowakei, Ungarn, Rumänien und Bulgarien in Rot. China, die Mongolei und Nordkorea kommunistisch regiert in Orange. 1955: dazu Griechenland, Türkei und Bundesrepublik in der NATO, der Warschauer Pakt wird gegründet. 1962: auch Kuba und Nordvietnam in Orange. 1982: Spanien in der NATO.
 
@@ -151,7 +153,9 @@ Deshalb stellten die Mitglieder Truppen unter gemeinsames Kommando. Auf beiden S
 
 ### Dein Krisenbarometer
 
-Wie gefährlich war eine Krise? Das hältst du in diesem Kapitel auf dem Krisenbarometer fest. Stufe 1 „Entspannung“ steht unten. Sie heißt: wenig Streit zwischen den Blöcken. Stufe 5 „Am Rand eines Atomkriegs“ steht oben.
+Wie gefährlich war eine Krise? Das zeigt dir in diesem Kapitel das **Krisenbarometer**, ein Schaubild mit fünf Stufen. Stufe 1 „Entspannung“ (wenig Streit zwischen den Blöcken) steht unten, Stufe 5 „Am Rand eines Atomkriegs“ oben.
+
+Jede Krise ist ein Punkt mit einer Nummer. Je höher er steht, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Der gestrichelte Punkt mit „?“ steht für die nächste Krise, seine Höhe bedeutet noch nichts. Unter dem Schaubild steht alles noch einmal als Liste. Antippen musst du nichts.
 
 Die erste Krise ist die **Berlin-Blockade**. West-Berlin, der Westteil der Stadt, lag mitten im sowjetisch besetzten Gebiet. Dort hatten die Westmächte (USA, Großbritannien, Frankreich) das Sagen. Sie führten 1948 in ihren Zonen und in West-Berlin neues Geld ein und bereiteten einen Staat im Westen vor. Die Sowjetunion war dagegen und wollte keinen westlichen Stützpunkt mitten in ihrem Gebiet. Deshalb sperrte sie von Juni 1948 bis Mai 1949 alle Wege nach West-Berlin. So wollte sie die Westmächte aus der Stadt drängen.
 
@@ -159,7 +163,7 @@ Die Westmächte wollten bleiben und die Menschen nicht im Stich lassen. Sie woll
 
 Bild: Auf dem Rollfeld des Flughafens Tempelhof stehen mehrere Transportflugzeuge, Lastwagen fahren an die Maschinen heran, Soldaten laufen über das Feld. Bildunterschrift: Die Luftbrücke: Flugzeuge der US-Luftwaffe werden am 2. Juli 1948 in Berlin-Tempelhof entladen. Foto der US-Streitkräfte.
 
-Je höher die Stufe, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Wie gefährlich war die Berlin-Blockade? Das zeigt das Barometer.
+Wie gefährlich war die Berlin-Blockade? Das zeigt das Barometer.
 
 Interaktiv: Krisenbarometer mit fünf Stufen von 1 Entspannung bis 5 Am Rand eines Atomkriegs. Eingetragen: 1948 Berlin-Blockade, Stufe 3 Gefährliche Krise. Als Nächstes: 1950 Koreakrieg.
 

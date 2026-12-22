@@ -43,9 +43,13 @@ This page is a recap: it goes over something the child should already know, and 
 
 A short recap: how did the Cold War begin, and how did two German states come into being in 1949?
 
-When did the Cold War take place? The timeline shows you.
+When did the Cold War take place? The **timeline** shows you.
 
-Interactive: Timeline from 1945 to 1991 with boxes for the decades. Marked: 1945 end of the Second World War, 1949 two German states, 1991 end of the Soviet Union.
+You read it from left (earlier) to right (later). Each box stands for ten years. A blue box with a diamond ◆ means: something is marked in these ten years. What it is, you find below the timeline. There is nothing to tap.
+
+The Cold War began after 1945 and ended around 1991, when the Soviet Union broke up.
+
+Interactive: Timeline from 1945 to 1991 with six boxes for the decades. Marked: 1945 end of the Second World War, 1949 two German states, 1991 end of the Soviet Union.
 
 Can you do this already? This chapter builds on it.
 

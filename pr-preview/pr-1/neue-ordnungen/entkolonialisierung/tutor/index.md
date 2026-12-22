@@ -59,7 +59,7 @@ Auf dieser Seite lernst du, an Beispielen zu erklären, wie eine Kolonie nach 19
 
 ### Die Welt der Kolonien verschwindet
 
-Welche Länder waren noch Kolonien, und wann wurden sie unabhängig? Das zeigt die Karte, wenn du sie durchschaltest. **Orange** sind Kolonien. Die anderen Farben sind neue Staaten, sortiert nach dem Jahr ihrer Unabhängigkeit. Ein dicker Rand zeigt, was neu dazukam. Die Karte ist grob, denn sie zeigt die heutigen Grenzen, nicht die damaligen.
+Suche auf der Karte: Welche Gebiete waren 1960 noch Kolonien? **Orange** sind hier Kolonien, die anderen Farben neue Staaten, sortiert nach dem Jahr ihrer Unabhängigkeit. Die Karte ist grob, denn sie zeigt die heutigen Grenzen, nicht die damaligen.
 
 Interaktiv: Karte Afrikas und Asiens in vier Ständen. 1945: Große Gebiete in Orange als Kolonien. 1960: Staaten Asiens und Nordafrikas in Grün unabhängig, 17 Staaten Afrikas. 1975: dazu Algerien, Kenia, Angola und Mosambik in Blaugrün. 1990: auch Namibia und Simbabwe in Violett. Fast alle Kolonien sind unabhängig.
 
@@ -81,6 +81,8 @@ Das zeigte sich 1960. Die UNO beschloss damals eine Erklärung gegen die Kolonia
 
 Trotzdem warben im Kalten Krieg beide Blöcke um die neuen Staaten, denn jeder wollte sie auf seiner Seite haben.
 
+So eine Erklärung ist kein Befehl und setzt keine Frist. Aber die Bewegungen konnten sich auf sie berufen.
+
 Was genau stand in der Erklärung der UNO? Lies einen Satz daraus:
 
 > „Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts bestimmen sie frei ihren politischen Status und gestalten frei ihre wirtschaftliche, soziale und kulturelle Entwicklung.“
@@ -90,6 +92,8 @@ Was genau stand in der Erklärung der UNO? Lies einen Satz daraus:
 Wie wurde eine Kolonie zu einem Staat? Zwei Beispiele zeigen zwei Wege.
 
 **Ghana** hieß als britische Kolonie Goldküste. Unter der Führung des Politikers Kwame Nkrumah streikten viele Menschen, gingen zur Wahl und verlangten die Unabhängigkeit. Großbritannien verhandelte, denn gegen eine so starke Bewegung ließ sich die Herrschaft nur schwer halten. So wurde Ghana 1957 unabhängig.
+
+**Angola und Mosambik** mussten noch länger warten: Sie wurden erst 1975 unabhängig, nach Kriegen gegen ihre Kolonialmacht Portugal.
 
 **Algerien** war für Frankreich ein Teil des eigenen Landes, und viele französische Siedler lebten dort. Deshalb wollte Frankreich Algerien nicht hergeben. Die meisten Algerier hatten aber weniger Rechte als die Siedler. Deshalb wollten sie frei sein.
 

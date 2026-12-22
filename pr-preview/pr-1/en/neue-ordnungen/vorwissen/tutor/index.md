@@ -43,13 +43,15 @@ This page is a recap: it goes over something the child should already know, and 
 
 A short recap: how did people live in the colonies, and how has world trade grown since 1492?
 
+Look at the timeline: which happened earlier, the Year of Africa or the founding of the European Union? You learn what the marked names mean on the next pages.
+
 Interactive: Timeline from 1945 to 2005 in decades. Marked: 1957 Ghana independent and Treaties of Rome, 1960 Year of Africa, 1993 European Union, 2004 EU enlargement to the east.
 
 Can you do this already? This chapter builds on it.
 
 **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies.
 
-In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The people in the colonies, however, had few rights.
+In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The colonial powers also built roads and railways mainly to carry goods away. The people in the colonies, however, had few rights.
 
 **Emergence of world trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely.
 

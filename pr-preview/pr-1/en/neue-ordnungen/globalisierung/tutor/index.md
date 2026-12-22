@@ -53,7 +53,7 @@ On this page you learn to explain what **globalisation** is. The example is the 
 
 ### The route of a T-shirt
 
-Which countries does a T-shirt pass through before it reaches the shop? Switch through the four stops. A dot marks where something happens, and the countries involved are coloured. The route is an example based on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, and Bangladesh is one of the largest makers of clothing.
+Which countries does a T-shirt pass through before it reaches the shop? Follow the four stops on the map and remember what happens in each country. The route is an example based on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, and Bangladesh is one of the largest makers of clothing.
 
 Interactive: World map with the route of a T-shirt in four stops. 1: Cotton from India. 2: Yarn and fabric in China. 3: Sewing in Bangladesh, port of Chittagong. 4: Container ship to Hamburg, sale in Germany.
 
@@ -71,15 +71,17 @@ Why does a T-shirt travel through so many countries? **Firms** want to produce c
 
 **End of the Eastern bloc:** from 1989 to 1991 the **Eastern bloc** collapsed, that is, the bloc of states under Soviet influence. Many states of Eastern Europe and Asia now traded with the West, because they wanted to renew their economies.
 
-**Rules:** in 1995 the **World Trade Organization** was founded. The states wanted reliable rules for trade. The organisation sets such rules, for example for **tariffs**, that is, charges on imported goods.
+**Rules:** in 1995 the **World Trade Organization** was founded. The states wanted reliable rules for trade. The organisation sets such rules, for example for **tariffs**, that is, charges on imported goods. Tariffs still exist today.
 
 **Consequences for work:** clothing gets cheaper and jobs arise in Asia. Countries such as Bangladesh need the orders, because they bring work and money into the country. The seamstresses need the wages to live.
 
 **Bad conditions:** but many people work in bad conditions. Those who object to low wages and poor safety often find no other work.
 
-**A disaster:** in 2013 the factory building Rana Plaza collapsed in Bangladesh. According to official figures 1,134 people died. Afterwards people argued about **supply-chain laws**. These are laws that oblige firms to look after working conditions in their supply chain. Germany has had such a law since 2023. It is currently being revised.
+**A disaster:** in 2013 the factory building Rana Plaza collapsed in Bangladesh. According to official figures 1,134 people died. How safe a factory is depends on laws and inspections. Afterwards people argued about **supply-chain laws**. These are laws that oblige firms to look after working conditions in their supply chain. Germany has had such a law since 2023. It is currently being revised.
 
 **What the price tells you:** can you tell bad working conditions from the price when you shop? Not for certain. A low price is a hint of low costs. But it does not prove bad conditions.
+
+**What the label tells you:** “Made in …” names the country of the last major step. It does not say where the raw materials come from or how high the wages are.
 
 **Dependence:** the world also became more vulnerable. Because each link of the chain needs the others, goods are missing in many places if one fails.
 
@@ -97,7 +99,7 @@ Why does a T-shirt travel through so many countries? **Firms** want to produce c
 
 First, colonies became new states, because the people there wanted to govern themselves. Second, Western Europe united, up to the EU, because it wanted peace, security and prosperity. Third, the economy grew together worldwide, because new technology and political decisions made trade easier.
 
-The two blocs have not existed since 1991.
+The two blocs have not existed since 1991. The USA stayed powerful, but it did not decide alone.
 
 - Exercise `urteil-kap2` (below)
 

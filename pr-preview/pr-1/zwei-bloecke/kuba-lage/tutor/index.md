@@ -59,9 +59,15 @@ Auf dieser Seite lernst du, warum es 1962 zur **Kubakrise** kam. Auf der nächst
 
 Deshalb beschloss Nikita Chruschtschow, der die Sowjetunion führte, im Mai 1962, Raketen auf Kuba aufzustellen. So wollte er Kuba schützen und im Wettlauf aufholen. Castro stimmte zu, weil er sich von den Raketen Schutz vor einem neuen Angriff versprach. Ab Juli kamen die Raketen.
 
-**Die Karte** zeigt, wer wo stand. Mit dem Knopf „Reichweite“ siehst du, wie weit die Raketen auf Kuba fliegen konnten: rund 2000 Kilometer. Der Kreis ist nur ungefähr.
+Kuba blieb dabei ein eigener Staat und trat dem Warschauer Pakt nicht bei.
 
-Interaktiv: Karte der Karibik und der USA. Kuba liegt in Orange vor der Südküste der USA in Blau. Im zweiten Stand zeigt ein Kreis in Blaugrün die Reichweite der Raketen auf Kuba von rund 2000 Kilometern, darin Washington.
+Suche auf der ersten Karte: Wo standen Raketen nahe an der Sowjetunion, und wie nah liegt Kuba an den USA?
+
+Interaktiv: Weltkarte 1962: die USA in Blau, Kuba in Orange vor ihrer Südküste, die Sowjetunion in Rot, die Türkei und Italien mit US-Raketen in Blau.
+
+Wie weit konnten die Raketen auf Kuba fliegen? Rund 2000 Kilometer. Der Kreis auf der zweiten Karte zeigt das ungefähr. Suche: Liegt Washington darin?
+
+Interaktiv: Karte der Karibik und der USA: Ein Kreis in Blaugrün zeigt die Reichweite der Raketen auf Kuba von rund 2000 Kilometern. Washington liegt darin.
 
 Welche Städte der USA lagen in Reichweite? Die Tabelle zeigt, wie weit sie von Havanna entfernt sind, der Hauptstadt Kubas.
 
@@ -88,6 +94,8 @@ Quellenkärtchen zum U-2-Foto:
 - Für wen? | Für Kennedys Berater, später für die Öffentlichkeit und die UNO (die Vereinten Nationen)
 - Warum? | Die USA wollten beweisen, dass die Sowjetunion Raketen auf Kuba aufstellte
 - Überrest (aus der Zeit) oder Tradition (später erzählt)? | Überrest: Das Foto selbst ist erhalten. Die Beschriftungen sind die Deutung der US-Regierung.
+
+Auch eine Quelle, mit der jemand etwas erreichen will, ist brauchbar. Du musst die Absicht nur mitdenken.
 
 **Geheime Beratungen.** Die Sowjetunion hatte die Raketen heimlich aufgestellt. Öffentlich sagte sie, ihre Waffen dienten nur der Verteidigung Kubas.
 

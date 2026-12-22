@@ -59,7 +59,7 @@ Die **Sowjetunion** dagegen lehnte Schumans Plan ab. Sie sah in der Einigung des
 
 ### Die Union wächst
 
-Welche Staaten traten wann bei? Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Nicht gefärbt sind Staaten, die nie dazugehörten.
+Suche auf der Karte: Wann traten Spanien und Polen bei? Gefärbt ist, wer in diesem Jahr dazugehörte. Die Liste unter der Karte nennt, welche Gruppe wann beitrat.
 
 Interaktiv: Karte Europas in sieben Ständen. 1951: sechs Gründerstaaten. 1973: dazu Dänemark, Irland und das Vereinigte Königreich. 1981 und 1986: Griechenland, Spanien, Portugal. 1995: Österreich, Finnland, Schweden. 2004 und 2007: zehn Staaten, dazu Bulgarien und Rumänien. 2013: Kroatien. 2020: ohne das Vereinigte Königreich, 27 Mitglieder.
 

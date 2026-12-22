@@ -59,9 +59,15 @@ On this page you learn why the **Cuban Missile Crisis** came about in 1962. On t
 
 So in May 1962 Nikita Khrushchev, the leader of the Soviet Union, decided to put missiles on Cuba. In this way he wanted to protect Cuba and catch up in the race. Castro agreed because he hoped the missiles would protect him from a new attack. The missiles arrived from July.
 
-**The map** shows who stood where. With the button “Range” you see how far the missiles on Cuba could fly: about 2,000 kilometres. The circle is only approximate.
+Cuba remained a state of its own and did not join the Warsaw Pact.
 
-Interactive: Map of the Caribbean and the USA. Cuba lies in orange off the south coast of the USA in blue. With the button “Range” a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres, with Washington inside.
+Look at the first map: where did missiles stand close to the Soviet Union, and how close is Cuba to the USA?
+
+Interactive: World map 1962: the USA in blue, Cuba in orange off its south coast, the Soviet Union in red, Turkey and Italy with US missiles in blue.
+
+How far could the missiles on Cuba fly? About 2,000 kilometres. The circle on the second map shows this roughly. Find out: is Washington inside it?
+
+Interactive: Map of the Caribbean and the USA: a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres. Washington lies inside.
 
 Which cities of the USA were within range? The table shows how far they are from Havana, the capital of Cuba.
 
@@ -88,6 +94,8 @@ Source card for the U-2 photo:
 - For whom? | For Kennedy's advisers, later for the public and the UN (the United Nations)
 - Why? | The USA wanted to prove that the Soviet Union was putting missiles on Cuba
 - Relic (from the time) or tradition (told later)? | Relic: the photo itself survives. The labels are the interpretation of the US government.
+
+A source that someone uses for a purpose is still useful. You just have to keep the purpose in mind.
 
 **Secret meetings.** The Soviet Union had set up the missiles in secret. In public it said that its weapons only served to defend Cuba.
 

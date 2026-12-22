@@ -59,11 +59,15 @@ Still, each great power wanted to stop the other from becoming more powerful. So
 
 **Korea 1950 to 1953:** In 1945 Japan's rule in Korea ended. Soviet troops occupied the North, US troops the South. So two states came into being. The North was ruled by communists, the South sided with the West. Both governments wanted to rule the whole country. In 1950 North Korea attacked South Korea.
 
-**Who helped in Korea?** The USA did not want the South to become communist. So it led the troops of the UN, a union of many states, in the South. China feared troops of the USA close to its border. So from autumn 1950 it sent soldiers to the North.
+**Who helped in Korea?** The USA did not want the South to become communist. So it led the troops of the UN, a union of many states, in the South. China feared troops of the USA close to its border. So from autumn 1950 it sent soldiers to the North. In this way soldiers of the USA and China fought each other in Korea.
 
 **What followed in Korea:** The war ended with a **ceasefire**. This means: the fighting stops, but there is no peace treaty. Korea stayed divided.
 
 Estimates give about 2.5 to 4 million dead. In November 1950 President Truman said that even the use of nuclear weapons was being looked at. It never came.
+
+Look at the map: which neighbour helped the North with soldiers?
+
+Interactive: Map of Korea 1950: North Korea in orange, South Korea in blue, China in orange.
 
 **Vietnam until 1975:** Vietnam was a colony of France. After a war against France the country was divided in 1954. Communist North Vietnam wanted to unite it. The government of South Vietnam wanted to prevent this.
 
@@ -71,15 +75,19 @@ Estimates give about 2.5 to 4 million dead. In November 1950 President Truman sa
 
 **The end in Vietnam:** Many people in the USA rejected the war because very many died and it seemed impossible to win. In 1973 the US troops left. In 1975 the North conquered the South.
 
+Look at the map: which half of Vietnam did the USA support?
+
+Interactive: Map of Vietnam 1965: North Vietnam in orange, South Vietnam in blue.
+
 **Afghanistan 1979 to 1989:** Communists governed in Kabul. They wanted to change the country by force. Many people fought against this because they feared for their property, their faith and their customs. The government asked the Soviet Union for soldiers.
 
 **The invasion:** The Soviet Union did not want to lose a friendly government on its border. In 1979 it invaded. In doing so its soldiers killed the head of the government and put a new one in place. The USA wanted to weaken the Soviet Union and gave weapons to its opponents.
 
 **The withdrawal:** In 1989 the Soviet Union left. It could not win the war, and the war cost many lives and a lot of money.
 
-Where did the three wars take place, and who stood on which side? The map shows it. **Blue** sides with the West, **red** is the Soviet Union. **Orange** are communist-ruled states outside the Warsaw Pact, such as North Korea, North Vietnam and China. **Green** is Afghanistan, which was fought over. Switch through the three wars.
+**Green** is Afghanistan, which was fought over. Look at the map to see where the Soviet Union bordered the country.
 
-Interactive: Map with three battlefields. Korea 1950: North Korea with Pyongyang in orange, South Korea with Seoul in blue, China in orange. Vietnam 1965: North Vietnam with Hanoi in orange, South Vietnam with Saigon in blue. Afghanistan 1979 in green, the Soviet Union in red.
+Interactive: Map 1979: Afghanistan in green with its capital Kabul, the Soviet Union in red.
 
 ### Why did the USA help South Vietnam?
 
@@ -110,7 +118,7 @@ What does a photo tell you, and what does it leave out? A photo only shows a par
 
 ### Your crisis barometer
 
-The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Korean War compared with the Berlin Blockade? It is the second crisis on your barometer. Level 1 is “calm”, meaning little quarrelling between the blocs.
+Compare on the crisis barometer: does the Korean War stand higher or lower than the Berlin Blockade? Think about why.
 
 Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, level 3. 1950 Korean War, level 4. Next: 1962 Cuban Missile Crisis.
 
@@ -195,7 +203,7 @@ Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, le
 
 ### Exercise barometer-korea
 
-- Task: You rate the Korean War at level 4 “danger of war”. Which arguments support this level better than level 2 “tension”?
+- Task: The Korean War stands at level 4 “danger of war”. Which arguments support this level better than level 2 “tension”?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The great powers stayed out of the war and let the Koreans do the fighting. – They did intervene, which was the very problem.

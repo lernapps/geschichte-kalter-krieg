@@ -73,7 +73,7 @@ Chruschtschow, der Regierungschef der Sowjetunion, suchte nun einen Ausweg. Er w
 
 **Zwei Briefe.** Am 26. Oktober schrieb er Kennedy: Wenn die USA versprechen, Kuba nicht anzugreifen, holt er die Raketen zurück. Am 27. Oktober kam ein zweiter, härterer Brief. Er verlangte, dass die USA auch ihre Raketen aus der Türkei abziehen.
 
-**Ein Abschuss.** Am selben Tag schossen sowjetische Soldaten über Kuba ein US-Aufklärungsflugzeug ab, also ein Flugzeug zum Ausspähen. Der Pilot starb. Deshalb forderten hohe Offiziere der USA einen Gegenschlag, also einen Angriff als Antwort.
+**Ein Abschuss.** Am selben Tag schossen sowjetische Soldaten über Kuba ein US-Aufklärungsflugzeug ab, also ein Flugzeug zum Ausspähen. Der Pilot starb. Die Raketen auf Kuba waren inzwischen fast oder ganz einsatzbereit. Deshalb forderten hohe Offiziere der USA einen Gegenschlag, also einen Angriff als Antwort.
 
 **Ein geheimes Gespräch.** Kennedy wollte den Krieg trotzdem vermeiden. Sein Bruder Robert, der Justizminister, sprach heimlich mit dem sowjetischen Botschafter.
 
@@ -110,7 +110,7 @@ Auch Kennedy erzählte die Lösung auf seine Weise: Er sei hart geblieben und ha
 
 ### Dein Krisenbarometer
 
-Je höher die Stufe, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Wie gefährlich war die Kubakrise im Vergleich? Sie ist die dritte Krise auf deinem Barometer und steht ganz oben.
+Vergleiche auf dem Krisenbarometer die Kubakrise mit den beiden Krisen davor. Warum steht sie ganz oben?
 
 Der Grund: Ein **Zwischenfall** hätte den Krieg auslösen können. So heißt ein Ereignis, das niemand geplant hat, zum Beispiel ein Fehler oder ein Schuss. Am 27. Oktober gab es mehrere, etwa den Abschuss des US-Flugzeugs.
 

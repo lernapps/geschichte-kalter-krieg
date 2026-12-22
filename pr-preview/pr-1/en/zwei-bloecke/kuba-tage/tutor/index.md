@@ -73,7 +73,7 @@ Khrushchev, head of the Soviet government, was now looking for a way out. He did
 
 **Two letters.** On 26 October he wrote to Kennedy: if the USA promised not to attack Cuba, he would withdraw the missiles. On 27 October a second, tougher letter arrived. It demanded that the USA also withdraw its missiles from Turkey.
 
-**A plane shot down.** The same day Soviet soldiers shot down a US reconnaissance plane, that is, a plane for spying, over Cuba. The pilot died. So senior officers of the USA demanded a counterstrike, meaning an attack in return.
+**A plane shot down.** The same day Soviet soldiers shot down a US reconnaissance plane, that is, a plane for spying, over Cuba. The pilot died. By now the missiles on Cuba were nearly or fully ready. So senior officers of the USA demanded a counterstrike, meaning an attack in return.
 
 **A secret talk.** Kennedy still wanted to avoid war. His brother Robert, the attorney general, talked in secret with the Soviet ambassador.
 
@@ -110,7 +110,7 @@ Kennedy also told the solution in his own way: he had stayed tough and not given
 
 ### Your crisis barometer
 
-The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Cuban Missile Crisis in comparison? It is the third crisis on your barometer and stands at the very top.
+Compare the Cuban Missile Crisis with the two earlier crises on the crisis barometer. Why does it stand at the very top?
 
 The reason: an **incident** could have started the war. This is an event that nobody planned, for example a mistake or a shot. On 27 October there were several, such as the shooting down of the US plane.
 

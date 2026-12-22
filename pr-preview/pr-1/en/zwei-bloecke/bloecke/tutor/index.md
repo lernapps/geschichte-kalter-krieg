@@ -73,7 +73,7 @@ How did the two see the world? Read both views side by side.
 >
 > – Harry S. Truman, Address to Congress, 12 March 1947, 1947
 
-Who spoke here, when, to whom and why? The source card on Truman answers this.
+Who spoke here, when, to whom and why? The **source card** on Truman answers this: a small table of questions about a source.
 
 Source card for Truman's speech (Western view):
 - Question | Answer
@@ -101,13 +101,15 @@ Source card for Zhdanov's report (Eastern view):
 
 ### The world in two colours
 
-Which states stood on which side, and how did this change over the years? The map shows it.
+Which states stood on which side, and how did this change over the years? The **map** shows it.
 
-**Blue** is the West, **red** is the East led by the Soviet Union. **Orange** are states that were ruled by communists but were not in the Warsaw Pact. **Communist** means: one party directs the state and the economy.
+Above the map there are buttons with years. Tap one (or use the arrow keys) and the map shows that state. Below the map there is a sentence about it and a list that names every colour and pattern. On a narrow screen the map shows only letters, and the list explains them.
 
-Click through the years. A **thick border** shows what is new.
+**Blue** is the West, **red** is the East led by the Soviet Union. In 1949 red is called “Soviet sphere of influence”: the Soviet Union and the countries it controlled. **Orange** are states that were ruled by communists but were not in the Warsaw Pact. **Communist** means: one party directs the state and the economy.
 
-The map is simplified. Albania was in the pact only from 1955 to 1968. Yugoslavia was communist but **non-aligned**, so it belonged to neither bloc.
+A **thick border** shows what is new compared with the button before.
+
+The map is simplified. Albania was in the pact only from 1955 to 1968. Yugoslavia was communist but **non-aligned**, so it belonged to neither bloc. Austria became **neutral** in 1955: it joined no alliance.
 
 Interactive: World map in two colours. 1949: NATO with twelve states (North America, Western Europe, Iceland, Norway, Denmark, Portugal, Italy) in blue. The Soviet Union, Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria in red. China, Mongolia and North Korea, ruled by communists, in orange. 1955: Greece, Turkey and West Germany join NATO and the Warsaw Pact is founded. 1962: Cuba and North Vietnam in orange too. 1982: Spain joins NATO.
 
@@ -151,7 +153,9 @@ So the members put troops under a joint command. On both sides, soldiers and mis
 
 ### Your crisis barometer
 
-How dangerous was a crisis? In this chapter you record this on the crisis barometer. Level 1 “calm” is at the bottom. It means little quarrelling between the blocs. Level 5 “on the brink of nuclear war” is at the top.
+How dangerous was a crisis? In this chapter the **crisis barometer** shows you: a chart with five levels. Level 1 “calm” (little quarrelling between the blocs) is at the bottom, level 5 “on the brink of nuclear war” at the top.
+
+Each crisis is a point with a number. The higher it stands, the greater the danger that the two blocs would go to war with each other. The dashed point with “?” stands for the next crisis; its height means nothing yet. Below the chart everything is listed again. There is nothing to tap.
 
 The first crisis is the **Berlin Blockade**. West Berlin, the western part of the city, lay in the middle of the Soviet-occupied area. There the Western powers (USA, Britain, France) were in charge. In 1948 they introduced new money in their zones and in West Berlin and prepared a state in the West. The Soviet Union was against this and did not want a Western outpost in the middle of its area. So from June 1948 to May 1949 it closed all routes to West Berlin. In this way it wanted to push the Western powers out of the city.
 
@@ -159,7 +163,7 @@ The Western powers wanted to stay and not abandon the people. But they did not w
 
 Picture: Several transport planes stand on the airfield at Tempelhof, trucks drive up to the aircraft and soldiers walk across the field. Caption: The airlift: US Air Force planes are unloaded at Berlin-Tempelhof on 2 July 1948. Photo by the US armed forces.
 
-The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Berlin Blockade? The barometer shows it.
+How dangerous was the Berlin Blockade? The barometer shows it.
 
 Interactive: Crisis barometer with five levels from 1 calm to 5 on the brink of nuclear war. Marked: 1948 Berlin Blockade, level 3 dangerous crisis. Next: 1950 Korean War.
 

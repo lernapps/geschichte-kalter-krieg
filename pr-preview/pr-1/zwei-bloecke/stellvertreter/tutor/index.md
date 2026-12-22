@@ -59,11 +59,15 @@ Trotzdem wollte jede Großmacht verhindern, dass die andere mächtiger wird. Dar
 
 **Korea 1950 bis 1953:** 1945 endete in Korea die Herrschaft Japans. Sowjetische Truppen besetzten den Norden, US-Truppen den Süden. So entstanden zwei Staaten. Der Norden wurde kommunistisch regiert, der Süden hielt zum Westen. Beide Regierungen wollten über das ganze Land herrschen. 1950 griff Nordkorea Südkorea an.
 
-**Wer half in Korea?** Die USA wollten nicht, dass der Süden kommunistisch wird. Deshalb führten sie dort die Truppen der UNO, eines Bundes vieler Staaten. China fürchtete Truppen der USA nahe an seiner Grenze. Deshalb schickte es ab Herbst 1950 Soldaten in den Norden.
+**Wer half in Korea?** Die USA wollten nicht, dass der Süden kommunistisch wird. Deshalb führten sie dort die Truppen der UNO, eines Bundes vieler Staaten. China fürchtete Truppen der USA nahe an seiner Grenze. Deshalb schickte es ab Herbst 1950 Soldaten in den Norden. So kämpften in Korea Soldaten der USA und Chinas gegeneinander.
 
 **Folgen in Korea:** Der Krieg endete mit einem **Waffenstillstand**. Das heißt: Die Kämpfe enden, aber es gibt keinen Friedensvertrag. Korea blieb geteilt.
 
 Schätzungen nennen etwa 2,5 bis 4 Millionen Tote. Im November 1950 sagte Präsident Truman, auch ein Einsatz von Atomwaffen werde geprüft. Er kam nicht.
+
+Suche auf der Karte: Welcher Nachbar half dem Norden mit Soldaten?
+
+Interaktiv: Karte Koreas 1950: Nordkorea in Orange, Südkorea in Blau, China in Orange.
 
 **Vietnam bis 1975:** Vietnam war eine Kolonie Frankreichs. Nach einem Krieg gegen Frankreich wurde das Land 1954 geteilt. Das kommunistische Nordvietnam wollte es vereinen. Die Regierung in Südvietnam wollte das verhindern.
 
@@ -71,15 +75,19 @@ Schätzungen nennen etwa 2,5 bis 4 Millionen Tote. Im November 1950 sagte Präsi
 
 **Ende in Vietnam:** Viele Menschen in den USA lehnten den Krieg ab, weil sehr viele starben und er nicht zu gewinnen schien. 1973 zogen die US-Truppen ab. 1975 eroberte der Norden den Süden.
 
+Suche auf der Karte: Welche Hälfte Vietnams unterstützten die USA?
+
+Interaktiv: Karte Vietnams 1965: Nordvietnam in Orange, Südvietnam in Blau.
+
 **Afghanistan 1979 bis 1989:** In Kabul regierten Kommunisten. Sie wollten das Land mit Gewalt verändern. Viele Menschen kämpften dagegen, weil sie um ihren Besitz, ihren Glauben und ihre Bräuche fürchteten. Die Regierung bat die Sowjetunion um Soldaten.
 
 **Der Einmarsch:** Die Sowjetunion wollte keine befreundete Regierung an ihrer Grenze verlieren. 1979 marschierte sie ein. Dabei töteten ihre Soldaten den Regierungschef und setzten einen neuen ein. Die USA wollten die Sowjetunion schwächen und gaben ihren Gegnern Waffen.
 
 **Der Abzug:** 1989 zog die Sowjetunion ab. Sie konnte den Krieg nicht gewinnen, und er kostete viele Leben und viel Geld.
 
-Wo fanden die drei Kriege statt, und wer stand auf welcher Seite? Das zeigt die Karte. **Blau** hält zum Westen, **Rot** ist die Sowjetunion. **Orange** sind kommunistisch regierte Staaten außerhalb des Warschauer Pakts, wie Nordkorea, Nordvietnam und China. **Grün** ist Afghanistan, um das gekämpft wurde. Schalte durch die drei Kriege.
+**Grün** ist Afghanistan, um das gekämpft wurde. Suche auf der Karte, wo die Sowjetunion an das Land grenzte.
 
-Interaktiv: Karte mit drei Schauplätzen. Korea 1950: Nordkorea mit Hauptstadt Pjöngjang in Orange, Südkorea mit Seoul in Blau, China in Orange. Vietnam 1965: Nordvietnam mit Hanoi in Orange, Südvietnam mit Saigon in Blau. Afghanistan 1979 in Grün, die Sowjetunion in Rot.
+Interaktiv: Karte 1979: Afghanistan in Grün mit der Hauptstadt Kabul, die Sowjetunion in Rot.
 
 ### Warum halfen die USA Südvietnam?
 
@@ -110,7 +118,7 @@ Was verrät ein Foto, und was nicht? Ein Foto zeigt nur einen Ausschnitt. Dieses
 
 ### Dein Krisenbarometer
 
-Je höher die Stufe, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Wie gefährlich war der Koreakrieg im Vergleich zur Berlin-Blockade? Er ist die zweite Krise auf deinem Barometer. Stufe 1 heißt „Entspannung“, also wenig Streit zwischen den Blöcken.
+Vergleiche auf dem Krisenbarometer: Steht der Koreakrieg höher oder tiefer als die Berlin-Blockade? Überlege, warum.
 
 Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade, Stufe 3. 1950 Koreakrieg, Stufe 4. Als Nächstes: 1962 Kubakrise.
 
@@ -195,7 +203,7 @@ Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade,
 
 ### Aufgabe barometer-korea
 
-- Aufgabe: Du ordnest den Koreakrieg auf Stufe 4 „Kriegsgefahr“ ein. Welche Argumente stützen diese Stufe besser als Stufe 2 „Spannung“?
+- Aufgabe: Der Koreakrieg steht auf Stufe 4 „Kriegsgefahr“. Welche Argumente stützen diese Stufe besser als Stufe 2 „Spannung“?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Großmächte hielten sich aus dem Krieg heraus und ließen die Koreaner kämpfen. – Sie griffen ein, das war gerade das Problem.

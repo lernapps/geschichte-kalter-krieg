@@ -59,7 +59,7 @@ On this page you learn to explain with examples how a colony became independent 
 
 ### The world of colonies disappears
 
-Which countries were still colonies, and when did they become independent? The map shows this when you switch through it. **Orange** areas are colonies. The other colours are new states, sorted by the year of their independence. A thick border shows what is new. The map is rough, because it shows today's borders, not the borders of the time.
+Look at the map: which areas were still colonies in 1960? Here **orange** areas are colonies and the other colours are new states, sorted by the year of their independence. The map is rough, because it shows today's borders, not the borders of the time.
 
 Interactive: Map of Africa and Asia in four states. 1945: large areas in orange as colonies. 1960: states of Asia and North Africa independent in green, 17 states of Africa. 1975: also Algeria, Kenya, Angola and Mozambique in teal. 1990: Namibia and Zimbabwe in purple too. Almost all colonies are independent.
 
@@ -81,6 +81,8 @@ This showed in 1960. The UN then passed a declaration against colonial rule. Suc
 
 Nevertheless, in the Cold War both blocs courted the new states, because each wanted them on its side.
 
+Such a declaration is not an order and sets no deadline. But the movements could appeal to it.
+
 What exactly did the UN declaration say? Read one sentence from it:
 
 > “All peoples have the right to self-determination; by virtue of that right they freely determine their political status and freely pursue their economic, social and cultural development.”
@@ -90,6 +92,8 @@ What exactly did the UN declaration say? Read one sentence from it:
 How did a colony become a state? Two examples show two paths.
 
 **Ghana** was called the Gold Coast when it was a British colony. Led by the politician Kwame Nkrumah, many people went on strike, voted in elections and demanded independence. Britain negotiated, because its rule was hard to maintain against such a strong movement. So Ghana became independent in 1957.
+
+**Angola and Mozambique** had to wait longer: they became independent only in 1975, after wars against their colonial power, Portugal.
 
 **Algeria** was, for France, a part of its own country, and many French settlers lived there. That is why France did not want to give Algeria up. But most Algerians had fewer rights than the settlers. So they wanted to be free.
 

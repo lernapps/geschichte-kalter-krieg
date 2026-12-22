@@ -43,13 +43,15 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurze Wiederholung: Wie lebten die Menschen in den Kolonien, und wie entstand der Welthandel seit 1492?
 
+Suche auf dem Zeitstrahl: Was geschah früher, das Afrikajahr oder die Gründung der Europäischen Union? Was die eingetragenen Namen bedeuten, lernst du auf den nächsten Seiten.
+
 Interaktiv: Zeitstrahl von 1945 bis 2005 in Jahrzehnten. Eingetragen: 1957 Ghana unabhängig und Römische Verträge, 1960 Afrikajahr, 1993 Europäische Union, 2004 Osterweiterung der EU.
 
 Kannst du das schon? Dieses Kapitel baut darauf auf.
 
 **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete.
 
-Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Rohstoffe sind Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden. Sie gingen nach Europa, und die Gewinne auch. Die Menschen in den Kolonien hatten dagegen wenig Rechte.
+Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Rohstoffe sind Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden. Sie gingen nach Europa, und die Gewinne auch. Auch Straßen und Bahnen bauten die Kolonialmächte vor allem, um Waren abzutransportieren. Die Menschen in den Kolonien hatten dagegen wenig Rechte.
 
 **Entstehung des Welthandels (Handel zwischen den Erdteilen):** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden.
 

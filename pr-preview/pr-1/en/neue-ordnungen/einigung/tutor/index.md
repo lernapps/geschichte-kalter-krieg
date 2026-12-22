@@ -59,7 +59,7 @@ The **Soviet Union**, however, rejected Schuman's plan. It saw in the unificatio
 
 ### The union grows
 
-Which states joined when? Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that have never belonged are not coloured.
+Look at the map: when did Spain and Poland join? A state is coloured if it belonged in that year. The list below the map says which group joined when.
 
 Interactive: Map of Europe in seven states. 1951: six founding states. 1973: Denmark, Ireland and the United Kingdom added. 1981 and 1986: Greece, Spain, Portugal. 1995: Austria, Finland, Sweden. 2004 and 2007: ten states, plus Bulgaria and Romania. 2013: Croatia. 2020: without the United Kingdom, 27 members.
 

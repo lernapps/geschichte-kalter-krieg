@@ -53,7 +53,7 @@ Auf dieser Seite lernst du zu erklären, was **Globalisierung** ist. Als Beispie
 
 ### Der Weg eines T-Shirts
 
-Durch welche Länder kommt ein T-Shirt, bevor es im Laden liegt? Schalte durch die vier Stationen. Ein Punkt markiert, wo etwas geschieht, und die beteiligten Länder sind gefärbt. Der Weg ist ein Beispiel, das sich auf Handelszahlen stützt: Indien baut viel Baumwolle an, China stellt viel Garn und Stoff her, und Bangladesch gehört zu den größten Herstellern von Kleidung.
+Durch welche Länder kommt ein T-Shirt, bevor es im Laden liegt? Verfolge die vier Stationen auf der Karte und merke dir, was in jedem Land geschieht. Der Weg ist ein Beispiel, das sich auf Handelszahlen stützt: Indien baut viel Baumwolle an, China stellt viel Garn und Stoff her, und Bangladesch gehört zu den größten Herstellern von Kleidung.
 
 Interaktiv: Weltkarte mit dem Weg eines T-Shirts in vier Stationen. 1: Baumwolle aus Indien. 2: Garn und Stoff in China. 3: Nähen in Bangladesch, Hafen Chittagong. 4: Containerschiff nach Hamburg, Verkauf in Deutschland.
 
@@ -71,15 +71,17 @@ Warum wandert ein T-Shirt durch so viele Länder? **Firmen** wollen günstig her
 
 **Ende des Ostblocks:** Von 1989 bis 1991 brach der **Ostblock** zusammen, also der Block der Staaten unter sowjetischem Einfluss. Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen, weil sie ihre Wirtschaft erneuern wollten.
 
-**Regeln:** 1995 entstand die **Welthandelsorganisation**. Die Staaten wollten verlässliche Regeln für den Handel. Die Organisation setzt solche Regeln, zum Beispiel für **Zölle**, also Abgaben auf eingeführte Waren.
+**Regeln:** 1995 entstand die **Welthandelsorganisation**. Die Staaten wollten verlässliche Regeln für den Handel. Die Organisation setzt solche Regeln, zum Beispiel für **Zölle**, also Abgaben auf eingeführte Waren. Zölle gibt es bis heute.
 
 **Folgen für die Arbeit:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Länder wie Bangladesch brauchen die Aufträge, weil sie Arbeit und Geld ins Land bringen. Die Näherinnen brauchen den Lohn, um zu leben.
 
 **Schlechte Bedingungen:** Aber viele Menschen arbeiten unter schlechten Bedingungen. Wer niedrige Löhne und wenig Sicherheit ablehnt, findet oft keine andere Arbeit.
 
-**Ein Unglück:** 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein. Nach offiziellen Angaben starben 1134 Menschen. Danach wurde über **Lieferkettengesetze** gestritten. Das sind Gesetze, die Firmen verpflichten, auf die Arbeitsbedingungen in ihrer Lieferkette zu achten. In Deutschland gilt seit 2023 ein solches Gesetz. Es wird derzeit überarbeitet.
+**Ein Unglück:** 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein. Nach offiziellen Angaben starben 1134 Menschen. Wie sicher eine Fabrik ist, hängt von Gesetzen und Kontrollen ab. Danach wurde über **Lieferkettengesetze** gestritten. Das sind Gesetze, die Firmen verpflichten, auf die Arbeitsbedingungen in ihrer Lieferkette zu achten. In Deutschland gilt seit 2023 ein solches Gesetz. Es wird derzeit überarbeitet.
 
 **Was der Preis sagt:** Kann man schlechte Arbeitsbedingungen beim Einkaufen am Preis erkennen? Nicht sicher. Ein niedriger Preis ist zwar ein Hinweis auf niedrige Kosten. Er beweist aber keine schlechten Bedingungen.
+
+**Was das Etikett sagt:** „Made in …“ nennt das Land des letzten großen Schritts. Woher die Rohstoffe kommen und wie hoch die Löhne sind, steht dort nicht.
 
 **Abhängigkeit:** Die Welt wurde auch verletzlicher. Weil jedes Glied der Kette die anderen braucht, fehlen an vielen Orten Waren, wenn eines ausfällt.
 
@@ -97,7 +99,7 @@ Warum wandert ein T-Shirt durch so viele Länder? **Firmen** wollen günstig her
 
 Erstens wurden aus Kolonien neue Staaten, weil die Menschen dort selbst regieren wollten. Zweitens schloss sich Westeuropa bis zur EU zusammen, weil es Frieden, Sicherheit und Wohlstand wollte. Drittens wuchs die Wirtschaft weltweit zusammen, weil neue Technik und politische Entscheidungen den Handel erleichterten.
 
-Die zwei Blöcke gibt es seit 1991 nicht mehr.
+Die zwei Blöcke gibt es seit 1991 nicht mehr. Die USA blieben mächtig, aber sie bestimmten nicht allein.
 
 - Aufgabe `urteil-kap2` (unten)
 

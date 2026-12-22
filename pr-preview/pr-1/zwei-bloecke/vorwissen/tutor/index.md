@@ -43,9 +43,13 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurze Wiederholung: Wie begann der Kalte Krieg, und wie kam es 1949 zu zwei deutschen Staaten?
 
-Wann fand der Kalte Krieg statt? Das zeigt dir der Zeitstrahl.
+Wann fand der Kalte Krieg statt? Das zeigt dir der **Zeitstrahl**.
 
-Interaktiv: Zeitstrahl von 1945 bis 1991 mit vier Kästchen für die Jahrzehnte. Eingetragen: 1945 Ende des Zweiten Weltkriegs, 1949 zwei deutsche Staaten, 1991 Ende der Sowjetunion.
+Du liest ihn von links (früher) nach rechts (später). Jedes Kästchen steht für zehn Jahre. Ein blaues Kästchen mit einer Raute ◆ heißt: In diesen zehn Jahren ist etwas eingetragen. Was das ist, steht unter dem Zeitstrahl. Antippen musst du nichts.
+
+Der Kalte Krieg begann nach 1945 und endete um 1991, als sich die Sowjetunion auflöste.
+
+Interaktiv: Zeitstrahl von 1945 bis 1991 mit sechs Kästchen für die Jahrzehnte. Eingetragen: 1945 Ende des Zweiten Weltkriegs, 1949 zwei deutsche Staaten, 1991 Ende der Sowjetunion.
 
 Kannst du das schon? Dieses Kapitel baut darauf auf.
 
