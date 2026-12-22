@@ -1,0 +1,144 @@
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: Wie lebten die Menschen in den Kolonien, und wie entstand der Welthandel seit 1492?"
+  en: "A short recap: how did people live in the colonies, and how has world trade grown since 1492?"
+recap:
+  - geschichte/leben-in-den-kolonien
+  - geschichte/welthandel
+scope:
+  de: "Diese Seite wiederholt zwei Dinge. Erstens die Kolonialherrschaft: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Die Menschen in den Kolonien hatten wenig Rechte. Rohstoffe und Gewinne gingen vor allem an die Firmen und den Staat der Kolonialmacht; Straßen und Bahnen dienten meist dem Abtransport. Zweitens den Welthandel: Nach 1492 entstanden Handelswege zwischen Europa, Amerika, Afrika und Asien. Schiffe brachten Waren und Pflanzen über die Meere. Europäer verschleppten Menschen aus Afrika als Sklaven nach Amerika. Ein Zeitstrahl zeigt 1957 (Ghana unabhängig, Römische Verträge), 1960 (Afrikajahr), 1993 (Europäische Union) und 2004 (Osterweiterung der EU)."
+  en: "This page recaps two things. First, colonial rule: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. The people in the colonies had few rights. Raw materials and profits mainly went to the firms and the state of the colonial power; roads and railways mostly served to carry goods away. Second, world trade: after 1492 trade routes arose between Europe, America, Africa and Asia. Ships carried goods and plants across the seas. Europeans took people from Africa by force to America as slaves. A timeline shows 1957 (Ghana independent, Treaties of Rome), 1960 (Year of Africa), 1993 (European Union) and 2004 (EU enlargement to the east)."
+blocks:
+  - type: text
+    text:
+      de: "Suche auf dem Zeitstrahl: Was geschah früher, das Afrikajahr oder die Gründung der Europäischen Union? Was die eingetragenen Namen bedeuten, lernst du auf den nächsten Seiten."
+      en: "Look at the timeline: which happened earlier, the Year of Africa or the founding of the European Union? You learn what the marked names mean on the next pages."
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: familie
+      abschnitt:
+        von: 1945
+        bis: 2005
+        name:
+          de: Neue Ordnungen
+          en: New orders
+      ereignisse:
+        - name:
+            de: Ghana unabhängig, Römische Verträge
+            en: Ghana independent, Treaties of Rome
+          jahr: 1957
+        - name:
+            de: Afrikajahr
+            en: Year of Africa
+          jahr: 1960
+        - name:
+            de: Europäische Union
+            en: European Union
+          jahr: 1993
+        - name:
+            de: Osterweiterung der EU
+            en: EU enlargement to the east
+          jahr: 2004
+      texte:
+        ausschnitt:
+          de: Ausschnitt
+          en: Close-up
+        massstab:
+          de: "Maßstab: Jahrzehnte"
+          en: "Scale: decades"
+        kaestchen:
+          de: Ein Kästchen sind zehn Jahre.
+          en: One box is ten years.
+        satz:
+          de: Zeitstrahl von 1945 bis 2005. Eingetragen sind 1957 Ghana wird unabhängig und die Römischen Verträge, 1960 das Afrikajahr, 1993 die Europäische Union und 2004 die Erweiterung der EU nach Osten.
+          en: Timeline from 1945 to 2005. Marked are 1957 Ghana becomes independent and the Treaties of Rome, 1960 the Year of Africa, 1993 the European Union and 2004 the enlargement of the EU to the east.
+        ur:
+          de: Ur­ge­schich­te
+          en: Pre­his­tory
+        antike:
+          de: Antike
+          en: Ancient times
+        mittelalter:
+          de: Mittel­alter
+          en: Middle Ages
+        neuzeit:
+          de: Neuzeit
+          en: Modern times
+        schrift:
+          de: ca. 3000 v. Chr.
+          en: about 3000 BC
+        christi:
+          de: Christi Geburt
+          en: Birth of Christ
+        heute:
+          de: heute
+          en: today
+        vChr:
+          de: v. Chr.
+          en: BC
+        ereignisse:
+          de: "Eingetragen:"
+          en: "Marked:"
+        davor:
+          de: "Davor schon eingetragen:"
+          en: "Already marked before:"
+    nojs:
+      de: "Zeitstrahl von 1945 bis 2005 in Jahrzehnten. Eingetragen: 1957 Ghana unabhängig und Römische Verträge, 1960 Afrikajahr, 1993 Europäische Union, 2004 Osterweiterung der EU."
+      en: "Timeline from 1945 to 2005 in decades. Marked: 1957 Ghana independent and Treaties of Rome, 1960 Year of Africa, 1993 European Union, 2004 EU enlargement to the east."
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Dieses Kapitel baut darauf auf.
+
+        **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete.
+
+        Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Rohstoffe sind Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden. Sie gingen nach Europa, und die Gewinne auch. Auch Straßen und Bahnen bauten die Kolonialmächte vor allem, um Waren abzutransportieren. Die Menschen in den Kolonien hatten dagegen wenig Rechte.
+
+        **Entstehung des Welthandels (Handel zwischen den Erdteilen):** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden.
+
+        Kurz: Europäische Händler und Herrscher wollten an begehrte Waren kommen und daran verdienen. Deshalb brachten ihre Schiffe Waren und Pflanzen über die Meere. Europäer verschleppten auch Menschen aus Afrika als Sklaven nach Amerika. So wuchs ein Handel, der Erdteile verband.
+      en: |
+        Can you do this already? This chapter builds on it.
+
+        **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies.
+
+        In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The colonial powers also built roads and railways mainly to carry goods away. The people in the colonies, however, had few rights.
+
+        **Emergence of world trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely.
+
+        In short: European traders and rulers wanted to get sought-after goods and earn money with them. So their ships carried goods and plants across the seas. Europeans also took people from Africa by force to America as slaves. In this way a trade grew that connected continents.
+  - type: self-test
+    question:
+      de: Wem nutzte die Kolonialherrschaft vor allem wirtschaftlich?
+      en: Who mainly gained economically from colonial rule?
+    options:
+      - text:
+          de: Den Händlern und Herrschern in den Kolonien.
+          en: The traders and rulers in the colonies.
+        correct: false
+        info:
+          de: "Ein paar Einheimische verdienten mit. Die großen Gewinne gingen aber nach Europa."
+          en: "Some local people earned a little. But the large profits went to Europe."
+      - text:
+          de: Den Firmen und dem Staat der Kolonialmacht.
+          en: The firms and the state of the colonial power.
+        correct: true
+        info:
+          de: "Die Kolonialmacht wollte an den Kolonien verdienen. Deshalb gingen Rohstoffe und Gewinne an ihre Firmen und ihren Staat."
+          en: "The colonial power wanted to earn money from its colonies. So raw materials and profits went to its firms and its state."
+      - text:
+          de: Den Menschen in den Kolonien, über Straßen und Schulen.
+          en: The people in the colonies, through roads and schools.
+        correct: false
+        info:
+          de: "Straßen und Bahnen dienten meist dazu, Waren abzutransportieren. Die Menschen vor Ort hatten wenig davon."
+          en: "Roads and railways mostly served to carry goods away. The people there gained little."
+    right:
+      de: Gut. Du kannst weitermachen.
+      en: Good. You can go on.
+    wrong:
+      de: "Lies den Text zur Kolonialherrschaft noch einmal. Dann geht es weiter."
+      en: "Read the text on colonial rule once more. Then go on."

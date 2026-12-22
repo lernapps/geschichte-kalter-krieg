@@ -1,0 +1,468 @@
+title:
+  de: Die Welt wächst wirtschaftlich zusammen
+  en: The world grows together economically
+description:
+  de: "Erklären, was Globalisierung ist, und am Weg eines T-Shirts zeigen, wie die Welt seit 1945 und besonders seit 1990 enger zusammenwuchs."
+  en: "Explain what globalisation is and show with the route of a T-shirt how the world grew closer together after 1945 and especially after 1990."
+competencies:
+  - globalisierung
+scope:
+  de: "Die Seite erklärt die Globalisierung: Handel, Geld, Wissen und Menschen werden über Grenzen hinweg immer enger verbunden. Beispiel ist die Lieferkette eines T-Shirts: Baumwolle aus Indien, Garn und Stoff aus China, Nähen in Bangladesch, Transport vom Hafen Chittagong nach Hamburg. Ursachen: Container seit 1956, Telefon und Internet, Chinas Öffnung für den Welthandel ab 1978, der Zusammenbruch des Ostblocks 1989 bis 1991, die Welthandelsorganisation seit 1995. Motive: Firmen wollen günstig herstellen und gewinnen, Länder wie China und Bangladesch wollen Arbeit und Einnahmen, Näherinnen brauchen ein Einkommen, Käufer wollen billige Kleidung. Folgen: billigere Kleidung und Arbeitsplätze, aber oft schlechte Arbeitsbedingungen (Einsturz von Rana Plaza 2013; Sicherheit hängt von Gesetzen und Kontrollen ab) und Verletzlichkeit, wenn ein Glied der Kette ausfällt. Ein Etikett nennt nur den letzten Schritt. Ein niedriger Preis beweist keine Ausbeutung. Lieferkettengesetze verpflichten Firmen, auf Arbeitsbedingungen zu achten (in Deutschland seit 2023, derzeit in Überarbeitung). Am Ende Rückblick auf das Kapitel: Kolonien wurden Staaten, Westeuropa einigte sich, die Wirtschaft wuchs zusammen; die Blöcke gibt es seit 1991 nicht mehr."
+  en: "The page explains globalisation: trade, money, knowledge and people are ever more closely connected across borders. The example is the supply chain of a T-shirt: cotton from India, yarn and fabric from China, sewing in Bangladesh, transport from the port of Chittagong to Hamburg. Causes: containers since 1956, telephone and internet, China opening to world trade from 1978, the collapse of the Eastern bloc from 1989 to 1991, the World Trade Organization since 1995. Motives: firms want to produce cheaply and make profits, countries such as China and Bangladesh want jobs and income, seamstresses need an income, buyers want cheap clothes. Consequences: cheaper clothing and jobs, but often bad working conditions (collapse of Rana Plaza in 2013; safety depends on laws and inspections) and vulnerability if one link of the chain fails. A label names only the last step. A low price does not prove exploitation. Supply-chain laws oblige firms to look after working conditions (in Germany since 2023, currently being revised). At the end a look back at the chapter: colonies became states, Western Europe united, the economy grew together; the blocs have not existed since 1991."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Dein T-Shirt ist weit gereist
+      en: Your T-shirt has travelled far
+    blocks:
+      - type: text
+        text:
+          de: "Auf dieser Seite lernst du zu erklären, was **Globalisierung** ist. Als Beispiel dient der Weg eines Alltagsgegenstands: eines T-Shirts. Wir zeigen einen typischen Weg, nicht den eines bestimmten Shirts. Wo deines gemacht wurde, steht auf dem Etikett."
+          en: "On this page you learn to explain what **globalisation** is. The example is the route of an everyday object: a T-shirt. We show a typical route, not that of one particular shirt. Where yours was made is written on its label."
+      - type: definition
+        term:
+          de: Globalisierung
+          en: Globalisation
+        explanation:
+          de: "Der Vorgang, in dem Handel, Geld, Wissen und Menschen über Landesgrenzen hinweg immer enger verbunden werden."
+          en: "The process in which trade, money, knowledge and people become ever more closely connected across national borders."
+      - type: definition
+        term:
+          de: Lieferkette
+          en: Supply chain
+        explanation:
+          de: Der Weg einer Ware von den Rohstoffen (zum Beispiel Baumwolle) über viele Fabriken bis zum Laden, oft durch mehrere Länder.
+          en: The route of a good from raw materials (for example cotton) through many factories to the shop, often through several countries.
+  - type: section
+    id: karte
+    title:
+      de: Der Weg eines T-Shirts
+      en: The route of a T-shirt
+    blocks:
+      - type: text
+        text:
+          de: "Durch welche Länder kommt ein T-Shirt, bevor es im Laden liegt? Verfolge die vier Stationen auf der Karte und merke dir, was in jedem Land geschieht. Der Weg ist ein Beispiel, das sich auf Handelszahlen stützt: Indien baut viel Baumwolle an, China stellt viel Garn und Stoff her, und Bangladesch gehört zu den größten Herstellern von Kleidung."
+          en: "Which countries does a T-shirt pass through before it reaches the shop? Follow the four stops on the map and remember what happens in each country. The route is an example based on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, and Bangladesh is one of the largest makers of clothing."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: kk-welt-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: g1
+              name:
+                de: Baumwolle
+                en: Cotton
+              gebiete:
+                - g-indien
+              orte:
+                - baumwolle
+              satz:
+                de: "Station 1: Die Baumwolle wächst auf Feldern in Indien."
+                en: "Stop 1: The cotton grows in fields in India."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
+            - id: g2
+              name:
+                de: Garn und Stoff
+                en: Yarn and fabric
+              gebiete:
+                - g-indien
+                - g-china
+              orte:
+                - baumwolle
+                - spinnerei
+              satz:
+                de: "Station 2: In China wird sie zu Garn gesponnen und zu Stoff gewebt."
+                en: "Stop 2: In China it is spun into yarn and woven into fabric."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
+            - id: g3
+              name:
+                de: Nähen und Hafen
+                en: Sewing and port
+              gebiete:
+                - g-indien
+                - g-china
+                - g-bangladesch
+              orte:
+                - baumwolle
+                - spinnerei
+                - naeherei
+                - hafen-chittagong
+              satz:
+                de: "Station 3: In Bangladesch wird das T-Shirt genäht und im Hafen Chittagong in einen Container geladen."
+                en: "Stop 3: In Bangladesh the T-shirt is sewn and loaded into a container at the port of Chittagong."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
+            - id: g4
+              name:
+                de: Verkauf
+                en: Sale
+              gebiete:
+                - g-indien
+                - g-china
+                - g-bangladesch
+                - g-deutschland
+              orte:
+                - baumwolle
+                - spinnerei
+                - naeherei
+                - hafen-chittagong
+                - hamburg
+              satz:
+                de: "Station 4: Das Containerschiff bringt es nach Hamburg. Von dort kommt es in die Läden in Deutschland."
+                en: "Stop 4: The container ship brings it to Hamburg. From there it goes to the shops in Germany."
+              ausschnitt:
+                west: -15
+                ost: 135
+                sued: 0
+                nord: 62
+          start: g1
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Weltkarte mit dem Weg eines T-Shirts in vier Stationen. 1: Baumwolle aus Indien. 2: Garn und Stoff in China. 3: Nähen in Bangladesch, Hafen Chittagong. 4: Containerschiff nach Hamburg, Verkauf in Deutschland."
+          en: "World map with the route of a T-shirt in four stops. 1: Cotton from India. 2: Yarn and fabric in China. 3: Sewing in Bangladesh, port of Chittagong. 4: Container ship to Hamburg, sale in Germany."
+  - type: section
+    id: ursachen
+    title:
+      de: Was die Welt enger verband
+      en: What linked the world more closely
+    blocks:
+      - type: figure
+        image: images/containerschiff-savannah-2021.jpg
+        alt:
+          de: Ein blauer Containerschiffsrumpf liegt an der Kaimauer, ein Kran hebt einen Container, davor fahren Hafenfahrzeuge.
+          en: A blue container ship hull lies at the quay, a crane lifts a container, port vehicles drive in front.
+        caption:
+          de: Ein Containerschiff wird 2021 im Hafen von Savannah (USA) entladen. Foto der US-Zollbehörde.
+          en: A container ship is unloaded in 2021 in the port of Savannah (USA). Photo by US Customs and Border Protection.
+        source: https://www.dvidshub.net/image/6981279
+        author:
+          de: Jerry Glaser (US Customs and Border Protection)
+          en: Jerry Glaser (US Customs and Border Protection)
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Warum wandert ein T-Shirt durch so viele Länder? **Firmen** wollen günstig herstellen, um mehr zu verkaufen und mehr zu verdienen. Deshalb lassen sie jeden Schritt dort machen, wo er wenig kostet. **Käuferinnen und Käufer** freuen sich über billige Kleidung. Möglich wurde das aber erst durch neue Technik und durch politische Entscheidungen.
+
+            **Containerschiffe:** Seit 1956 fahren Waren in Containern, also in großen Kisten mit gleichen Maßen. Man kann sie schnell umladen. Deshalb wurde der Transport billig.
+
+            **Schnelle Nachrichten:** Telefon und Internet verbinden Fabriken und Käufer in Sekunden. So können Firmen auch weit entfernte Fabriken steuern.
+
+            **China:** Ab 1978 öffnete sich China dem **Welthandel**, dem Austausch von Waren zwischen den Ländern der Welt. Die Regierung wollte, dass die Wirtschaft wächst und viele Menschen Arbeit finden.
+
+            **Ende des Ostblocks:** Von 1989 bis 1991 brach der **Ostblock** zusammen, also der Block der Staaten unter sowjetischem Einfluss. Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen, weil sie ihre Wirtschaft erneuern wollten.
+
+            **Regeln:** 1995 entstand die **Welthandelsorganisation**. Die Staaten wollten verlässliche Regeln für den Handel. Die Organisation setzt solche Regeln, zum Beispiel für **Zölle**, also Abgaben auf eingeführte Waren. Zölle gibt es bis heute.
+          en: |
+            Why does a T-shirt travel through so many countries? **Firms** want to produce cheaply so that they can sell more and earn more. So they have each step done where it costs little. **Buyers** are glad to get cheap clothes. But this only became possible through new technology and political decisions.
+
+            **Container ships:** since 1956 goods have travelled in containers, that is, large boxes of standard sizes. They can be reloaded quickly. That is why transport became cheap.
+
+            **Fast communication:** telephone and internet link factories and buyers in seconds. So firms can also manage factories far away.
+
+            **China:** from 1978 China opened to **world trade**, the exchange of goods between the countries of the world. The government wanted the economy to grow and many people to find work.
+
+            **End of the Eastern bloc:** from 1989 to 1991 the **Eastern bloc** collapsed, that is, the bloc of states under Soviet influence. Many states of Eastern Europe and Asia now traded with the West, because they wanted to renew their economies.
+
+            **Rules:** in 1995 the **World Trade Organization** was founded. The states wanted reliable rules for trade. The organisation sets such rules, for example for **tariffs**, that is, charges on imported goods. Tariffs still exist today.
+      - type: text
+        text:
+          de: |
+            **Folgen für die Arbeit:** Kleidung wird billiger, und in Asien entstehen Arbeitsplätze. Länder wie Bangladesch brauchen die Aufträge, weil sie Arbeit und Geld ins Land bringen. Die Näherinnen brauchen den Lohn, um zu leben.
+
+            **Schlechte Bedingungen:** Aber viele Menschen arbeiten unter schlechten Bedingungen. Wer niedrige Löhne und wenig Sicherheit ablehnt, findet oft keine andere Arbeit.
+
+            **Ein Unglück:** 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein. Nach offiziellen Angaben starben 1134 Menschen. Wie sicher eine Fabrik ist, hängt von Gesetzen und Kontrollen ab. Danach wurde über **Lieferkettengesetze** gestritten. Das sind Gesetze, die Firmen verpflichten, auf die Arbeitsbedingungen in ihrer Lieferkette zu achten. In Deutschland gilt seit 2023 ein solches Gesetz. Es wird derzeit überarbeitet.
+
+            **Was der Preis sagt:** Kann man schlechte Arbeitsbedingungen beim Einkaufen am Preis erkennen? Nicht sicher. Ein niedriger Preis ist zwar ein Hinweis auf niedrige Kosten. Er beweist aber keine schlechten Bedingungen.
+
+            **Was das Etikett sagt:** „Made in …“ nennt das Land des letzten großen Schritts. Woher die Rohstoffe kommen und wie hoch die Löhne sind, steht dort nicht.
+
+            **Abhängigkeit:** Die Welt wurde auch verletzlicher. Weil jedes Glied der Kette die anderen braucht, fehlen an vielen Orten Waren, wenn eines ausfällt.
+          en: |
+            **Consequences for work:** clothing gets cheaper and jobs arise in Asia. Countries such as Bangladesh need the orders, because they bring work and money into the country. The seamstresses need the wages to live.
+
+            **Bad conditions:** but many people work in bad conditions. Those who object to low wages and poor safety often find no other work.
+
+            **A disaster:** in 2013 the factory building Rana Plaza collapsed in Bangladesh. According to official figures 1,134 people died. How safe a factory is depends on laws and inspections. Afterwards people argued about **supply-chain laws**. These are laws that oblige firms to look after working conditions in their supply chain. Germany has had such a law since 2023. It is currently being revised.
+
+            **What the price tells you:** can you tell bad working conditions from the price when you shop? Not for certain. A low price is a hint of low costs. But it does not prove bad conditions.
+
+            **What the label tells you:** “Made in …” names the country of the last major step. It does not say where the raw materials come from or how high the wages are.
+
+            **Dependence:** the world also became more vulnerable. Because each link of the chain needs the others, goods are missing in many places if one fails.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: ursachen-glob
+        text:
+          de: Welche Entwicklungen verbanden die Weltwirtschaft seit 1945 enger?
+          en: Which developments linked the world economy more closely after 1945?
+        options:
+          - text:
+              de: Die UNO legte 1995 die Regeln für den Welthandel fest.
+              en: The UN set the rules for world trade in 1995.
+            correct: false
+            info:
+              de: "Die Regeln für den Handel setzt nicht die UNO, sondern die Welthandelsorganisation. Sie wurde 1995 als eigene Organisation gegründet."
+              en: "The rules for trade are not set by the UN but by the World Trade Organization. It was founded in 1995 as an organisation of its own."
+          - text:
+              de: Containerschiffe machten den Transport von Waren billiger.
+              en: Container ships made the transport of goods cheaper.
+            correct: true
+            info:
+              de: "Seit 1956 fahren Waren in Containern. Sie lassen sich schnell und billig umladen."
+              en: "Since 1956 goods have travelled in containers. These can be reloaded quickly and cheaply."
+          - text:
+              de: Die Zölle zwischen den Staaten wurden bis 1990 abgeschafft.
+              en: The tariffs between states were abolished by 1990.
+            correct: false
+            info:
+              de: "Zölle sanken oft, es gibt sie aber bis heute. Die Welthandelsorganisation hat Regeln für ihre Höhe."
+              en: "Tariffs often fell, but they still exist today. The World Trade Organization has rules for their level."
+          - text:
+              de: Der Zusammenbruch des Ostblocks öffnete neue Märkte für den Handel.
+              en: The collapse of the Eastern bloc opened new markets for trade.
+            correct: true
+            info:
+              de: "Nach 1989 und 1991 handelten viele Staaten Osteuropas und Asiens mit dem Westen."
+              en: "After 1989 and 1991 many states of Eastern Europe and Asia traded with the West."
+        explanation:
+          de: "Globalisierung hat technische und politische Ursachen: billiger Transport, schnelle Nachrichten, Regeln für den Handel und das Ende der Teilung der Welt in zwei Blöcke."
+          en: "Globalisation has technical and political causes: cheap transport, fast communication, rules for trade and the end of the division of the world into two blocs."
+      - type: ordering
+        id: glob-folge
+        text:
+          de: Bringe diese Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put these events in order, the earliest first.
+        items:
+          - de: Das erste Containerschiff fährt
+            en: The first container ship sails
+          - de: China beginnt, sich dem Welthandel zu öffnen
+            en: China begins to open to world trade
+          - de: Der Ostblock bricht zusammen
+            en: The Eastern bloc collapses
+          - de: Die Welthandelsorganisation wird gegründet
+            en: The World Trade Organization is founded
+        explanation:
+          de: "Das erste Containerschiff fuhr 1956, und Chinas Öffnung begann 1978. Der Ostblock brach von 1989 bis 1991 zusammen, die Welthandelsorganisation entstand 1995."
+          en: "The first container ship sailed in 1956, and China's opening began in 1978. The Eastern bloc collapsed from 1989 to 1991, and the World Trade Organization was founded in 1995."
+      - type: single-choice
+        id: etikett
+        text:
+          de: Im T-Shirt steht „Made in Bangladesh“. Was sagt dieses Etikett über die Lieferkette?
+          en: The T-shirt label says “Made in Bangladesh”. What does this label say about the supply chain?
+        options:
+          - text:
+              de: Dass Baumwolle, Garn und Stoff ebenfalls aus Bangladesch stammen.
+              en: That cotton, yarn and fabric also come from Bangladesh.
+            correct: false
+            info:
+              de: "Rohstoffe und Vorprodukte kommen meist aus anderen Ländern, im Beispiel aus Indien und China."
+              en: "Raw materials and intermediate products mostly come from other countries, in the example from India and China."
+          - text:
+              de: Dass die Näherinnen in Bangladesch einen fairen Lohn bekamen.
+              en: That the seamstresses in Bangladesh were paid a fair wage.
+            correct: false
+            info:
+              de: "Ein Etikett nennt das Land, aber keine Löhne und keine Arbeitsbedingungen."
+              en: "A label names the country, but no wages and no working conditions."
+          - text:
+              de: Dass dort der letzte Schritt war, nicht der ganze Weg.
+              en: That this was the last step there, not the whole route.
+            correct: true
+            info:
+              de: "Die Lieferkette beginnt früher und führt durch mehrere Länder."
+              en: "The supply chain starts earlier and passes through several countries."
+        explanation:
+          de: "Ein Etikett ist eine Quelle, die wenig verrät: Es nennt den letzten Schritt, nicht die ganze Kette."
+          en: "A label is a source that reveals little: it names the last step, not the whole chain."
+      - type: single-choice
+        id: rana-plaza
+        text:
+          de: 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein, in dem Kleidung für Marken in Europa genäht wurde. Was zeigt das über die Globalisierung?
+          en: In 2013 the factory building Rana Plaza collapsed in Bangladesh, where clothes were sewn for brands in Europe. What does it show about globalisation?
+        options:
+          - text:
+              de: Fabriken in Asien sind unsicherer als Fabriken in Europa.
+              en: Factories in Asia are less safe than factories in Europe.
+            correct: false
+            info:
+              de: "Wie sicher eine Fabrik ist, hängt von Gesetzen und Kontrollen ab, nicht vom Erdteil. Beim Rana Plaza haben sie versagt."
+              en: "How safe a factory is depends on laws and inspections, not on the continent. At Rana Plaza they failed."
+          - text:
+              de: Die Globalisierung nützt Käufern und Arbeiterinnen im gleichen Maß.
+              en: Globalisation benefits buyers and women workers to the same extent.
+            correct: false
+            info:
+              de: "Käufer bekommen billige Kleidung, die Arbeiterinnen tragen die Gefahren. Die Vorteile sind also ungleich verteilt."
+              en: "Buyers get cheap clothes, while the women workers carry the dangers. So the benefits are unevenly shared."
+          - text:
+              de: Das Unglück war eine Folge der Teilung der Welt im Kalten Krieg.
+              en: The disaster was a result of the division of the world in the Cold War.
+            correct: false
+            info:
+              de: "Es war ein Bauunglück in einer Fabrik der Lieferkette. Es geschah 2013, lange nach dem Ende des Kalten Krieges."
+              en: "It was the collapse of a building with a factory of the supply chain. It happened in 2013, long after the end of the Cold War."
+          - text:
+              de: "Billige Kleidung beruht oft auf Arbeitsbedingungen, die Käufer kaum sehen."
+              en: "Cheap clothing often rests on working conditions that buyers hardly see."
+            correct: true
+            info:
+              de: "Nach dem Unglück wurde mehr über Sicherheitsregeln und Lieferkettengesetze gesprochen."
+              en: "After the disaster there was more talk about safety rules and supply-chain laws."
+        explanation:
+          de: "Vorteile und Nachteile gehören zusammen: Kleidung wird billiger und Arbeitsplätze entstehen. Aber die Menschen, die die Kleidung herstellen, tragen oft Risiken."
+          en: "Advantages and disadvantages belong together: clothing gets cheaper and jobs arise. But the people who make the clothes often carry risks."
+      - type: text
+        text:
+          de: |
+            **Rückblick auf das Kapitel:** Nach 1945 bestimmten zuerst die zwei Blöcke, was in der Welt geschah. Dann kamen weitere Veränderungen dazu.
+
+            Erstens wurden aus Kolonien neue Staaten, weil die Menschen dort selbst regieren wollten. Zweitens schloss sich Westeuropa bis zur EU zusammen, weil es Frieden, Sicherheit und Wohlstand wollte. Drittens wuchs die Wirtschaft weltweit zusammen, weil neue Technik und politische Entscheidungen den Handel erleichterten.
+
+            Die zwei Blöcke gibt es seit 1991 nicht mehr. Die USA blieben mächtig, aber sie bestimmten nicht allein.
+          en: |
+            **Looking back at the chapter:** after 1945 the two blocs at first decided what happened in the world. Then further changes came.
+
+            First, colonies became new states, because the people there wanted to govern themselves. Second, Western Europe united, up to the EU, because it wanted peace, security and prosperity. Third, the economy grew together worldwide, because new technology and political decisions made trade easier.
+
+            The two blocs have not existed since 1991. The USA stayed powerful, but it did not decide alone.
+      - type: single-choice
+        id: urteil-kap2
+        text:
+          de: "Zurück zur Leitfrage: Wer bestimmte nach 1945 mit, was in der Welt geschah – und wie änderte sich das? Welche Antwort ist am besten begründet?"
+          en: "Back to the key question: who had a say in what happened in the world after 1945 – and how did that change? Which answer is best supported?"
+        options:
+          - text:
+              de: "Bis 1991 bestimmten die zwei Blöcke allein, danach bestimmten nur noch die USA."
+              en: "Until 1991 the two blocs alone decided, after that only the USA did."
+            correct: false
+            info:
+              de: "Die USA blieben nach 1991 mächtig. Aber auch neue Staaten, die EU und die Weltwirtschaft bestimmten mit."
+              en: "The USA stayed powerful after 1991. But new states, the EU and the world economy also had a say."
+          - text:
+              de: Erst prägten zwei Blöcke die Welt, dann kamen neue Staaten, Europa und Handel dazu.
+              en: First two blocs shaped the world, then new states, Europe and trade joined in.
+            correct: true
+            info:
+              de: "Die Antwort nennt mehrere Beteiligte und zeigt, wie sich ihre Rolle mit der Zeit änderte."
+              en: "The answer names several players and shows how their roles changed over time."
+          - text:
+              de: Die Kolonialmächte blieben bis in die 1990er-Jahre die wichtigsten Mitspieler.
+              en: The colonial powers stayed the most important players into the 1990s.
+            correct: false
+            info:
+              de: "Die Kolonialreiche lösten sich bis 1975 weitgehend auf. An ihre Stelle traten neue Staaten."
+              en: "The colonial empires had largely dissolved by 1975. New states took their place."
+          - text:
+              de: Die Wirtschaft bestimmte bald die Welt, die Politik verlor an Gewicht.
+              en: The economy soon shaped the world, politics lost weight.
+            correct: false
+            info:
+              de: "Auch die Wirtschaft braucht Entscheidungen der Politik, zum Beispiel Handelsregeln und Verträge."
+              en: "The economy also needs political decisions, for example trade rules and treaties."
+        explanation:
+          de: "Eine gut begründete Antwort nennt die Beteiligten und den Wandel. Hier sind das die zwei Blöcke, die neuen Staaten, Europa und die Wirtschaft."
+          en: "A well-reasoned answer names the players and the change. Here these are the two blocs, the new states, Europe and the economy."
+      - type: single-choice
+        id: heute
+        text:
+          de: Ein T-Shirt kostet auffallend wenig. Was lässt sich daraus über seine Herstellung sagen?
+          en: A T-shirt costs strikingly little. What can be said from this about how it was made?
+        options:
+          - text:
+              de: Der niedrige Preis zeigt, dass die Näherinnen dafür ausgebeutet wurden.
+              en: The low price shows that the seamstresses were exploited for it.
+            correct: false
+            info:
+              de: "Ein niedriger Preis kann viele Gründe haben, zum Beispiel große Mengen oder billigen Transport. Er beweist keine Ausbeutung."
+              en: "A low price can have many reasons, for example large quantities or cheap transport. It does not prove exploitation."
+          - text:
+              de: Der Preis kann auf niedrige Kosten hindeuten, belegt aber keine Arbeitsbedingungen.
+              en: The price may point to low costs, but it does not prove working conditions.
+            correct: true
+            info:
+              de: "Ein Hinweis ist ein Grund, genauer nachzufragen. Ein Beweis wäre eine Prüfung der Fabrik."
+              en: "A hint is a reason to ask more closely. Proof would come from an inspection of the factory."
+          - text:
+              de: Der Preis kann auf große Mengen hindeuten, belegt also, dass die Löhne fair sind.
+              en: The price may point to large quantities, so it proves that the wages are fair.
+            correct: false
+            info:
+              de: "Große Mengen können den Preis senken. Über die Löhne sagt das aber nichts: Sie können trotzdem sehr niedrig sein."
+              en: "Large quantities can lower the price. But that says nothing about wages: they can still be very low."
+        explanation:
+          de: "Ein niedriger Preis ist ein Hinweis, kein Beweis. Seit 2023 gilt in Deutschland ein Lieferkettengesetz. Es verpflichtet große Firmen, sorgfältig auf ihre Lieferketten zu achten, und wird derzeit überarbeitet."
+          en: "A low price is a hint, not proof. Since 2023 Germany has had a supply-chain law. It obliges large firms to take care over their supply chains and is currently being revised."
+      - type: open-task
+        id: lage-kolonien
+        task:
+          de: "Zum Schluss noch einmal zu den Kolonien. Viele von ihnen wurden nach 1945 unabhängig.\n\n1. Beschreibe in eigenen Worten, wie die Lage damals war und was die Menschen zu ihrem Handeln brachte: Warum kämpften die Menschen in den Kolonien für die Unabhängigkeit? Warum hielten die Kolonialmächte an den Kolonien fest oder gaben nach? Warum warben die Regierungen der USA und der Sowjetunion um die neuen Staaten?\n2. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?"
+          en: "Finally, back to the colonies. Many of them became independent after 1945.\n\n1. Describe in your own words what the situation was like then and what made people act: why did the people in the colonies fight for independence? Why did the colonial powers hold on to the colonies or give way? Why did the governments of the USA and the Soviet Union court the new states?\n2. What would have had to change from outside for people to act differently?"
+        points:
+          - text:
+              de: "Die Menschen in den Kolonien wollten selbst regieren und setzten sich dafür ein."
+              en: "The people in the colonies wanted to govern themselves and took action for it."
+            source: /neue-ordnungen/entkolonialisierung/#gruende
+          - text:
+              de: "Die Kolonialmächte wollten oft an ihren Kolonien festhalten, waren aber nach dem Krieg geschwächt."
+              en: "The colonial powers often wanted to hold on to their colonies but were weakened after the war."
+            source: /neue-ordnungen/entkolonialisierung/#gruende
+          - text:
+              de: "Beide Blöcke wollten die neuen Staaten für sich gewinnen."
+              en: "Both blocs wanted to win the new states for themselves."
+            source: /neue-ordnungen/entkolonialisierung/#gruende
+          - text:
+              de: "Ich nenne eine Änderung von außen und begründe, wie die Menschen dann anders gehandelt hätten."
+              en: "I name a change from outside and give a reason why people would then have acted differently."
+            source: /neue-ordnungen/entkolonialisierung/#gruende
+          - text:
+              de: "Ich verbinde meine Sätze mit Begründungen (weil, deshalb, trotzdem)."
+              en: "I connect my sentences with reasons (because, so, nevertheless)."
+            kind: form
+        solution:
+          de: "Die Menschen in den Kolonien wollten nicht länger von Fremden regiert werden. Sie wollten selbst über Gesetze und Rohstoffe entscheiden. Deshalb streikten sie, gingen zur Wahl oder kämpften. Sie konnten sich dabei auf das Recht auf Selbstbestimmung berufen.\n\nDie Kolonialmächte wollten ihre Kolonien oft behalten, weil sie Rohstoffe, Macht und Ansehen brachten. Nach dem Zweiten Weltkrieg fehlten ihnen aber Geld und Kraft. Deshalb verhandelten sie, wie Großbritannien mit Ghana, oder führten Krieg, wie Frankreich in Algerien, das wegen der Kosten des Krieges schließlich nachgab.\n\nDie Sowjetunion lehnte die Kolonialherrschaft ab, auch um Verbündete zu gewinnen. Die USA waren vorsichtiger, weil Kolonialmächte ihre Verbündeten waren. Trotzdem warben beide um die neuen Staaten.\n\nAnders wäre es vielleicht gekommen, wenn der Krieg die Kolonialmächte nicht geschwächt hätte: Dann hätten sie ihre Herrschaft wohl länger mit Gewalt halten können. Die Bewegungen hätten dann länger oder härter kämpfen müssen."
+          en: "The people in the colonies no longer wanted to be ruled by foreigners. They wanted to decide about laws and raw materials themselves. So they went on strike, voted or fought. In doing so they could appeal to the right to self-determination.\n\nThe colonial powers often wanted to keep their colonies because these brought raw materials, power and prestige. But after the Second World War they lacked money and strength. So they negotiated, as Britain did with Ghana, or waged war, as France did in Algeria, finally giving way because of the cost of the war.\n\nThe Soviet Union rejected colonial rule, partly to win allies. The USA was more careful, because colonial powers were its allies. Nevertheless both courted the new states.\n\nThings might have gone differently if the war had not weakened the colonial powers: then they could probably have held on to their rule by force for longer. The movements would have had to fight longer or harder."

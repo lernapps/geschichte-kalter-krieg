@@ -1,0 +1,27 @@
+title:
+  de: Zwei Blöcke
+  en: Two blocs
+summary:
+  de: "Nach 1945 war die Welt geteilt. Du vergleichst die beiden Bündnisse, erklärst Stellvertreterkriege und beurteilst die Kubakrise."
+  en: "After 1945 the world was divided. You compare the two alliances, explain proxy wars and judge the Cuban Missile Crisis."
+pages:
+  - vorwissen
+  - bloecke
+  - stellvertreter
+  - kuba-lage
+  - kuba-tage
+selfAssessment:
+  pages:
+    - exercises:
+        - /zwei-bloecke/bloecke/#mitglieder
+        - /zwei-bloecke/bloecke/#reihenfolge
+        - /zwei-bloecke/bloecke/#direkt
+    - exercises:
+        - /zwei-bloecke/stellvertreter/#merkmale
+        - /zwei-bloecke/stellvertreter/#kriege
+        - /zwei-bloecke/stellvertreter/#kriegsfolge
+    - exercises:
+        - /zwei-bloecke/kuba-lage/#gruende
+        - /zwei-bloecke/kuba-lage/#reichweite
+        - /zwei-bloecke/kuba-tage/#tage
+        - /zwei-bloecke/kuba-tage/#ausweg
