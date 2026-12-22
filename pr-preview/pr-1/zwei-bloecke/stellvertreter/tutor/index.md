@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Welt im Ka
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,13 +41,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Stellvertreterkriege“
 
-Erklären, was ein Stellvertreterkrieg ist, an den Beispielen Korea, Vietnam und Afghanistan.
+Was ist ein Stellvertreterkrieg? Du erklärst es an den Beispielen Korea, Vietnam und Afghanistan.
 
 ### Kein Krieg zwischen den Großmächten
 
-Du weißt: Die USA und die Sowjetunion haben nie direkt gegeneinander Krieg geführt. Aber es gab viele Kriege. Auf dieser Seite lernst du, warum, und du kannst danach erklären, was ein **Stellvertreterkrieg** ist.
+Du weißt: Die USA und die Sowjetunion haben nie direkt gegeneinander Krieg geführt. Trotzdem gab es im Kalten Krieg viele Kriege. Auf dieser Seite lernst du, wie das zusammenpasst. Danach kannst du erklären, was ein **Stellvertreterkrieg** ist.
 
-Beide Großmächte, also die zwei mächtigsten Staaten, hatten **Atomwaffen**. Ein Krieg zwischen ihnen hätte beide zerstören können. Darum kämpften sie in anderen Ländern. Dort unterstützten sie verschiedene Seiten mit Waffen, Geld, Beratern oder Soldaten.
+Beide Großmächte, also die zwei mächtigsten Staaten, hatten **Atomwaffen**. Ein Krieg zwischen ihnen hätte beide Länder zerstören können. Deshalb kämpften sie nicht direkt gegeneinander.
+
+Trotzdem wollte jede Großmacht verhindern, dass die andere mächtiger wird. Darum unterstützten sie in anderen Ländern verschiedene Seiten: mit Waffen, Geld, Beratern oder Soldaten.
 
 - **Stellvertreterkrieg**: Ein Krieg in einem anderen Land, in dem Großmächte nicht selbst gegeneinander kämpfen, sondern verschiedene Seiten unterstützen.
 
@@ -53,23 +57,39 @@ Beide Großmächte, also die zwei mächtigsten Staaten, hatten **Atomwaffen**. E
 
 ### Drei Schauplätze
 
-Schalte durch die drei Kriege.
+**Korea 1950 bis 1953:** 1945 endete in Korea die Herrschaft Japans. Sowjetische Truppen besetzten den Norden, US-Truppen den Süden. So entstanden zwei Staaten. Der Norden wurde kommunistisch regiert, der Süden hielt zum Westen. Beide Regierungen wollten über das ganze Land herrschen. 1950 griff Nordkorea Südkorea an.
 
-**Korea 1950 bis 1953:** Nordkorea griff Südkorea an. China schickte ab Herbst 1950 Soldaten in den Norden. Die USA führten die Truppen der UNO im Süden. Die UNO ist ein Bund fast aller Staaten. Der Krieg endete mit einem **Waffenstillstand**: Die Kämpfe enden, aber es gibt keinen Friedensvertrag. Korea blieb geteilt. Schätzungen nennen etwa 2,5 bis 4 Millionen Tote. Im November 1950 sagte Präsident Truman, auch ein Einsatz von Atomwaffen werde geprüft. Er kam nicht.
+**Wer half in Korea?** Die USA wollten nicht, dass der Süden kommunistisch wird. Deshalb führten sie dort die Truppen der UNO, eines Bundes vieler Staaten. China fürchtete Truppen der USA nahe an seiner Grenze. Deshalb schickte es ab Herbst 1950 Soldaten in den Norden.
 
-**Vietnam bis 1975:** Das Land war seit 1954 geteilt. Die USA schickten ab 1965 eigene Kampftruppen nach Südvietnam. Sie zogen 1973 ab, 1975 fiel Südvietnam.
+**Folgen in Korea:** Der Krieg endete mit einem **Waffenstillstand**. Das heißt: Die Kämpfe enden, aber es gibt keinen Friedensvertrag. Korea blieb geteilt.
 
-**Afghanistan 1979 bis 1989:** Hier marschierte die Sowjetunion selbst ein, auf Bitte der kommunistischen Regierung in Kabul. Die USA unterstützten die Gegner der Sowjets mit Waffen.
+Schätzungen nennen etwa 2,5 bis 4 Millionen Tote. Im November 1950 sagte Präsident Truman, auch ein Einsatz von Atomwaffen werde geprüft. Er kam nicht.
 
-Interaktiv: Karte mit drei Schauplätzen. Korea 1950: Nordkorea mit Hauptstadt Pjöngjang in Rot, Südkorea mit Seoul in Blau, China in Orange. Vietnam 1965: Nordvietnam mit Hanoi in Rot, Südvietnam mit Saigon in Blau. Afghanistan 1979 in Grün, die Sowjetunion in Rot.
+**Vietnam bis 1975:** Vietnam war eine Kolonie Frankreichs. Nach einem Krieg gegen Frankreich wurde das Land 1954 geteilt. Das kommunistische Nordvietnam wollte es vereinen. Die Regierung in Südvietnam wollte das verhindern.
 
-### Warum half die USA in Südostasien?
+**Wer half in Vietnam?** Die Sowjetunion und China unterstützten den Norden, weil sie den Kommunismus stärken wollten. Die USA wollten das Gegenteil und schickten ab 1965 eigene Kampftruppen in den Süden.
 
-Präsident Eisenhower erklärte 1954, warum seine Regierung Südostasien wichtig fand. Er benutzte ein Bild:
+**Ende in Vietnam:** Viele Menschen in den USA lehnten den Krieg ab, weil sehr viele starben und er nicht zu gewinnen schien. 1973 zogen die US-Truppen ab. 1975 eroberte der Norden den Süden.
+
+**Afghanistan 1979 bis 1989:** In Kabul regierten Kommunisten. Sie wollten das Land mit Gewalt verändern. Viele Menschen kämpften dagegen, weil sie um ihren Besitz, ihren Glauben und ihre Bräuche fürchteten. Die Regierung bat die Sowjetunion um Soldaten.
+
+**Der Einmarsch:** Die Sowjetunion wollte keine befreundete Regierung an ihrer Grenze verlieren. 1979 marschierte sie ein. Dabei töteten ihre Soldaten den Regierungschef und setzten einen neuen ein. Die USA wollten die Sowjetunion schwächen und gaben ihren Gegnern Waffen.
+
+**Der Abzug:** 1989 zog die Sowjetunion ab. Sie konnte den Krieg nicht gewinnen, und er kostete viele Leben und viel Geld.
+
+Wo fanden die drei Kriege statt, und wer stand auf welcher Seite? Das zeigt die Karte. **Blau** hält zum Westen, **Rot** ist die Sowjetunion. **Orange** sind kommunistisch regierte Staaten außerhalb des Warschauer Pakts, wie Nordkorea, Nordvietnam und China. **Grün** ist Afghanistan, um das gekämpft wurde. Schalte durch die drei Kriege.
+
+Interaktiv: Karte mit drei Schauplätzen. Korea 1950: Nordkorea mit Hauptstadt Pjöngjang in Orange, Südkorea mit Seoul in Blau, China in Orange. Vietnam 1965: Nordvietnam mit Hanoi in Orange, Südvietnam mit Saigon in Blau. Afghanistan 1979 in Grün, die Sowjetunion in Rot.
+
+### Warum halfen die USA Südvietnam?
+
+Warum mischten sich die USA in Südostasien ein? Das erklärte Präsident Eisenhower 1954. Seine Regierung wollte verhindern, dass sich der Kommunismus dort ausbreitet. Er benutzte ein Bild:
 
 > „Ihr habt eine Reihe aufgestellter Dominosteine. Ihr stoßt den ersten um, und dann ist sicher, dass der letzte sehr schnell umfällt.“
 >
 > – Dwight D. Eisenhower, Pressekonferenz, 7. April 1954, 1954
+
+Wer sprach hier wann, zu wem und wozu? Das beantwortet das Quellenkärtchen.
 
 Quellenkärtchen zu Eisenhowers Äußerung:
 - Frage | Antwort
@@ -80,17 +100,17 @@ Quellenkärtchen zu Eisenhowers Äußerung:
 - Warum? | Er wollte erklären, warum die USA in Indochina (Vietnam, Laos, Kambodscha) helfen sollten
 - Überrest (aus der Zeit) oder Tradition (später erzählt)? | Überrest: Das Protokoll ist erhalten. Der Satz heißt später „Domino-Theorie“.
 
-Die Idee heißt **Domino-Theorie**: Wird ein Land kommunistisch, folgen die Nachbarländer. Aus dieser Angst unterstützte die USA Südvietnam. Ob die Theorie stimmte, ist unter Fachleuten bis heute umstritten.
+Die Idee heißt **Domino-Theorie**: Wird ein Land kommunistisch, folgen die Nachbarländer. Weil die USA das fürchteten, unterstützten sie Südvietnam. Ob die Theorie stimmte, ist unter Fachleuten bis heute umstritten.
 
 ### Ein Foto lesen
 
 Bild: Drei bewaffnete US-Soldaten laufen geduckt über ein Feld, hinter ihnen landen und starten mehrere Hubschrauber vom Typ Huey. Bildunterschrift: Foto der US-Armee: Soldaten laufen 1966 bei Cu Chi in Südvietnam zwischen landenden Hubschraubern. Die Armee veröffentlichte es später.
 
-Ein Foto zeigt nur einen Ausschnitt. Dieses Foto hat die US-Armee gemacht, und sie hat es veröffentlicht. Es zeigt die Soldaten bei der Arbeit.
+Was verrät ein Foto, und was nicht? Ein Foto zeigt nur einen Ausschnitt. Dieses Foto hat die US-Armee gemacht und veröffentlicht. Es zeigt ihre Soldaten im Einsatz.
 
 ### Dein Krisenbarometer
 
-Der Koreakrieg ist die zweite Krise auf deinem Barometer. Du hast vorher die Berlin-Blockade eingestuft. Stufe 1 heißt „Entspannung“: wenig Streit zwischen den Blöcken.
+Je höher die Stufe, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Wie gefährlich war der Koreakrieg im Vergleich zur Berlin-Blockade? Er ist die zweite Krise auf deinem Barometer. Stufe 1 heißt „Entspannung“, also wenig Streit zwischen den Blöcken.
 
 Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade, Stufe 3. 1950 Koreakrieg, Stufe 4. Als Nächstes: 1962 Kubakrise.
 
@@ -118,9 +138,9 @@ Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade,
   - ✗ Soldaten der USA und der Sowjetunion trafen in großen Schlachten aufeinander. – Die Sowjetunion schickte Waffen und Berater, aber keine offen kämpfenden Truppen.
   - ✓ USA und Sowjetunion stützten je eine Seite, ohne selbst gegeneinander zu kämpfen. – Die Sowjetunion und China halfen dem Norden, die USA dem Süden.
   - ✗ Der Krieg war ein Streit zweier Staaten, in den sich keine Großmacht einmischte. – Mehrere Großmächte halfen mit Waffen, Beratern oder Soldaten.
-  - ✓ Die Kämpfe fanden auf fremdem Boden statt, nicht in den USA oder der Sowjetunion. – Das Land und seine Bevölkerung trugen die Folgen.
+  - ✓ Die Kämpfe fanden auf fremdem Boden statt, nicht in den USA oder der Sowjetunion. – Unter den Folgen litten das Land und seine Bevölkerung.
 - Lösung: USA und Sowjetunion stützten je eine Seite, ohne selbst gegeneinander zu kämpfen.; Die Kämpfe fanden auf fremdem Boden statt, nicht in den USA oder der Sowjetunion.
-- Erklärung: Ein Stellvertreterkrieg verlegt den Streit der Großmächte in ein anderes Land. Das Risiko eines direkten Atomkriegs sinkt, die Opfer vor Ort tragen die Last.
+- Erklärung: Ein Stellvertreterkrieg verlegt den Streit der Großmächte in ein anderes Land. So sinkt die Gefahr eines direkten Atomkriegs. Aber die Menschen vor Ort leiden unter dem Krieg.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
 ### Aufgabe domino
@@ -146,7 +166,7 @@ Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade,
   - ✓ Es zeigt, wie die US-Armee ihren Einsatz zeigen wollte. Die Menschen in Vietnam fehlen. – Wer ein Foto aufnimmt und veröffentlicht, wählt den Ausschnitt.
   - ✗ Es stammt von nordvietnamesischen Soldaten und zeigt ihren Blick auf den Gegner. – Laut Bildunterschrift stammt es von der US-Armee.
 - Lösung: Es zeigt, wie die US-Armee ihren Einsatz zeigen wollte. Die Menschen in Vietnam fehlen.
-- Erklärung: Eine Quelle wird erst durch ihre Herkunft lesbar: Wer hat sie gemacht, und was zeigt sie bewusst nicht?
+- Erklärung: Du verstehst eine Quelle erst, wenn du ihre Herkunft kennst: Wer hat sie gemacht, und was zeigt sie nicht?
 - Link: [../?via=tutor#foto-lesen](../?via=tutor#foto-lesen)
 
 ### Aufgabe kriege
@@ -154,7 +174,7 @@ Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade,
 - Aufgabe: Ordne jedem Krieg zu, was seine Besonderheit war.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Koreakrieg – China schickte Soldaten an die Seite des Nordens; Vietnamkrieg – Die USA schickten ab 1965 eigene Kampftruppen; Afghanistankrieg – Die Sowjetunion marschierte mit eigenen Truppen ein
-- Erklärung: In jedem Krieg war eine Großmacht stärker beteiligt als in den anderen. Trotzdem standen sich Soldaten der USA und der Sowjetunion nie offen gegenüber.
+- Erklärung: In jedem dieser Kriege war eine andere Macht besonders stark beteiligt. Trotzdem standen sich Soldaten der USA und der Sowjetunion nie offen gegenüber.
 - Link: [../?via=tutor#kriege](../?via=tutor#kriege)
 
 ### Aufgabe frieden
@@ -183,5 +203,5 @@ Interaktiv: Krisenbarometer mit fünf Stufen. Eingetragen: 1948 Berlin-Blockade,
   - ✗ Es gab wenige Tote, weil der Krieg nach kurzer Zeit wieder zu Ende war. – Der Krieg dauerte drei Jahre. Schätzungen nennen etwa 2,5 bis 4 Millionen Tote.
   - ✓ Die USA hatten Atomwaffen, und Truman ließ im November 1950 einen Einsatz prüfen. – Ein Einsatz wurde nicht beschlossen. Dass er erwogen wurde, zeigt die Gefahr.
 - Lösung: Soldaten der USA und Chinas kämpften in großem Umfang gegeneinander.; Die USA hatten Atomwaffen, und Truman ließ im November 1950 einen Einsatz prüfen.
-- Erklärung: Die Kriegsgefahr war hoch, weil sich Großmächte direkt gegenüberstanden und Atomwaffen im Spiel waren. Ein Atomkrieg wurde aber vermieden.
+- Erklärung: Die Kriegsgefahr war hoch, weil Großmächte gegeneinander kämpften und Atomwaffen im Spiel waren. Trotzdem kam es nicht zum Atomkrieg.
 - Link: [../?via=tutor#barometer-korea](../?via=tutor#barometer-korea)

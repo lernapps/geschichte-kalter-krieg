@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The world in the Cold
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,13 +41,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Proxy wars”
 
-Explain what a proxy war is, using the examples of Korea, Vietnam and Afghanistan.
+What is a proxy war? You explain it using the examples of Korea, Vietnam and Afghanistan.
 
 ### No war between the great powers
 
-You know: the USA and the Soviet Union never fought each other directly. But there were many wars. On this page you learn why, and afterwards you can explain what a **proxy war** is.
+You know: the USA and the Soviet Union never fought each other directly. Still, there were many wars in the Cold War. On this page you learn how this fits together. Afterwards you can explain what a **proxy war** is.
 
-Both great powers, the two most powerful states, had **nuclear weapons**. A war between them could have destroyed both. So they fought in other countries. There they supported different sides with weapons, money, advisers or soldiers.
+Both great powers, the two most powerful states, had **nuclear weapons**. A war between them could have destroyed both countries. So they did not fight each other directly.
+
+Still, each great power wanted to stop the other from becoming more powerful. So in other countries they supported different sides: with weapons, money, advisers or soldiers.
 
 - **Proxy war**: A war in another country in which great powers do not fight each other themselves but support different sides.
 
@@ -53,23 +57,39 @@ Both great powers, the two most powerful states, had **nuclear weapons**. A war 
 
 ### Three battlefields
 
-Switch through the three wars.
+**Korea 1950 to 1953:** In 1945 Japan's rule in Korea ended. Soviet troops occupied the North, US troops the South. So two states came into being. The North was ruled by communists, the South sided with the West. Both governments wanted to rule the whole country. In 1950 North Korea attacked South Korea.
 
-**Korea 1950 to 1953:** North Korea attacked South Korea. China sent soldiers to the North from autumn 1950. The USA led the troops of the UN in the South. The UN is a union of almost all states. The war ended with a **ceasefire**: the fighting stops, but there is no peace treaty. Korea stayed divided. Estimates give about 2.5 to 4 million dead. In November 1950 President Truman said that even the use of nuclear weapons was being looked at. It never came.
+**Who helped in Korea?** The USA did not want the South to become communist. So it led the troops of the UN, a union of many states, in the South. China feared troops of the USA close to its border. So from autumn 1950 it sent soldiers to the North.
 
-**Vietnam until 1975:** The country had been divided since 1954. From 1965 the USA sent its own combat troops to South Vietnam. They left in 1973, and South Vietnam fell in 1975.
+**What followed in Korea:** The war ended with a **ceasefire**. This means: the fighting stops, but there is no peace treaty. Korea stayed divided.
 
-**Afghanistan 1979 to 1989:** Here the Soviet Union invaded with its own troops, at the request of the communist government in Kabul. The USA supported its opponents with weapons.
+Estimates give about 2.5 to 4 million dead. In November 1950 President Truman said that even the use of nuclear weapons was being looked at. It never came.
 
-Interactive: Map with three battlefields. Korea 1950: North Korea with Pyongyang in red, South Korea with Seoul in blue, China in orange. Vietnam 1965: North Vietnam with Hanoi in red, South Vietnam with Saigon in blue. Afghanistan 1979 in green, the Soviet Union in red.
+**Vietnam until 1975:** Vietnam was a colony of France. After a war against France the country was divided in 1954. Communist North Vietnam wanted to unite it. The government of South Vietnam wanted to prevent this.
 
-### Why did the USA help in Southeast Asia?
+**Who helped in Vietnam?** The Soviet Union and China supported the North because they wanted to strengthen communism. The USA wanted the opposite and from 1965 sent its own combat troops to the South.
 
-In 1954 President Eisenhower explained why his government thought Southeast Asia mattered. He used an image:
+**The end in Vietnam:** Many people in the USA rejected the war because very many died and it seemed impossible to win. In 1973 the US troops left. In 1975 the North conquered the South.
+
+**Afghanistan 1979 to 1989:** Communists governed in Kabul. They wanted to change the country by force. Many people fought against this because they feared for their property, their faith and their customs. The government asked the Soviet Union for soldiers.
+
+**The invasion:** The Soviet Union did not want to lose a friendly government on its border. In 1979 it invaded. In doing so its soldiers killed the head of the government and put a new one in place. The USA wanted to weaken the Soviet Union and gave weapons to its opponents.
+
+**The withdrawal:** In 1989 the Soviet Union left. It could not win the war, and the war cost many lives and a lot of money.
+
+Where did the three wars take place, and who stood on which side? The map shows it. **Blue** sides with the West, **red** is the Soviet Union. **Orange** are communist-ruled states outside the Warsaw Pact, such as North Korea, North Vietnam and China. **Green** is Afghanistan, which was fought over. Switch through the three wars.
+
+Interactive: Map with three battlefields. Korea 1950: North Korea with Pyongyang in orange, South Korea with Seoul in blue, China in orange. Vietnam 1965: North Vietnam with Hanoi in orange, South Vietnam with Saigon in blue. Afghanistan 1979 in green, the Soviet Union in red.
+
+### Why did the USA help South Vietnam?
+
+Why did the USA get involved in Southeast Asia? President Eisenhower explained this in 1954. His government wanted to stop communism from spreading there. He used an image:
 
 > “You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly.”
 >
 > – Dwight D. Eisenhower, Press conference, 7 April 1954, 1954
+
+Who spoke here, when, to whom and why? The source card answers this.
 
 Source card for Eisenhower's remark:
 - Question | Answer
@@ -80,17 +100,17 @@ Source card for Eisenhower's remark:
 - Why? | He wanted to explain why the USA should help in Indochina (Vietnam, Laos, Cambodia)
 - Relic (from the time) or tradition (told later)? | Relic: the transcript survives. The sentence later became known as the “domino theory”.
 
-The idea is called the **domino theory**: if one country becomes communist, its neighbours follow. Out of this fear the USA supported South Vietnam. Whether the theory was right is still disputed among experts.
+The idea is called the **domino theory**: if one country becomes communist, its neighbours follow. Because the USA feared this, it supported South Vietnam. Whether the theory was right is still disputed among experts.
 
 ### Reading a photo
 
 Picture: Three armed US soldiers run crouching across a field, several Huey helicopters landing and taking off behind them. Caption: US Army photo: soldiers run between landing helicopters near Cu Chi in South Vietnam in 1966. The army published it later.
 
-A photo only shows a part. The US Army took this photo and published it. It shows the soldiers at work.
+What does a photo tell you, and what does it leave out? A photo only shows a part. The US Army took and published this photo. It shows its soldiers in action.
 
 ### Your crisis barometer
 
-The Korean War is the second crisis on your barometer. Before, you rated the Berlin Blockade. Level 1 is “calm”: little quarrelling between the blocs.
+The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Korean War compared with the Berlin Blockade? It is the second crisis on your barometer. Level 1 is “calm”, meaning little quarrelling between the blocs.
 
 Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, level 3. 1950 Korean War, level 4. Next: 1962 Cuban Missile Crisis.
 
@@ -118,9 +138,9 @@ Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, le
   - ✗ Soldiers of the USA and the Soviet Union met in large battles. – The Soviet Union sent weapons and advisers, but no openly fighting troops.
   - ✓ The USA and the Soviet Union each backed one side without fighting each other. – The Soviet Union and China helped the North, the USA the South.
   - ✗ The war was a quarrel between two states in which no great power interfered. – Several great powers helped with weapons, advisers or soldiers.
-  - ✓ The fighting took place on foreign soil, not in the USA or the Soviet Union. – The country and its people bore the consequences.
+  - ✓ The fighting took place on foreign soil, not in the USA or the Soviet Union. – The country and its people suffered the consequences.
 - Solution: The USA and the Soviet Union each backed one side without fighting each other.; The fighting took place on foreign soil, not in the USA or the Soviet Union.
-- Explanation: A proxy war moves the dispute of the great powers into another country. The risk of a direct nuclear war falls, and the people there bear the burden.
+- Explanation: A proxy war moves the dispute of the great powers into another country. This lowers the risk of a direct nuclear war. But the people there suffer from the war.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
 ### Exercise domino
@@ -146,7 +166,7 @@ Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, le
   - ✓ It shows how the US Army wanted to present its operation. The people of Vietnam are missing. – Whoever takes and publishes a photo chooses the frame.
   - ✗ It comes from North Vietnamese soldiers and shows their view of the enemy. – According to the caption it comes from the US Army.
 - Solution: It shows how the US Army wanted to present its operation. The people of Vietnam are missing.
-- Explanation: A source becomes readable through its origin: who made it, and what does it deliberately not show?
+- Explanation: You only understand a source once you know its origin: who made it, and what does it not show?
 - Link: [../?via=tutor#foto-lesen](../?via=tutor#foto-lesen)
 
 ### Exercise kriege
@@ -154,7 +174,7 @@ Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, le
 - Task: Match each war to what made it special.
 - Answer format: match each item on the left with one on the right
 - Solution: Korean War – China sent soldiers to the side of the North; Vietnam War – From 1965 the USA sent its own combat troops; Afghanistan war – The Soviet Union marched in with its own troops
-- Explanation: In each war a great power was more directly involved than in the others. Still, soldiers of the USA and the Soviet Union never faced each other openly.
+- Explanation: In each of these wars a different power was especially involved. Still, soldiers of the USA and the Soviet Union never faced each other openly.
 - Link: [../?via=tutor#kriege](../?via=tutor#kriege)
 
 ### Exercise frieden
@@ -183,5 +203,5 @@ Interactive: Crisis barometer with five levels. Marked: 1948 Berlin Blockade, le
   - ✗ There were few dead because the war was over again after a short time. – The war lasted three years. Estimates give about 2.5 to 4 million dead.
   - ✓ The USA had nuclear weapons, and Truman had their use looked at in November 1950. – Their use was not decided. That it was considered shows the danger.
 - Solution: Soldiers of the USA and China fought each other on a large scale.; The USA had nuclear weapons, and Truman had their use looked at in November 1950.
-- Explanation: The danger of war was high because great powers faced each other directly and nuclear weapons were involved. A nuclear war was avoided.
+- Explanation: The danger of war was high because great powers fought each other and nuclear weapons were involved. Still, there was no nuclear war.
 - Link: [../?via=tutor#barometer-korea](../?via=tutor#barometer-korea)

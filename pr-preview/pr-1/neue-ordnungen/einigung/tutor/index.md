@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Welt im Ka
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,31 +45,51 @@ Die wichtigsten Schritte der europäischen Einigung von der Montanunion bis zur 
 
 ### Aus Feinden werden Partner
 
-Auf dieser Seite lernst du die wichtigsten Schritte der **europäischen Einigung** von 1951 bis heute. Dazu gehört die Frage: Wie wurde aus verfeindeten Staaten ein Zusammenschluss?
+Auf dieser Seite lernst du die wichtigsten Schritte der **europäischen Einigung** von 1951 bis heute. Dabei geht es um die Frage: Wie wurde aus verfeindeten Staaten ein Zusammenschluss?
 
-Nach zwei Weltkriegen wollten viele Menschen in Westeuropa nie wieder Krieg. Außerdem sahen sie sich im Kalten Krieg zwischen den Blöcken. Ein enger Zusammenschluss sollte sie sicherer und stärker machen.
+Nach zwei Weltkriegen wollten viele Menschen in Westeuropa nie wieder Krieg. Außerdem begann der Kalte Krieg, und viele fühlten sich vom Osten bedroht. Deshalb sollte ein enger Zusammenschluss Westeuropa sicherer und stärker machen.
+
+Die Staaten hatten dabei auch eigene Ziele. **Frankreich** wollte sicher sein, dass Deutschland nie wieder angreift. Die **Bundesrepublik** wollte, dass man ihr wieder vertraute, und als gleicher Partner mitreden. Alle beteiligten Länder hofften, durch mehr Handel wohlhabender zu werden. Auch die **USA** unterstützten die Einigung, weil sie einen starken Westen gegen die Sowjetunion wollten.
+
+Die **Sowjetunion** dagegen lehnte Schumans Plan ab. Sie sah in der Einigung des Westens ein Lager, das sich gegen sie richtete.
 
 - **Europäische Einigung**: Der Weg, auf dem europäische Staaten seit 1951 immer enger zusammenarbeiten. Heute gehören dazu die Europäische Union und ihre Regeln.
 
-- **Europäische Union (EU)**: Der Zusammenschluss von heute 27 Staaten, seit 1993 mit diesem Namen. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt (einen gemeinsamen Markt, in dem Waren frei über die Grenzen gehen).
+- **Europäische Union (EU)**: Der Zusammenschluss von heute 27 Staaten, der seit 1993 diesen Namen trägt. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt: einen gemeinsamen Markt, in dem Waren frei über die Grenzen gehen.
 
 ### Die Union wächst
 
-Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Staaten, die nie dazugehörten, sind nicht gefärbt.
+Welche Staaten traten wann bei? Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Nicht gefärbt sind Staaten, die nie dazugehörten.
 
 Interaktiv: Karte Europas in sieben Ständen. 1951: sechs Gründerstaaten. 1973: dazu Dänemark, Irland und das Vereinigte Königreich. 1981 und 1986: Griechenland, Spanien, Portugal. 1995: Österreich, Finnland, Schweden. 2004 und 2007: zehn Staaten, dazu Bulgarien und Rumänien. 2013: Kroatien. 2020: ohne das Vereinigte Königreich, 27 Mitglieder.
 
 ### Die Schritte
 
-- **1950/51 Montanunion** (eine gemeinsame Behörde für Kohle und Stahl, „Montan“ heißt Bergbau): Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung, also der Waffenproduktion. Sechs Staaten unterzeichneten 1951 den Vertrag.
-- **1957 Römische Verträge** (in Rom unterzeichnet): Die sechs gründeten die Europäische Wirtschaftsgemeinschaft. Sie baute **Zölle** zwischen den Mitgliedern ab, also Abgaben auf eingeführte Waren.
-- **1993 Europäische Union:** Der Vertrag von Maastricht (1992 in der niederländischen Stadt unterzeichnet) schuf die EU mit gemeinsamer Politik.
-- **2002 Euro:** Das Euro-**Bargeld**, also Münzen und Scheine, ersetzte in vielen Staaten die alten Währungen.
-- **2004 Osterweiterung:** Nach dem Ende des **Ostblocks**, der Staaten unter sowjetischem Einfluss, traten Staaten Osteuropas bei.
+Wie wurde die Zusammenarbeit Schritt für Schritt enger?
+
+**1950/51: Montanunion.** „Montan“ heißt Bergbau. Kohle und Stahl waren die Rohstoffe der Rüstung, also der Waffenproduktion. Frankreichs Außenminister Robert Schuman schlug deshalb vor, sie gemeinsam zu verwalten: Wer sie gemeinsam verwaltet, kann schwer heimlich Waffen gegen die anderen bauen. Die Montanunion war eine gemeinsame Behörde dafür. Sechs Staaten unterzeichneten 1951 den Vertrag.
+
+**1957: Römische Verträge.** Die sechs Staaten wollten mehr miteinander handeln und wohlhabender werden. Darum gründeten sie in Rom die Europäische Wirtschaftsgemeinschaft. Sie baute die **Zölle** zwischen den Mitgliedern ab, also die Abgaben auf eingeführte Waren.
+
+**Neue Mitglieder:** Weil der gemeinsame Markt Erfolg hatte, wollten weitere Staaten dazugehören, zum Beispiel 1973 das Vereinigte Königreich. Griechenland, Spanien und Portugal wollten nach dem Ende ihrer Diktaturen auch ihre junge Demokratie absichern.
+
+**1993: Europäische Union.** Die Staaten wollten nicht nur beim Handel, sondern auch in der Politik zusammenarbeiten. Dafür unterzeichneten sie 1992 in der niederländischen Stadt Maastricht einen Vertrag. Er schuf 1993 die EU.
+
+**1995: Drei neue Mitglieder.** Österreich, Finnland und Schweden hatten im Kalten Krieg keinem Bündnis angehört. Nach seinem Ende war ein Beitritt für sie leichter. Sie wollten am gemeinsamen Markt teilhaben und in Europa mitentscheiden.
+
+**2002: Euro.** Gemeinsames Geld sollte Handel und Reisen einfacher machen. Deshalb ersetzte das Euro-**Bargeld**, also Münzen und Scheine, in vielen Staaten die alten Währungen.
+
+**2004: Osterweiterung.** Der **Ostblock**, die Staaten unter sowjetischem Einfluss, bestand nun nicht mehr. Viele Staaten Osteuropas wollten in die EU, weil sie sich mehr Sicherheit und Wohlstand erhofften. Die alten Mitglieder wollten ein friedliches, stabiles Europa und neue Märkte.
+
+**2020: Ein Staat geht.** 2016 stimmten die Menschen im Vereinigten Königreich über die EU ab. Viele wollten über Gesetze und Zuwanderung wieder allein entscheiden. Deshalb stimmte eine knappe Mehrheit für den Austritt. 2020 verließ das Land die EU.
+
+Wie dachte Schuman sich den Weg zu einem vereinten Europa? Lies seinen Satz:
 
 > „Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen.“
 >
 > – Robert Schuman, Schuman-Erklärung, 9. Mai 1950, 1950
+
+Wer schrieb diesen Satz, für wen und mit welchem Ziel? Das Quellenkärtchen beantwortet diese Fragen.
 
 Quellenkärtchen zur Schuman-Erklärung:
 - Frage | Antwort
@@ -75,10 +97,10 @@ Quellenkärtchen zur Schuman-Erklärung:
 - Wer? | Robert Schuman, französischer Außenminister
 - Wann? | 9. Mai 1950
 - Für wen? | Für Regierungen und die Öffentlichkeit in Europa
-- Warum? | Er wollte Frankreich und Deutschland so verbinden, dass ein Krieg unmöglich wird
+- Warum? | Er wollte Frankreich und Deutschland so verbinden, dass kein Krieg mehr möglich ist
 - Überrest (aus der Zeit) oder Tradition (später erzählt)? | Überrest: Der Text ist erhalten. Der 9. Mai ist heute der Europatag.
 
-Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine spätere Deutung. Die Sowjetunion lehnte den Schuman-Plan ab und sah in der Westeinigung ein Gegenlager.
+Die Erklärung selbst ist die Quelle. Dass mit ihr die Einigung begann, haben Menschen erst später so gedeutet.
 
 ### Übung
 
@@ -99,7 +121,7 @@ Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine sp
 - Aufgabe: Bringe die Schritte der europäischen Einigung in die richtige Reihenfolge, den frühesten zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Gründung der Montanunion, 2. Römische Verträge, 3. Vertrag von Maastricht, 4. Euro als Bargeld, 5. Beitritt vieler Staaten, vor allem aus Osteuropa
-- Erklärung: Die Montanunion entstand 1951, die Römischen Verträge 1957, der Vertrag von Maastricht 1992 und die EU 1993. Das Euro-Bargeld kam 2002, die Osterweiterung 2004.
+- Erklärung: Die Montanunion entstand 1951 und die Europäische Wirtschaftsgemeinschaft 1957 durch die Römischen Verträge. Der Vertrag von Maastricht folgte 1992, die EU 1993. Das Euro-Bargeld kam 2002, die Osterweiterung 2004.
 - Link: [../?via=tutor#schritte-ordnen](../?via=tutor#schritte-ordnen)
 
 ### Aufgabe kohle-stahl
@@ -107,11 +129,11 @@ Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine sp
 - Aufgabe: Warum begann die Einigung ausgerechnet mit Kohle und Stahl?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Kohle und Stahl waren Europas wichtigste Exportgüter. Mit ihnen verdiente man am meisten. – Sie waren auch wichtige Handelsgüter. Den Ausschlag gab aber, wofür man sie brauchte.
-  - ✗ Die USA hatten es gefordert. Sie wollten Europa so besser lenken können. – Der Vorschlag kam von Frankreichs Außenminister Schuman. Die USA unterstützten ihn, forderten ihn aber nicht.
-  - ✓ Aus ihnen wurden Waffen gebaut. Gemeinsam verwaltet, ließ sich Aufrüstung schwerer verstecken. – So sollte Vertrauen zwischen Frankreich und Deutschland entstehen.
+  - ✗ Kohle und Stahl waren Europas wichtigste Exportgüter. Mit ihnen verdiente man am meisten. – Mit ihnen wurde auch gehandelt. Entscheidend war aber, wofür man sie brauchte.
+  - ✗ Die USA hatten es verlangt. Sie wollten Europa auf diese Weise besser lenken können. – Der Vorschlag kam von Frankreichs Außenminister Schuman. Die USA unterstützten ihn, forderten ihn aber nicht.
+  - ✓ Aus ihnen wurden Waffen gebaut. Gemeinsam verwaltet, ließ sich Aufrüstung schwerer verstecken. – So sollte zwischen Frankreich und Deutschland Vertrauen entstehen.
 - Lösung: Aus ihnen wurden Waffen gebaut. Gemeinsam verwaltet, ließ sich Aufrüstung schwerer verstecken.
-- Erklärung: Der erste Schritt band die Rüstungsrohstoffe zusammen. Aus der wirtschaftlichen Zusammenarbeit sollte politisches Vertrauen wachsen.
+- Erklärung: Der erste Schritt verband die Rohstoffe, die man für Waffen brauchte. Aus der Zusammenarbeit in der Wirtschaft sollte Vertrauen in der Politik wachsen.
 - Link: [../?via=tutor#kohle-stahl](../?via=tutor#kohle-stahl)
 
 ### Aufgabe solidaritaet
@@ -124,7 +146,7 @@ Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine sp
   - ✗ Durch eine Abstimmung, bei der die Europäer über einen Staat entscheiden. – Von einer Abstimmung steht nichts in der Erklärung. Schuman denkt an Zusammenarbeit in der Praxis.
   - ✗ Durch den Druck der USA, die Europa zur Einheit drängen. – Schuman sprach als französischer Außenminister. Die Erklärung nennt keinen Druck von außen.
 - Lösung: Durch einzelne Projekte, bei denen Staaten praktisch zusammenarbeiten.
-- Erklärung: Der Satz beschreibt eine Strategie: Vertrauen durch gemeinsame Aufgaben, nicht durch einen Gründungsakt.
+- Erklärung: Schuman beschreibt einen Weg: Vertrauen soll durch gemeinsame Aufgaben wachsen, nicht durch einen einzigen großen Beschluss.
 - Link: [../?via=tutor#solidaritaet](../?via=tutor#solidaritaet)
 
 ### Aufgabe nicht-gruender
@@ -145,11 +167,11 @@ Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine sp
 - Aufgabe: Warum konnten Staaten Osteuropas erst 2004 beitreten und nicht schon in den 1950er-Jahren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ihre Regierungen hatten sich vor 2004 nicht um Aufnahme beworben. – Nach 1989 bewarben sich viele Staaten Osteuropas. Der Antrag allein genügte aber nicht.
-  - ✓ Bis 1989 standen sie im Ostblock unter sowjetischem Einfluss. – Die Einigung des Westens und die Teilung in Blöcke hängen zusammen. Erst nach dem Ende der Teilung konnten sie die Bedingungen erfüllen.
+  - ✗ Ihre Regierungen hatten sich vor 2004 nicht um Aufnahme beworben. – Nach 1989 bewarben sich viele Staaten Osteuropas. Ein Antrag allein genügte aber nicht.
+  - ✓ Bis 1989 standen sie im Ostblock unter sowjetischem Einfluss. – Die Einigung des Westens und die Teilung in Blöcke hängen zusammen. Erst nach dem Ende der Teilung konnten diese Staaten beitreten, wenn sie die Bedingungen erfüllten.
   - ✗ Die EU nahm erst nach der Einführung des Euro-Bargelds neue Mitglieder auf. – Die Gemeinschaft wuchs schon 1973, 1981 und 1986. Das Euro-Bargeld kam erst 2002.
 - Lösung: Bis 1989 standen sie im Ostblock unter sowjetischem Einfluss.
-- Erklärung: Der Kalte Krieg teilte Europa. Die Erweiterung nach Osten war erst nach seinem Ende möglich.
+- Erklärung: Der Kalte Krieg teilte Europa. Deshalb war die Erweiterung nach Osten erst nach seinem Ende möglich.
 - Link: [../?via=tutor#osten](../?via=tutor#osten)
 
 ### Aufgabe gruender-uk
@@ -157,5 +179,5 @@ Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine sp
 - Aufgabe: Die Schuman-Erklärung von 1950 gründete die Montanunion.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Schuman machte 1950 den Vorschlag. Gegründet wurde die Montanunion erst 1951, als sechs Staaten den Vertrag unterzeichneten. Eine Erklärung ist eine Absicht, ein Vertrag bindet die Staaten.
+- Erklärung: Schuman machte 1950 nur den Vorschlag. Gegründet wurde die Montanunion erst 1951, als sechs Staaten den Vertrag unterzeichneten. Eine Erklärung zeigt eine Absicht, erst ein Vertrag bindet die Staaten.
 - Link: [../?via=tutor#gruender-uk](../?via=tutor#gruender-uk)

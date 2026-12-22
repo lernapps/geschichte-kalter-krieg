@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The world in the Cold
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,31 +41,39 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Two alliances, two blocs”
 
-Compare NATO and the Warsaw Pact: who belonged, what the members promised and how the world map looked in two colours.
+Compare NATO and the Warsaw Pact: who belonged, what did the members promise each other and why does the world map have two colours?
 
 ### What this is about
 
-**Key question: How close did the world come to war in the Cold War – and why did it never happen?**
+**Key question: How close did the world come to a war between the two blocs in the Cold War – and why did it never happen?**
 
 This question stays with you through the whole chapter. At the end you give a reasoned answer.
 
-On this page you learn to compare the two alliances, **NATO** and the **Warsaw Pact**. You find out who belonged and what the members promised each other.
+After 1945 states in the West and in the East formed alliances because they were afraid of each other. On this page you learn to compare the two alliances, **NATO** and the **Warsaw Pact**. You find out who belonged and what the members promised each other.
 
-- **Cold War**: The time after 1945 in which the USA and the Soviet Union threatened each other but never fought each other directly. “Cold” means: there was no direct shooting.
+- **Cold War**: The time after 1945 in which the USA and the Soviet Union threatened each other but never fought each other directly. “Cold” means: the two did not shoot at each other directly.
 
-- **Bloc**: A group of states led by one very powerful state, a great power. In the Cold War there was a Western bloc under the USA and an Eastern bloc under the Soviet Union.
+- **Bloc**: A group of allied states led by one very powerful state, a great power. In the Cold War there was the Western bloc under the USA (the West for short) and the Eastern bloc under the Soviet Union (the East for short).
 
-- **NATO**: The alliance of the West for shared defence, founded in 1949. The USA led it.
+- **NATO**: The alliance of the West for shared defence, founded in 1949. It is also called the North Atlantic alliance. The USA led it.
 
-- **Warsaw Pact**: The alliance of the Eastern bloc, founded in 1955 in Warsaw. The Soviet Union led it.
+- **Warsaw Pact**: The alliance of the East, founded in Warsaw in 1955. The Soviet Union led it.
 
 ### Two views of the world
 
-In 1947 both sides described the world so that they themselves were in the right. Truman spoke to Congress, the parliament of the USA. Zhdanov spoke to representatives of communist parties. Read both views side by side.
+After the war the USA and the Soviet Union distrusted each other. Each side saw the other as a danger. In 1947 both explained how they saw the world, and each presented itself as being in the right.
+
+Harry S. Truman was President of the USA. He spoke to Congress, the parliament of the USA, because he wanted money for Greece and Turkey. In Greece communists were fighting a civil war against the government. Turkey was under pressure because the Soviet Union demanded bases on the sea route to the Mediterranean. Truman wanted to stop both countries from going over to the East.
+
+Andrei Zhdanov was a leading politician of the Soviet Union. He spoke to representatives of communist parties because he wanted to bring them into line with the Soviet Union. He spoke of two **camps**, meaning two groups of states that stand against each other. He called states **imperialist** if they want to rule other countries. By this he meant the USA and its allies.
+
+How did the two see the world? Read both views side by side.
 
 > “I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”
 >
 > – Harry S. Truman, Address to Congress, 12 March 1947, 1947
+
+Who spoke here, when, to whom and why? The source card on Truman answers this.
 
 Source card for Truman's speech (Western view):
 - Question | Answer
@@ -78,6 +88,8 @@ Source card for Truman's speech (Western view):
 >
 > – Andrej Schdanow, Report on the international situation, September 1947, 1947
 
+The source card on Zhdanov answers the same questions.
+
 Source card for Zhdanov's report (Eastern view):
 - Question | Answer
 - What? | A sentence from a report
@@ -89,15 +101,29 @@ Source card for Zhdanov's report (Eastern view):
 
 ### The world in two colours
 
-**Blue** is the West, **red** is the Soviet East, **orange** are communist-ruled states that were not in the pact. Click through the years. A **thick border** shows what is new. The map is simplified: Albania was in the pact from 1955 to 1968. Yugoslavia was communist but non-aligned, so in neither bloc. Communist means: one party directs the state and the economy.
+Which states stood on which side, and how did this change over the years? The map shows it.
+
+**Blue** is the West, **red** is the East led by the Soviet Union. **Orange** are states that were ruled by communists but were not in the Warsaw Pact. **Communist** means: one party directs the state and the economy.
+
+Click through the years. A **thick border** shows what is new.
+
+The map is simplified. Albania was in the pact only from 1955 to 1968. Yugoslavia was communist but **non-aligned**, so it belonged to neither bloc.
 
 Interactive: World map in two colours. 1949: NATO with twelve states (North America, Western Europe, Iceland, Norway, Denmark, Portugal, Italy) in blue. The Soviet Union, Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria in red. China, Mongolia and North Korea, ruled by communists, in orange. 1955: Greece, Turkey and West Germany join NATO and the Warsaw Pact is founded. 1962: Cuba and North Vietnam in orange too. 1982: Spain joins NATO.
 
 **Remember: Remember**
 
-A colour says which bloc a state belonged to. It does not say what the people there thought.
+A colour shows whether a state belonged to the West or the East, or was ruled by communists. It does not show what the people there thought.
 
 ### The alliances compared
+
+**Why was NATO founded?** Western Europe was weakened after the war. Many governments there feared that the Soviet Union would extend its power further. So they sought the protection of the USA. The USA wanted to stop communism and promised this protection.
+
+**Why was the Warsaw Pact founded?** Germany had invaded the Soviet Union in the Second World War. In 1955 West Germany joined NATO and was allowed to set up its own army. The Soviet Union saw this as a danger and tied its allies closely to itself. The states in Eastern Europe had hardly any choice because the Soviet Union controlled them.
+
+So each of the two German states belonged to a different alliance: the Federal Republic to NATO, the GDR to the Warsaw Pact.
+
+In what ways were the two alliances alike, and how did they differ? The table shows it.
 
 NATO and the Warsaw Pact compared:
 - NATO | Warsaw Pact
@@ -107,7 +133,7 @@ NATO and the Warsaw Pact compared:
 - Reason: fear of the East | Reason: West Germany in NATO
 - Still exists | Dissolved in 1991
 
-Both alliances promised each other help, called **mutual assistance**. This is what their treaties say:
+What did the members promise each other? In both alliances the states promised to help each other if attacked. This help is called **mutual assistance**. This is what the treaties say:
 
 > “an armed attack against one or more of them in Europe or North America shall be considered an attack against them all […] such action as it deems necessary, including the use of armed force”
 >
@@ -117,15 +143,23 @@ Both alliances promised each other help, called **mutual assistance**. This is w
 >
 > – Warschauer Vertrag, Article 4, 1955
 
-Both treaties speak of defence. Neither allows an attack first. But each bloc armed itself because it feared the other.
+Both treaties speak of defence. Neither allows its members to attack first.
 
-So the members put troops under a joint command. On both sides, troops and missiles stood right at the border.
+Still, each bloc built up its armed forces because it feared the other.
+
+So the members put troops under a joint command. On both sides, soldiers and missiles stood right at the border.
 
 ### Your crisis barometer
 
-On the crisis barometer you enter every crisis of this chapter. Level 1 “calm” is at the bottom, which means little quarrelling between the blocs. Level 5 “on the brink of nuclear war” is at the top. The first crisis is the **Berlin Blockade**. From June 1948 to May 1949 the Soviet Union closed all routes to West Berlin, the western part of the city. The Western powers (USA, Britain, France) supplied it by air. Nobody fired a shot.
+How dangerous was a crisis? In this chapter you record this on the crisis barometer. Level 1 “calm” is at the bottom. It means little quarrelling between the blocs. Level 5 “on the brink of nuclear war” is at the top.
+
+The first crisis is the **Berlin Blockade**. West Berlin, the western part of the city, lay in the middle of the Soviet-occupied area. There the Western powers (USA, Britain, France) were in charge. In 1948 they introduced new money in their zones and in West Berlin and prepared a state in the West. The Soviet Union was against this and did not want a Western outpost in the middle of its area. So from June 1948 to May 1949 it closed all routes to West Berlin. In this way it wanted to push the Western powers out of the city.
+
+The Western powers wanted to stay and not abandon the people. But they did not want a war either. So for months planes supplied West Berlin with food and coal from the air. This is called the **airlift**. Nobody fired a shot.
 
 Picture: Several transport planes stand on the airfield at Tempelhof, trucks drive up to the aircraft and soldiers walk across the field. Caption: The airlift: US Air Force planes are unloaded at Berlin-Tempelhof on 2 July 1948. Photo by the US armed forces.
+
+The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Berlin Blockade? The barometer shows it.
 
 Interactive: Crisis barometer with five levels from 1 calm to 5 on the brink of nuclear war. Marked: 1948 Berlin Blockade, level 3 dangerous crisis. Next: 1950 Korean War.
 
@@ -155,7 +189,7 @@ Interactive: Crisis barometer with five levels from 1 calm to 5 on the brink of 
   - ✓ Both present themselves as defenders against a danger from the other side. – Both speak for their own camp and show the other side as a danger.
   - ✗ Both speak to the world and want to win over neutral states. – Truman spoke to Congress, Zhdanov to representatives of communist parties.
 - Solution: Both present themselves as defenders against a danger from the other side.
-- Explanation: Sources are rarely neutral. When you read a speech, you ask who it was meant for and what it was supposed to achieve.
+- Explanation: Sources are rarely neutral. So with a speech, ask who it was meant for and what it was supposed to achieve.
 - Link: [../?via=tutor#sichten-gemeinsam](../?via=tutor#sichten-gemeinsam)
 
 ### Exercise beistand
@@ -173,15 +207,15 @@ Interactive: Crisis barometer with five levels from 1 calm to 5 on the brink of 
 
 ### Exercise anlass
 
-- Task: Why did the Eastern bloc states found the Warsaw Pact in 1955? This is how they justified it themselves.
+- Task: Why did the states in the East found the Warsaw Pact in 1955?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The Soviet Union was answering the founding of NATO in 1949. – Six years lie between the two foundings. The East named a more recent reason.
   - ✓ West Germany was admitted to NATO as a member in 1955. – The Soviet Union saw this as a danger and tied its allies closely to itself.
-  - ✗ Austria joined NATO in 1955 and now lay right at the border of the Eastern bloc. – Austria became neutral in 1955 and joined no alliance.
-  - ✗ In 1955 NATO had stationed troops in Poland and Hungary and threatened the Eastern bloc. – Poland and Hungary belonged to the Eastern bloc themselves. No NATO troops stood there.
+  - ✗ Austria joined NATO in 1955 and now lay right at the border of the East. – Austria became neutral in 1955 and joined no alliance.
+  - ✗ In 1955 NATO had stationed troops in Poland and Hungary and threatened the East. – Poland and Hungary belonged to the East themselves. No NATO troops stood there.
 - Solution: West Germany was admitted to NATO as a member in 1955.
-- Explanation: West Germany joining NATO in May 1955 was the occasion. The pact bound the Eastern bloc states and their armies closer to the Soviet Union.
+- Explanation: The occasion was West Germany joining NATO in May 1955. The pact bound the states in the East and their armies more closely to the Soviet Union.
 - Link: [../?via=tutor#anlass](../?via=tutor#anlass)
 
 ### Exercise mitglieder
@@ -191,7 +225,7 @@ Interactive: Crisis barometer with five levels from 1 calm to 5 on the brink of 
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Poland – Poland was a founding member.
   - ✓ Hungary – Hungary was a founding member. In 1956 it wanted to leave, and the Soviet Union ended that with tanks.
-  - ✗ Yugoslavia – Yugoslavia was communist but non-aligned, so in neither bloc. Communist means: one party directs the state and the economy. It had broken with Stalin in 1948.
+  - ✗ Yugoslavia – Yugoslavia was communist but non-aligned, so it belonged to neither bloc. It had broken with Stalin, the leader of the Soviet Union, in 1948.
   - ✗ Austria – Austria became neutral in 1955 and belonged to neither bloc.
   - ✗ Turkey – Turkey joined NATO in 1952.
 - Solution: Poland; Hungary

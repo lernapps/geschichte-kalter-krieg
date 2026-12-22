@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The world in the Cold
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,17 +41,21 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/geschichte/c/leben-in-den-kolonien/, https://lernapps.net/apps/map/geschichte/c/welthandel/
 
-A short recap: life under colonial rule and world trade since 1492.
+A short recap: how did people live in the colonies, and how has world trade grown since 1492?
 
 Interactive: Timeline from 1945 to 2005 in decades. Marked: 1957 Ghana independent and Treaties of Rome, 1960 Year of Africa, 1993 European Union, 2004 EU enlargement to the east.
 
 Can you do this already? This chapter builds on it.
 
-**Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies. In short: European states ruled large parts of Africa and Asia. The people there had few rights. Raw materials (substances such as cotton or ore from which goods are made) and profits went to Europe.
+**Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies.
 
-**Emergence of global trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely. In short: ships carried goods, plants and people across the seas. From this grew a trade that connected continents.
+In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The people in the colonies, however, had few rights.
+
+**Emergence of world trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely.
+
+In short: European traders and rulers wanted to get sought-after goods and earn money with them. So their ships carried goods and plants across the seas. Europeans also took people from Africa by force to America as slaves. In this way a trade grew that connected continents.
 
 Short test: Who mainly gained economically from colonial rule?
-- The traders and rulers in the colonies.: Some locals earned a little, but the large profits went elsewhere.
-- The firms and the state of the colonial power. ✓: Raw materials and profits went to the country that ruled the colony.
+- The traders and rulers in the colonies.: Some local people earned a little. But the large profits went to Europe.
+- The firms and the state of the colonial power. ✓: The colonial power wanted to earn money from its colonies. So raw materials and profits went to its firms and its state.
 - The people in the colonies, through roads and schools.: Roads and railways mostly served to carry goods away. The people there gained little.

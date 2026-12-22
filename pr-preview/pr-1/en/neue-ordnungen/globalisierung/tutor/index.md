@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The world in the Cold
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,19 +41,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The world grows together economically”
 
-Explain what globalisation is and show with the route of a T-shirt how the world grew closer after 1945 and especially after 1990.
+Explain what globalisation is and show with the route of a T-shirt how the world grew closer together after 1945 and especially after 1990.
 
 ### Your T-shirt has travelled far
 
-On this page you learn to explain what **globalisation** is. The example is the route of an everyday object: a T-shirt. It is a typical route, not one specific shirt. Where yours was made is on its label.
+On this page you learn to explain what **globalisation** is. The example is the route of an everyday object: a T-shirt. We show a typical route, not that of one particular shirt. Where yours was made is written on its label.
 
-- **Globalisation**: The process in which trade, money, knowledge and people are ever more closely connected across national borders.
+- **Globalisation**: The process in which trade, money, knowledge and people become ever more closely connected across national borders.
 
 - **Supply chain**: The route of a good from raw materials (for example cotton) through many factories to the shop, often through several countries.
 
 ### The route of a T-shirt
 
-Switch through the four stops. A dot marks where something happens. The countries the shirt passes through are coloured. The route is an example and rests on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, Bangladesh is one of the largest clothing makers.
+Which countries does a T-shirt pass through before it reaches the shop? Switch through the four stops. A dot marks where something happens, and the countries involved are coloured. The route is an example based on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, and Bangladesh is one of the largest makers of clothing.
 
 Interactive: World map with the route of a T-shirt in four stops. 1: Cotton from India. 2: Yarn and fabric in China. 3: Sewing in Bangladesh, port of Chittagong. 4: Container ship to Hamburg, sale in Germany.
 
@@ -59,15 +61,27 @@ Interactive: World map with the route of a T-shirt in four stops. 1: Cotton from
 
 Picture: A blue container ship hull lies at the quay, a crane lifts a container, port vehicles drive in front. Caption: A container ship is unloaded in 2021 in the port of Savannah (USA). Photo by US Customs and Border Protection.
 
-**Container ships:** Since 1956 goods travel in containers. That made transport cheap. Telephone and internet link factories and buyers in seconds.
+Why does a T-shirt travel through so many countries? **Firms** want to produce cheaply so that they can sell more and earn more. So they have each step done where it costs little. **Buyers** are glad to get cheap clothes. But this only became possible through new technology and political decisions.
 
-**Politics:** **China** opened to **world trade**, the exchange of goods between the countries of the world, from 1978. After 1989 and 1991 the **Eastern bloc** collapsed, the states under Soviet influence. Many states of Eastern Europe and Asia now traded with the West.
+**Container ships:** since 1956 goods have travelled in containers, that is, large boxes of standard sizes. They can be reloaded quickly. That is why transport became cheap.
 
-In 1995 the **World Trade Organization** was founded. It sets rules for trade, for example for **tariffs**, that is charges on imported goods.
+**Fast communication:** telephone and internet link factories and buyers in seconds. So firms can also manage factories far away.
 
-**Consequences:** Clothing gets cheaper and jobs arise in Asia. But many people work in bad conditions. In 2013 the factory building Rana Plaza collapsed in Bangladesh and 1,134 people died according to official figures. Afterwards **supply-chain laws** were discussed: laws that oblige firms to look after working conditions in their supply chain.
+**China:** from 1978 China opened to **world trade**, the exchange of goods between the countries of the world. The government wanted the economy to grow and many people to find work.
 
-A low price is a hint of low costs, but not proof of bad working conditions. The world also became more vulnerable: if one link in the chain fails, goods are missing everywhere.
+**End of the Eastern bloc:** from 1989 to 1991 the **Eastern bloc** collapsed, that is, the bloc of states under Soviet influence. Many states of Eastern Europe and Asia now traded with the West, because they wanted to renew their economies.
+
+**Rules:** in 1995 the **World Trade Organization** was founded. The states wanted reliable rules for trade. The organisation sets such rules, for example for **tariffs**, that is, charges on imported goods.
+
+**Consequences for work:** clothing gets cheaper and jobs arise in Asia. Countries such as Bangladesh need the orders, because they bring work and money into the country. The seamstresses need the wages to live.
+
+**Bad conditions:** but many people work in bad conditions. Those who object to low wages and poor safety often find no other work.
+
+**A disaster:** in 2013 the factory building Rana Plaza collapsed in Bangladesh. According to official figures 1,134 people died. Afterwards people argued about **supply-chain laws**. These are laws that oblige firms to look after working conditions in their supply chain. Germany has had such a law since 2023. It is currently being revised.
+
+**What the price tells you:** can you tell bad working conditions from the price when you shop? Not for certain. A low price is a hint of low costs. But it does not prove bad conditions.
+
+**Dependence:** the world also became more vulnerable. Because each link of the chain needs the others, goods are missing in many places if one fails.
 
 ### Practice
 
@@ -79,23 +93,29 @@ A low price is a hint of low costs, but not proof of bad working conditions. The
 
 - Exercise `rana-plaza` (below)
 
-**Looking back at the chapter:** After 1945 the two blocs first shaped the world. Since then three things changed: first, colonies became new states. Second, Western Europe united, up to the EU. Third, the economy grew together worldwide. The blocs have not existed since 1991.
+**Looking back at the chapter:** after 1945 the two blocs at first decided what happened in the world. Then further changes came.
+
+First, colonies became new states, because the people there wanted to govern themselves. Second, Western Europe united, up to the EU, because it wanted peace, security and prosperity. Third, the economy grew together worldwide, because new technology and political decisions made trade easier.
+
+The two blocs have not existed since 1991.
 
 - Exercise `urteil-kap2` (below)
 
 - Exercise `heute` (below)
+
+- Exercise `lage-kolonien` (below)
 
 ### Exercise ursachen-glob
 
 - Task: Which developments linked the world economy more closely after 1945?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The UN set the rules for world trade in 1995. – The rules for trade are set by the World Trade Organization, founded in 1995. It is an organisation of its own.
-  - ✓ Container ships made the transport of goods cheaper. – Since 1956 goods travel in containers, which can be reloaded quickly and cheaply.
-  - ✗ The tariffs between states were abolished by 1990. – Tariffs often fell, but still exist today. The World Trade Organization regulates their level.
+  - ✗ The UN set the rules for world trade in 1995. – The rules for trade are not set by the UN but by the World Trade Organization. It was founded in 1995 as an organisation of its own.
+  - ✓ Container ships made the transport of goods cheaper. – Since 1956 goods have travelled in containers. These can be reloaded quickly and cheaply.
+  - ✗ The tariffs between states were abolished by 1990. – Tariffs often fell, but they still exist today. The World Trade Organization has rules for their level.
   - ✓ The collapse of the Eastern bloc opened new markets for trade. – After 1989 and 1991 many states of Eastern Europe and Asia traded with the West.
 - Solution: Container ships made the transport of goods cheaper.; The collapse of the Eastern bloc opened new markets for trade.
-- Explanation: Globalisation has technical and political causes: cheap transport, fast communication, rules for trade and the end of the division of the world.
+- Explanation: Globalisation has technical and political causes: cheap transport, fast communication, rules for trade and the end of the division of the world into two blocs.
 - Link: [../?via=tutor#ursachen-glob](../?via=tutor#ursachen-glob)
 
 ### Exercise glob-folge
@@ -103,7 +123,7 @@ A low price is a hint of low costs, but not proof of bad working conditions. The
 - Task: Put these events in order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The first container ship sails, 2. China begins to open to world trade, 3. The Eastern bloc collapses, 4. The World Trade Organization is founded
-- Explanation: The first container ship sailed in 1956, China's opening began in 1978, the Eastern bloc collapsed in 1989 to 1991, and the World Trade Organization was founded in 1995.
+- Explanation: The first container ship sailed in 1956, and China's opening began in 1978. The Eastern bloc collapsed from 1989 to 1991, and the World Trade Organization was founded in 1995.
 - Link: [../?via=tutor#glob-folge](../?via=tutor#glob-folge)
 
 ### Exercise etikett
@@ -113,9 +133,9 @@ A low price is a hint of low costs, but not proof of bad working conditions. The
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ That cotton, yarn and fabric also come from Bangladesh. – Raw materials and intermediate products mostly come from other countries, in the example from India and China.
   - ✗ That the seamstresses in Bangladesh were paid a fair wage. – A label names the country, but no wages and no working conditions.
-  - ✓ That this was the last step there, not the whole route. – The supply chain starts earlier and leads through several countries.
+  - ✓ That this was the last step there, not the whole route. – The supply chain starts earlier and passes through several countries.
 - Solution: That this was the last step there, not the whole route.
-- Explanation: A label is a source with limited content. It reveals the last step, not the whole chain.
+- Explanation: A label is a source that reveals little: it names the last step, not the whole chain.
 - Link: [../?via=tutor#etikett](../?via=tutor#etikett)
 
 ### Exercise rana-plaza
@@ -123,25 +143,25 @@ A low price is a hint of low costs, but not proof of bad working conditions. The
 - Task: In 2013 the factory building Rana Plaza collapsed in Bangladesh, where clothes were sewn for brands in Europe. What does it show about globalisation?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Factories in Asia are less safe than factories in Europe. – Safety depends on laws and inspection, not on the continent. In Bangladesh they were lacking.
-  - ✗ Globalisation benefits buyers and women workers to the same extent. – Buyers get cheap clothes, the women workers carry the risks. The benefits are unevenly shared.
-  - ✗ The disaster was a result of the division of the world in the Cold War. – It was a building disaster in a factory of the supply chain, in 2013, long after the end of the Cold War.
-  - ✓ Cheap clothing depends on working conditions that buyers hardly see. – Afterwards safety rules and supply-chain laws were discussed more.
-- Solution: Cheap clothing depends on working conditions that buyers hardly see.
-- Explanation: You have to see advantages and consequences together: cheaper clothing and jobs, but also risks for those who make it.
+  - ✗ Factories in Asia are less safe than factories in Europe. – How safe a factory is depends on laws and inspections, not on the continent. At Rana Plaza they failed.
+  - ✗ Globalisation benefits buyers and women workers to the same extent. – Buyers get cheap clothes, while the women workers carry the dangers. So the benefits are unevenly shared.
+  - ✗ The disaster was a result of the division of the world in the Cold War. – It was the collapse of a building with a factory of the supply chain. It happened in 2013, long after the end of the Cold War.
+  - ✓ Cheap clothing often rests on working conditions that buyers hardly see. – After the disaster there was more talk about safety rules and supply-chain laws.
+- Solution: Cheap clothing often rests on working conditions that buyers hardly see.
+- Explanation: Advantages and disadvantages belong together: clothing gets cheaper and jobs arise. But the people who make the clothes often carry risks.
 - Link: [../?via=tutor#rana-plaza](../?via=tutor#rana-plaza)
 
 ### Exercise urteil-kap2
 
-- Task: Back to the key question: Who helped to shape the world after 1945 – and how did that change? Which answer is best supported?
+- Task: Back to the key question: who had a say in what happened in the world after 1945 – and how did that change? Which answer is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Until 1991 the blocs decided, after that the USA decided for the world. – After 1991 the USA stayed powerful. But new states, the EU and the world economy helped to decide too.
-  - ✓ First two blocs shaped the world, then new states, Europe and trade joined in. – The answer names several players and the change over time.
-  - ✗ The colonial powers stayed the most important players into the 1990s. – The colonial empires largely dissolved by 1975. New states took their place.
-  - ✗ The economy soon shaped the world, politics lost weight. – Political decisions set the frame, for example trade rules and treaties.
+  - ✗ Until 1991 the two blocs alone decided, after that only the USA did. – The USA stayed powerful after 1991. But new states, the EU and the world economy also had a say.
+  - ✓ First two blocs shaped the world, then new states, Europe and trade joined in. – The answer names several players and shows how their roles changed over time.
+  - ✗ The colonial powers stayed the most important players into the 1990s. – The colonial empires had largely dissolved by 1975. New states took their place.
+  - ✗ The economy soon shaped the world, politics lost weight. – The economy also needs political decisions, for example trade rules and treaties.
 - Solution: First two blocs shaped the world, then new states, Europe and trade joined in.
-- Explanation: A reasoned answer links players and change. Here: two blocs, new states, Europe and the economy.
+- Explanation: A well-reasoned answer names the players and the change. Here these are the two blocs, the new states, Europe and the economy.
 - Link: [../?via=tutor#urteil-kap2](../?via=tutor#urteil-kap2)
 
 ### Exercise heute
@@ -149,9 +169,23 @@ A low price is a hint of low costs, but not proof of bad working conditions. The
 - Task: A T-shirt costs strikingly little. What can be said from this about how it was made?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The price shows that the seamstresses were exploited. – A low price can have many reasons, for example large quantities or cheap transport. It does not prove exploitation.
-  - ✓ The price may point to low costs, but it does not prove working conditions. – A hint is a reason to ask more closely. Proof would be an inspection of the factory.
-  - ✗ A high price would show that the seamstresses were paid fairly. – A high price is also only a hint. Often the brand and the shops earn a lot, and little reaches the seamstresses.
+  - ✗ The low price shows that the seamstresses were exploited for it. – A low price can have many reasons, for example large quantities or cheap transport. It does not prove exploitation.
+  - ✓ The price may point to low costs, but it does not prove working conditions. – A hint is a reason to ask more closely. Proof would come from an inspection of the factory.
+  - ✗ The price may point to large quantities, so it proves that the wages are fair. – Large quantities can lower the price. But that says nothing about wages: they can still be very low.
 - Solution: The price may point to low costs, but it does not prove working conditions.
-- Explanation: A low price is a hint, not proof. Since 2023 Germany has a supply-chain law that obliges large companies to take care. It is currently being revised.
+- Explanation: A low price is a hint, not proof. Since 2023 Germany has had a supply-chain law. It obliges large firms to take care over their supply chains and is currently being revised.
 - Link: [../?via=tutor#heute](../?via=tutor#heute)
+
+### Exercise lage-kolonien
+
+- Task: Finally, back to the colonies. Many of them became independent after 1945. 1. Describe in your own words what the situation was like then and what made people act: why did the people in the colonies fight for independence? Why did the colonial powers hold on to the colonies or give way? Why did the governments of the USA and the Soviet Union court the new states? 2. What would have had to change from outside for people to act differently?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The people in the colonies wanted to govern themselves and took action for it. Source: [/neue-ordnungen/entkolonialisierung/#gruende](../../../neue-ordnungen/entkolonialisierung/#gruende)
+  - P2 (content) The colonial powers often wanted to hold on to their colonies but were weakened after the war. Source: [/neue-ordnungen/entkolonialisierung/#gruende](../../../neue-ordnungen/entkolonialisierung/#gruende)
+  - P3 (content) Both blocs wanted to win the new states for themselves. Source: [/neue-ordnungen/entkolonialisierung/#gruende](../../../neue-ordnungen/entkolonialisierung/#gruende)
+  - P4 (content) I name a change from outside and give a reason why people would then have acted differently. Source: [/neue-ordnungen/entkolonialisierung/#gruende](../../../neue-ordnungen/entkolonialisierung/#gruende)
+  - P5 (form) I connect my sentences with reasons (because, so, nevertheless).
+- Model answer: The people in the colonies no longer wanted to be ruled by foreigners. They wanted to decide about laws and raw materials themselves. So they went on strike, voted or fought. In doing so they could appeal to the right to self-determination. The colonial powers often wanted to keep their colonies because these brought raw materials, power and prestige. But after the Second World War they lacked money and strength. So they negotiated, as Britain did with Ghana, or waged war, as France did in Algeria, finally giving way because of the cost of the war. The Soviet Union rejected colonial rule, partly to win allies. The USA was more careful, because colonial powers were its allies. Nevertheless both courted the new states. Things might have gone differently if the war had not weakened the colonial powers: then they could probably have held on to their rule by force for longer. The movements would have had to fight longer or harder.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-kolonien](../?via=tutor#lage-kolonien)

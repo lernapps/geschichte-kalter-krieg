@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The world in the Cold
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,31 +45,51 @@ Describe the main steps of European integration from the Coal and Steel Communit
 
 ### From enemies to partners
 
-On this page you learn the main steps of **European integration** from 1951 to today. This includes the question: how did enemy states become a union?
+On this page you learn the main steps of **European integration** from 1951 to today. The question is: how did states that had been enemies become a union?
 
-After two world wars many people in Western Europe wanted never to have war again. In the Cold War they also saw themselves between the blocs. A close union was meant to make them safer and stronger.
+After two world wars many people in Western Europe never wanted war again. The Cold War also began, and many felt threatened by the East. So a close union was meant to make Western Europe safer and stronger.
+
+The states also had aims of their own. **France** wanted to be sure that Germany would never attack again. **West Germany** wanted others to trust it again, and to have a say as an equal partner. All the countries involved hoped to become better off through more trade. The **USA** also supported integration, because it wanted a strong West against the Soviet Union.
+
+The **Soviet Union**, however, rejected Schuman's plan. It saw in the unification of the West a camp directed against itself.
 
 - **European integration**: The path on which European states have worked ever more closely together since 1951. Today this includes the European Union and its rules.
 
-- **European Union (EU)**: The union of today 27 states, with this name since 1993. The states have common rules and a single market (a common market in which goods cross borders freely).
+- **European Union (EU)**: The union of what are today 27 states, which has had this name since 1993. The states have common rules and a single market: a common market in which goods cross borders freely.
 
 ### The union grows
 
-Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that never belonged are not coloured.
+Which states joined when? Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that have never belonged are not coloured.
 
 Interactive: Map of Europe in seven states. 1951: six founding states. 1973: Denmark, Ireland and the United Kingdom added. 1981 and 1986: Greece, Spain, Portugal. 1995: Austria, Finland, Sweden. 2004 and 2007: ten states, plus Bulgaria and Romania. 2013: Croatia. 2020: without the United Kingdom, 27 members.
 
 ### The steps
 
-- **1950/51 Coal and Steel Community** (a common authority for coal and steel, “Montan” means mining): France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament, that is of making weapons. Six states signed the treaty in 1951.
-- **1957 Treaties of Rome** (signed in Rome): The six founded the European Economic Community. It phased out **tariffs** between its members, that is, charges on imported goods.
-- **1993 European Union:** The Maastricht Treaty (signed in 1992 in the Dutch city) created the EU with common policies.
-- **2002 Euro:** Euro **cash**, that is coins and notes, replaced the old currencies in many states.
-- **2004 Eastern enlargement:** After the end of the **Eastern bloc**, the states under Soviet influence, states of Eastern Europe joined.
+How did cooperation become closer step by step?
+
+**1950/51: Coal and Steel Community.** In German it is called the “Montanunion”; “Montan” means mining. Coal and steel were the raw materials of armament, that is, of making weapons. So France's foreign minister Robert Schuman proposed running them together: those who run them together can hardly build weapons against one another in secret. The Community was a common authority for this. Six states signed the treaty in 1951.
+
+**1957: Treaties of Rome.** The six states wanted to trade more with each other and become better off. So in Rome they founded the European Economic Community. It phased out **tariffs** between its members, that is, the charges on imported goods.
+
+**New members:** because the common market was a success, more states wanted to belong, for example the United Kingdom in 1973. After the end of their dictatorships, Greece, Spain and Portugal also wanted to secure their young democracies.
+
+**1993: European Union.** The states wanted to work together not only in trade but also in politics. For this they signed a treaty in the Dutch city of Maastricht in 1992. It created the EU in 1993.
+
+**1995: Three new members.** Austria, Finland and Sweden had belonged to no alliance in the Cold War. After it ended, joining was easier for them. They wanted to share in the common market and have a say in Europe.
+
+**2002: Euro.** Shared money was meant to make trade and travel easier. So euro **cash**, that is coins and notes, replaced the old currencies in many states.
+
+**2004: Eastern enlargement.** The **Eastern bloc**, the states under Soviet influence, no longer existed. Many states of Eastern Europe wanted to join the EU because they hoped for more security and prosperity. The old members wanted a peaceful, stable Europe and new markets.
+
+**2020: A state leaves.** In 2016 people in the United Kingdom voted on the EU. Many wanted to decide alone again about laws and immigration. So a narrow majority voted to leave. In 2020 the country left the EU.
+
+How did Schuman imagine the way to a united Europe? Read his sentence:
 
 > “Europe will not be made all at once, or according to a single plan. It will be built through concrete achievements which first create a de facto solidarity.”
 >
 > – Robert Schuman, Schuman Declaration, 9 May 1950, 1950
+
+Who wrote this sentence, for whom and with what aim? The source card answers these questions.
 
 Source card for the Schuman Declaration:
 - Question | Answer
@@ -75,10 +97,10 @@ Source card for the Schuman Declaration:
 - Who? | Robert Schuman, French foreign minister
 - When? | 9 May 1950
 - For whom? | For governments and the public in Europe
-- Why? | He wanted to link France and Germany so that war becomes impossible
+- Why? | He wanted to link France and Germany so that war is no longer possible
 - Relic (from the time) or tradition (told later)? | Relic: the text survives. 9 May is Europe Day today.
 
-The declaration is the source. That it was the beginning of integration is a later interpretation. The Soviet Union rejected the Schuman Plan and saw in the unification of the West a rival camp.
+The declaration itself is the source. That integration began with it is how people interpreted it only later.
 
 ### Practice
 
@@ -99,7 +121,7 @@ The declaration is the source. That it was the beginning of integration is a lat
 - Task: Put the steps of European integration in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Founding of the Coal and Steel Community, 2. Treaties of Rome, 3. Maastricht Treaty, 4. Euro as cash, 5. Many states join, mostly from Eastern Europe
-- Explanation: The Coal and Steel Community arose in 1951, the Treaties of Rome in 1957, the Maastricht Treaty in 1992 and the EU in 1993. Euro cash came in 2002, the eastern enlargement in 2004.
+- Explanation: The Coal and Steel Community arose in 1951 and the European Economic Community in 1957 through the Treaties of Rome. The Maastricht Treaty followed in 1992, the EU in 1993. Euro cash came in 2002, the eastern enlargement in 2004.
 - Link: [../?via=tutor#schritte-ordnen](../?via=tutor#schritte-ordnen)
 
 ### Exercise kohle-stahl
@@ -107,11 +129,11 @@ The declaration is the source. That it was the beginning of integration is a lat
 - Task: Why did integration begin with coal and steel of all things?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Coal and steel were Europe's most important exports. They earned the most money. – They were also important goods for trade. What decided it, though, was what they were needed for.
-  - ✗ The USA had demanded it. They wanted to steer Europe better that way. – The proposal came from France's foreign minister Schuman. The USA supported it but did not demand it.
-  - ✓ Weapons were made from them. Run together, arming was harder to hide. – This was meant to build trust between France and Germany.
+  - ✗ Coal and steel were Europe's most important exports. They earned the most money. – They were also traded. But what counted was what they were needed for.
+  - ✗ The USA had demanded it. They wanted to be able to steer Europe better in this way. – The proposal came from France's foreign minister Schuman. The USA supported it but did not demand it.
+  - ✓ Weapons were made from them. Run together, arming was harder to hide. – In this way trust was meant to grow between France and Germany.
 - Solution: Weapons were made from them. Run together, arming was harder to hide.
-- Explanation: The first step tied the armament raw materials together. Economic cooperation was meant to grow into political trust.
+- Explanation: The first step joined the raw materials needed for weapons. Cooperation in the economy was meant to grow into trust in politics.
 - Link: [../?via=tutor#kohle-stahl](../?via=tutor#kohle-stahl)
 
 ### Exercise solidaritaet
@@ -124,7 +146,7 @@ The declaration is the source. That it was the beginning of integration is a lat
   - ✗ Through a vote in which the Europeans decide on one state. – The declaration says nothing of a vote. Schuman is thinking of cooperation in practice.
   - ✗ Through pressure from the USA, which urges Europe towards unity. – Schuman spoke as France's foreign minister. The declaration names no pressure from outside.
 - Solution: Through single projects in which states work together in practice.
-- Explanation: The sentence describes a strategy: trust through shared tasks, not through a founding act.
+- Explanation: Schuman describes a way: trust is meant to grow through shared tasks, not through a single big decision.
 - Link: [../?via=tutor#solidaritaet](../?via=tutor#solidaritaet)
 
 ### Exercise nicht-gruender
@@ -145,11 +167,11 @@ The declaration is the source. That it was the beginning of integration is a lat
 - Task: Why could states of Eastern Europe join only in 2004 and not in the 1950s?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Their governments had not applied for membership before 2004. – After 1989 many states of Eastern Europe applied. An application alone was not enough, though.
-  - ✓ Until 1989 they stood in the Eastern bloc under Soviet influence. – The unification of the West and the division into blocs are linked. Only after the division ended could they meet the conditions.
-  - ✗ The EU took in new members only after euro cash was introduced. – The community had already grown in 1973, 1981 and 1986. Euro cash came only in 2002.
+  - ✗ Their governments had not applied for membership before 2004. – After 1989 many states of Eastern Europe applied. But an application alone was not enough.
+  - ✓ Until 1989 they stood in the Eastern bloc under Soviet influence. – The unification of the West and the division into blocs are linked. Only after the division had ended could these states join, if they met the conditions.
+  - ✗ The EU took in new members only after euro cash was introduced. – The Community had already grown in 1973, 1981 and 1986. Euro cash came only in 2002.
 - Solution: Until 1989 they stood in the Eastern bloc under Soviet influence.
-- Explanation: The Cold War divided Europe. The enlargement to the east was only possible after it ended.
+- Explanation: The Cold War divided Europe. That is why enlargement to the east was possible only after it had ended.
 - Link: [../?via=tutor#osten](../?via=tutor#osten)
 
 ### Exercise gruender-uk
@@ -157,5 +179,5 @@ The declaration is the source. That it was the beginning of integration is a lat
 - Task: The Schuman Declaration of 1950 founded the Coal and Steel Community.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Schuman made the proposal in 1950. The Coal and Steel Community was founded only in 1951, when six states signed the treaty. A declaration is an intention, a treaty binds the states.
+- Explanation: In 1950 Schuman only made the proposal. The Coal and Steel Community was founded only in 1951, when six states signed the treaty. A declaration shows an intention; only a treaty binds the states.
 - Link: [../?via=tutor#gruender-uk](../?via=tutor#gruender-uk)
