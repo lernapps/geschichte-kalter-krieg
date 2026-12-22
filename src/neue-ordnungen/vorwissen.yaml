@@ -2,11 +2,14 @@ title:
   de: Das brauchst du hier
   en: What you need here
 description:
-  de: "Kurze Wiederholung: Leben unter Kolonialherrschaft und der Welthandel seit 1492."
-  en: "A short recap: life under colonial rule and world trade since 1492."
+  de: "Kurze Wiederholung: Wie lebten die Menschen in den Kolonien, und wie entstand der Welthandel seit 1492?"
+  en: "A short recap: how did people live in the colonies, and how has world trade grown since 1492?"
 recap:
   - geschichte/leben-in-den-kolonien
   - geschichte/welthandel
+scope:
+  de: "Diese Seite wiederholt zwei Dinge. Erstens die Kolonialherrschaft: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Die Menschen in den Kolonien hatten wenig Rechte. Rohstoffe und Gewinne gingen vor allem an die Firmen und den Staat der Kolonialmacht. Zweitens den Welthandel: Nach 1492 entstanden Handelswege zwischen Europa, Amerika, Afrika und Asien. Schiffe brachten Waren und Pflanzen über die Meere. Europäer verschleppten Menschen aus Afrika als Sklaven nach Amerika. Ein Zeitstrahl zeigt 1957 (Ghana unabhängig, Römische Verträge), 1960 (Afrikajahr), 1993 (Europäische Union) und 2004 (Osterweiterung der EU)."
+  en: "This page recaps two things. First, colonial rule: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. The people in the colonies had few rights. Raw materials and profits mainly went to the firms and the state of the colonial power. Second, world trade: after 1492 trade routes arose between Europe, America, Africa and Asia. Ships carried goods and plants across the seas. Europeans took people from Africa by force to America as slaves. A timeline shows 1957 (Ghana independent, Treaties of Rome), 1960 (Year of Africa), 1993 (European Union) and 2004 (EU enlargement to the east)."
 blocks:
   - type: vue-component
     component: ZeitstrahlAnzeige
@@ -36,6 +39,9 @@ blocks:
             en: EU enlargement to the east
           jahr: 2004
       texte:
+        ausschnitt:
+          de: Ausschnitt
+          en: Close-up
         massstab:
           de: "Maßstab: eine Familie"
           en: "Scale: a family"
@@ -83,15 +89,23 @@ blocks:
       de: |
         Kannst du das schon? Dieses Kapitel baut darauf auf.
 
-        **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete. Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens. Die Menschen dort hatten wenig Rechte. Rohstoffe (Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden) und Gewinne gingen nach Europa.
+        **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete.
 
-        **Entstehung des Welthandels (Handel zwischen den Erdteilen):** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden. Kurz: Schiffe brachten Waren, Pflanzen und Menschen über die Meere. Daraus wuchs ein Handel, der Kontinente verband.
+        Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Rohstoffe sind Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden. Sie gingen nach Europa, und die Gewinne auch. Die Menschen in den Kolonien hatten dagegen wenig Rechte.
+
+        **Entstehung des Welthandels (Handel zwischen den Erdteilen):** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden.
+
+        Kurz: Europäische Händler und Herrscher wollten an begehrte Waren kommen und daran verdienen. Deshalb brachten ihre Schiffe Waren und Pflanzen über die Meere. Europäer verschleppten auch Menschen aus Afrika als Sklaven nach Amerika. So wuchs ein Handel, der Erdteile verband.
       en: |
         Can you do this already? This chapter builds on it.
 
-        **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies. In short: European states ruled large parts of Africa and Asia. The people there had few rights. Raw materials (substances such as cotton or ore from which goods are made) and profits went to Europe.
+        **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies.
 
-        **Emergence of global trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely. In short: ships carried goods, plants and people across the seas. From this grew a trade that connected continents.
+        In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The people in the colonies, however, had few rights.
+
+        **Emergence of world trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely.
+
+        In short: European traders and rulers wanted to get sought-after goods and earn money with them. So their ships carried goods and plants across the seas. Europeans also took people from Africa by force to America as slaves. In this way a trade grew that connected continents.
   - type: self-test
     question:
       de: Wem nutzte die Kolonialherrschaft vor allem wirtschaftlich?
@@ -102,25 +116,25 @@ blocks:
           en: The traders and rulers in the colonies.
         correct: false
         info:
-          de: Einige Einheimische verdienten mit, aber die großen Gewinne gingen woandershin.
-          en: Some locals earned a little, but the large profits went elsewhere.
+          de: "Ein paar Einheimische verdienten mit. Die großen Gewinne gingen aber nach Europa."
+          en: "Some local people earned a little. But the large profits went to Europe."
       - text:
           de: Den Firmen und dem Staat der Kolonialmacht.
           en: The firms and the state of the colonial power.
         correct: true
         info:
-          de: Rohstoffe und Gewinne gingen in das Land, das die Kolonie beherrschte.
-          en: Raw materials and profits went to the country that ruled the colony.
+          de: "Die Kolonialmacht wollte an den Kolonien verdienen. Deshalb gingen Rohstoffe und Gewinne an ihre Firmen und ihren Staat."
+          en: "The colonial power wanted to earn money from its colonies. So raw materials and profits went to its firms and its state."
       - text:
           de: Den Menschen in den Kolonien, über Straßen und Schulen.
           en: The people in the colonies, through roads and schools.
         correct: false
         info:
-          de: Straßen und Bahnen dienten meist dem Abtransport der Waren. Die Menschen vor Ort hatten wenig davon.
-          en: Roads and railways mostly served to carry goods away. The people there gained little.
+          de: "Straßen und Bahnen dienten meist dazu, Waren abzutransportieren. Die Menschen vor Ort hatten wenig davon."
+          en: "Roads and railways mostly served to carry goods away. The people there gained little."
     right:
       de: Gut. Du kannst weitermachen.
       en: Good. You can go on.
     wrong:
-      de: Lies den Text zur Kolonialherrschaft noch einmal. Dann geht es weiter.
-      en: Read the text on colonial rule once more. Then go on.
+      de: "Lies den Text zur Kolonialherrschaft noch einmal. Dann geht es weiter."
+      en: "Read the text on colonial rule once more. Then go on."

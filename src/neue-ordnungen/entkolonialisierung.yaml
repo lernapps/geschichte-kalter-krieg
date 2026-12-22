@@ -2,10 +2,13 @@ title:
   de: Vom Kolonialreich zu neuen Staaten
   en: From colonial empire to new states
 description:
-  de: An Beispielen erklären, wie Kolonien nach 1945 unabhängig wurden und welche Folgen das bis heute hat.
-  en: Explain with examples how colonies became independent after 1945 and what the consequences are to this day.
+  de: "An Beispielen erklären, wie Kolonien nach 1945 unabhängig wurden und welche Folgen bis heute zu spüren sind."
+  en: "Explain with examples how colonies became independent after 1945 and which consequences can still be felt today."
 competencies:
   - entkolonialisierung
+scope:
+  de: "Die Seite erklärt die Entkolonialisierung: Kolonien wurden unabhängige Staaten, vor allem zwischen 1945 und 1975. Gründe: Der Zweite Weltkrieg hatte Großbritannien, Frankreich und die Niederlande geschwächt. Die Kolonialmächte wollten ihre Kolonien wegen Rohstoffen, Macht und Ansehen oft behalten. Unabhängigkeitsbewegungen wollten selbst regieren und über die Reichtümer ihres Landes entscheiden. Die UNO erkannte das Recht auf Selbstbestimmung an; ihre Erklärung von 1960 (Resolution 1514) war kein Befehl, gab den Bewegungen aber ein Recht, auf das sie sich berufen konnten. Die Sowjetunion lehnte Kolonialherrschaft offen ab und wollte so Verbündete gewinnen. Die USA enthielten sich 1960, auch weil Kolonialmächte ihre Verbündeten waren. Beide Blöcke warben um die neuen Staaten. Beispiele: Indien und Pakistan 1947, Ghana 1957 durch Streiks, Wahlen und Verhandlungen (Kwame Nkrumah), das Afrikajahr 1960 mit 17 Staaten, Algerien 1962 nach einem Krieg seit 1954 (die meisten Algerier hatten weniger Rechte als die französischen Siedler; Frankreich gab auch wegen der Kosten des Krieges nach), Angola und Mosambik 1975, Namibia 1990. Folgen: Grenzen aus der Kolonialzeit, Abhängigkeit von wenigen Rohstoffen, Diktaturen und Bürgerkriege in vielen Staaten, auch weil Grenzen streitende Völker zusammenfassten und die Menschen vorher kaum mitregieren durften. 1955 Konferenz von Bandung mit 29 Staaten, 1961 Bewegung der Blockfreien. Quellen: Nkrumahs Rede 1957 und ein Foto von 1958, das ihn bei US-Präsident Eisenhower zeigt."
+  en: "The page explains decolonisation: colonies became independent states, mainly between 1945 and 1975. Reasons: the Second World War had weakened Britain, France and the Netherlands. The colonial powers often wanted to keep their colonies because of raw materials, power and prestige. Independence movements wanted to govern themselves and decide about the riches of their country. The UN recognised the right to self-determination; its declaration of 1960 (Resolution 1514) was not an order but gave the movements a right they could appeal to. The Soviet Union openly rejected colonial rule and wanted to win allies in this way. The USA abstained in 1960, partly because colonial powers were its allies. Both blocs courted the new states. Examples: India and Pakistan 1947, Ghana 1957 through strikes, elections and negotiations (Kwame Nkrumah), the Year of Africa 1960 with 17 states, Algeria 1962 after a war since 1954 (most Algerians had fewer rights than the French settlers; France gave way partly because of the cost of the war), Angola and Mozambique 1975, Namibia 1990. Consequences: borders from the colonial era, dependence on a few raw materials, dictatorships and civil wars in many states, partly because borders joined rival peoples and people had hardly been allowed to share in government before. 1955 Bandung Conference with 29 states, 1961 Non-Aligned Movement. Sources: Nkrumah's speech of 1957 and a photo of 1958 showing him with US President Eisenhower."
 blocks:
   - type: section
     id: einstieg
@@ -16,20 +19,24 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wer bestimmte nach 1945 die Welt mit – und wie änderte sich das?**
+            **Leitfrage: Wer bestimmte nach 1945 mit, was in der Welt geschah – und wie änderte sich das?**
 
-            Bisher kennst du zwei Großmächte, die die Welt prägten: die USA und die Sowjetunion. Auf dieser Seite lernst du eine dritte Veränderung: Du kannst an Beispielen erklären, wie eine Kolonie nach 1945 unabhängig wurde und welche Folgen das bis heute hat.
+            Bisher kennst du zwei Großmächte, die die Welt prägten: die USA und die Sowjetunion. Zur gleichen Zeit änderte sich noch etwas: Viele Kolonien wurden eigene Staaten und wollten nun selbst mitreden.
+
+            Auf dieser Seite lernst du, an Beispielen zu erklären, wie eine Kolonie nach 1945 unabhängig wurde und welche Folgen bis heute zu spüren sind.
           en: |
-            **Key question: Who helped to shape the world after 1945 – and how did that change?**
+            **Key question: Who had a say in what happened in the world after 1945 – and how did that change?**
 
-            So far you know two great powers that shaped the world: the USA and the Soviet Union. On this page you learn a third change: you can explain with examples how a colony became independent after 1945 and what the consequences are to this day.
+            So far you know two great powers that shaped the world: the USA and the Soviet Union. At the same time something else changed: many colonies became states of their own and now wanted to have a say themselves.
+
+            On this page you learn to explain with examples how a colony became independent after 1945 and which consequences can still be felt today.
       - type: definition
         term:
           de: Entkolonialisierung
           en: Decolonisation
         explanation:
-          de: Der Prozess, in dem Kolonien unabhängige Staaten wurden. Er geschah vor allem zwischen 1945 und 1975, einzelne Kolonien wurden bis 1990 frei.
-          en: The process in which colonies became independent states. It happened mainly between 1945 and 1975, some colonies became free up to 1990.
+          de: "Der Vorgang, in dem Kolonien unabhängige Staaten wurden. Das geschah vor allem zwischen 1945 und 1975. Einzelne Kolonien wurden erst bis 1990 frei."
+          en: "The process in which colonies became independent states. It happened mainly between 1945 and 1975. Some colonies did not become free until as late as 1990."
       - type: definition
         term:
           de: Kolonie
@@ -52,8 +59,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Schalte die Karte durch. **Orange** sind Kolonien, die anderen Farben sind neue Staaten nach dem Jahr ihrer Unabhängigkeit. Ein dicker Rand zeigt die neue Welle. Die Karte ist grob: Sie zeigt die heutigen Grenzen, nicht die damaligen."
-          en: "Switch through the map. **Orange** are colonies, the other colours are new states by the year of their independence. A thick border shows the new wave. The map is rough: it shows today's borders, not the borders of the time."
+          de: "Welche Länder waren noch Kolonien, und wann wurden sie unabhängig? Das zeigt die Karte, wenn du sie durchschaltest. **Orange** sind Kolonien. Die anderen Farben sind neue Staaten, sortiert nach dem Jahr ihrer Unabhängigkeit. Ein dicker Rand zeigt, was neu dazukam. Die Karte ist grob, denn sie zeigt die heutigen Grenzen, nicht die damaligen."
+          en: "Which countries were still colonies, and when did they become independent? The map shows this when you switch through it. **Orange** areas are colonies. The other colours are new states, sorted by the year of their independence. A thick border shows what is new. The map is rough, because it shows today's borders, not the borders of the time."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -167,13 +174,41 @@ blocks:
       - type: text
         text:
           de: |
-            Der Zweite Weltkrieg hatte die Kolonialmächte Großbritannien, Frankreich und die Niederlande geschwächt. In den Kolonien wuchsen **Unabhängigkeitsbewegungen**: Gruppen, die für eine eigene Regierung kämpften. Die **UNO** (Vereinte Nationen, der Zusammenschluss fast aller Staaten) verankerte das Recht auf Selbstbestimmung.
+            Warum wurden so viele Kolonien gerade nach 1945 unabhängig? Dafür gab es mehrere Gründe, und jeder Beteiligte hatte eigene Ziele.
 
-            Die Sowjetunion lehnte die Kolonialherrschaft offen ab. Die USA waren zurückhaltender: Bei der UN-Erklärung von 1960, einer **Resolution** (einem Beschluss der UNO), enthielten sich die USA und mehrere Kolonialmächte. Beide Blöcke warben im Kalten Krieg um die neuen Staaten.
+            **Die Kolonialmächte** Großbritannien, Frankreich und die Niederlande wollten ihre Kolonien oft behalten, weil diese Rohstoffe, Macht und Ansehen brachten. Der Zweite Weltkrieg hatte sie aber geschwächt. Deshalb fehlten ihnen Geld und Kraft, um die Herrschaft überall durchzusetzen.
+
+            **Die Menschen in den Kolonien** wollten nicht länger von Fremden regiert werden. Sie wollten selbst über ihre Gesetze und die Reichtümer ihres Landes entscheiden. Deshalb wuchsen **Unabhängigkeitsbewegungen**: Gruppen, die für eine eigene Regierung kämpften.
+
+            **Die UNO** (Vereinte Nationen, der Zusammenschluss fast aller Staaten) erkannte das Recht auf Selbstbestimmung an. Darauf konnten sich die Bewegungen berufen.
+
+            **Die Sowjetunion** lehnte die Kolonialherrschaft offen ab. Damit wollte sie auch den Westen schwächen und neue Verbündete gewinnen.
+
+            **Die USA** waren vorsichtiger, weil Kolonialmächte wie Großbritannien und Frankreich ihre Verbündeten waren.
+
+            Das zeigte sich 1960. Die UNO beschloss damals eine Erklärung gegen die Kolonialherrschaft. So ein Beschluss der UNO heißt **Resolution**. Die USA und mehrere Kolonialmächte stimmten weder dafür noch dagegen: Sie enthielten sich.
+
+            Trotzdem warben im Kalten Krieg beide Blöcke um die neuen Staaten, denn jeder wollte sie auf seiner Seite haben.
+
+            Was genau stand in der Erklärung der UNO? Lies einen Satz daraus:
           en: |
-            The Second World War had weakened the colonial powers Britain, France and the Netherlands. In the colonies **independence movements** grew: groups that fought for their own government. The **UN** (United Nations, the union of almost all states) anchored the right to self-determination.
+            Why did so many colonies become independent just after 1945? There were several reasons, and everyone involved had their own aims.
 
-            The Soviet Union openly rejected colonial rule. The USA was more reserved: on the UN declaration of 1960, a **resolution** (a decision of the UN), the USA and several colonial powers abstained. Both blocs courted the new states in the Cold War.
+            **The colonial powers** Britain, France and the Netherlands often wanted to keep their colonies, because these brought raw materials, power and prestige. But the Second World War had weakened them. So they lacked the money and strength to enforce their rule everywhere.
+
+            **The people in the colonies** no longer wanted to be ruled by foreigners. They wanted to decide for themselves about their laws and the riches of their country. So **independence movements** grew: groups that fought for their own government.
+
+            **The UN** (United Nations, the union of almost all states) recognised the right to self-determination. The movements could appeal to it.
+
+            **The Soviet Union** openly rejected colonial rule. In this way it also wanted to weaken the West and win new allies.
+
+            **The USA** was more careful, because colonial powers such as Britain and France were its allies.
+
+            This showed in 1960. The UN then passed a declaration against colonial rule. Such a decision of the UN is called a **resolution**. The USA and several colonial powers voted neither for nor against it: they abstained.
+
+            Nevertheless, in the Cold War both blocs courted the new states, because each wanted them on its side.
+
+            What exactly did the UN declaration say? Read one sentence from it:
       - type: quote
         text:
           de: „Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts bestimmen sie frei ihren politischen Status und gestalten frei ihre wirtschaftliche, soziale und kulturelle Entwicklung.“
@@ -191,13 +226,29 @@ blocks:
       - type: text
         text:
           de: |
-            Zwei Wege zur Unabhängigkeit: **Ghana**, bis 1957 die britische Kolonie Goldküste, erreichte sie durch Streiks, Wahlen und Verhandlungen. Der Politiker Kwame Nkrumah führte die Bewegung. **Algerien** war für Frankreich ein Teil des eigenen Landes. Dort gab es von 1954 bis 1962 einen Krieg, bis Algerien unabhängig wurde.
+            Wie wurde eine Kolonie zu einem Staat? Zwei Beispiele zeigen zwei Wege.
 
-            Schon 1947 waren Indien und Pakistan von Großbritannien unabhängig geworden. 1960 folgte das **Afrikajahr**: 17 Staaten Afrikas wurden in einem Jahr frei.
+            **Ghana** hieß als britische Kolonie Goldküste. Unter der Führung des Politikers Kwame Nkrumah streikten viele Menschen, gingen zur Wahl und verlangten die Unabhängigkeit. Großbritannien verhandelte, denn gegen eine so starke Bewegung ließ sich die Herrschaft nur schwer halten. So wurde Ghana 1957 unabhängig.
+
+            **Algerien** war für Frankreich ein Teil des eigenen Landes, und viele französische Siedler lebten dort. Deshalb wollte Frankreich Algerien nicht hergeben. Die meisten Algerier hatten aber weniger Rechte als die Siedler. Deshalb wollten sie frei sein.
+
+            Es kam zu einem Krieg von 1954 bis 1962. Er kostete viele Menschenleben und viel Geld, und auch in Frankreich wuchs der Widerstand gegen ihn. Deshalb gab Frankreich schließlich nach, und Algerien wurde unabhängig.
+
+            Ghana und Algerien waren nicht allein. Schon 1947 waren Indien und Pakistan von Großbritannien unabhängig geworden. 1960 wurden dann 17 Staaten Afrikas in einem einzigen Jahr frei. Deshalb heißt es das **Afrikajahr**.
+
+            Wie klang die Freude über die Unabhängigkeit? Das zeigt Nkrumahs Rede:
           en: |
-            Two paths to independence: **Ghana**, until 1957 the British colony Gold Coast, reached it through strikes, elections and negotiations. The politician Kwame Nkrumah led the movement. **Algeria** was for France a part of its own country. There was a war there from 1954 to 1962 until Algeria became independent.
+            How did a colony become a state? Two examples show two paths.
 
-            Already in 1947 India and Pakistan had become independent from Britain. In 1960 came the **Year of Africa**: 17 states of Africa became free in a single year.
+            **Ghana** was called the Gold Coast when it was a British colony. Led by the politician Kwame Nkrumah, many people went on strike, voted in elections and demanded independence. Britain negotiated, because its rule was hard to maintain against such a strong movement. So Ghana became independent in 1957.
+
+            **Algeria** was, for France, a part of its own country, and many French settlers lived there. That is why France did not want to give Algeria up. But most Algerians had fewer rights than the settlers. So they wanted to be free.
+
+            The result was a war from 1954 to 1962. It cost many lives and a great deal of money, and opposition to it grew in France too. So France finally gave way, and Algeria became independent.
+
+            Ghana and Algeria were not alone. India and Pakistan had already become independent from Britain in 1947. Then, in 1960, 17 states of Africa became free in a single year. That is why it is called the **Year of Africa**.
+
+            How did the joy about independence sound? Nkrumah's speech shows it:
       - type: quote
         text:
           de: „Endlich ist der Kampf vorbei! Und so ist Ghana, euer geliebtes Land, für immer frei.“
@@ -212,6 +263,10 @@ blocks:
           de: "Redeausschnitt, vielfach wiedergegeben; deutsche Fassung: eigene Übersetzung"
           en: Extract of the speech, widely reproduced
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer spricht hier, zu wem und warum? Und woher kennen wir die Worte? Das Quellenkärtchen beantwortet diese Fragen."
+          en: "Who is speaking here, to whom and why? And how do we know the words? The source card answers these questions."
       - type: table
         caption:
           de: Quellenkärtchen zu Nkrumahs Rede
@@ -241,8 +296,8 @@ blocks:
               en: For the people of Ghana and for the world
           - - de: Warum?
               en: Why?
-            - de: Er wollte die Unabhängigkeit als Sieg feiern
-              en: He wanted to celebrate independence as a victory
+            - de: "Er wollte den Sieg feiern"
+              en: "He wanted to celebrate victory"
           - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
               en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Wortlaut ist durch Mitschnitte und Berichte belegt."
@@ -262,18 +317,26 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de: "Das Foto zeigt, wie ein neuer Staat auftrat: Nkrumah besuchte 1958 den US-Präsidenten. Im Kalten Krieg warben beide Blöcke um solche Staaten."
-          en: "The photo shows how a new state appeared: in 1958 Nkrumah visited the US president. In the Cold War both blocs courted such states."
+          de: "Wie trat ein neuer Staat in der Welt auf? Das Foto zeigt es: Nkrumah besuchte 1958 den Präsidenten der USA. Ghana wollte als eigener Staat ernst genommen werden und Partner finden. Die USA wollten den neuen Staat für den Westen gewinnen, denn im Kalten Krieg warben beide Blöcke um solche Staaten."
+          en: "How did a new state appear in the world? The photo shows it: in 1958 Nkrumah visited the president of the USA. Ghana wanted to be taken seriously as a state of its own and to find partners. The USA wanted to win the new state for the West, because in the Cold War both blocs courted such states."
       - type: text
         text:
           de: |
-            **Folgen bis heute:** Die Grenzen der neuen Staaten stammten aus der Kolonialzeit und zerschnitten oft Völker. Viele Wirtschaften lieferten vor allem **Rohstoffe**, zum Beispiel Erz oder Kaffee, und verdienten daran wenig. Viele Staaten erlebten Diktaturen und Bürgerkriege.
+            **Folgen bis heute:** Mit der Unabhängigkeit waren die Probleme nicht vorbei. Die Kolonialmächte hatten Grenzen nach ihren eigenen Interessen gezogen. Die neuen Staaten übernahmen diese Grenzen, obwohl sie oft Völker trennten.
 
-            Einige Staaten gingen einen „dritten Weg“, neben den beiden Blöcken. 1955 trafen sich in **Bandung** (Indonesien) 29 Staaten Asiens und Afrikas. Viele wollten keinem Block angehören. Daraus entstand 1961 die Bewegung der **Blockfreien**: Staaten, die zu keinem der beiden Blöcke gehören.
+            Auch die Wirtschaft änderte sich nur langsam. Die Kolonialmächte hatten die Kolonien vor allem zum Liefern von **Rohstoffen** genutzt, zum Beispiel von Erz oder Kaffee. Deshalb verkauften viele neue Staaten weiter vor allem Rohstoffe und verdienten daran wenig.
+
+            In vielen Staaten kam es außerdem zu Diktaturen oder Bürgerkriegen. Dafür gab es mehrere Gründe. Die Grenzen führten oft Völker in einem Staat zusammen, die um die Macht stritten. Und die Kolonialmächte hatten die Menschen kaum mitregieren lassen. Deshalb fehlten vielen neuen Staaten eingeübte Regeln, um Streit friedlich zu lösen.
+
+            **Ein dritter Weg:** Viele neue Staaten wollten nicht gleich wieder von Mächtigen abhängig werden. Sie wollten auch nicht in den Streit zwischen Westen und Osten hineingezogen werden. 1955 trafen sich in **Bandung** (Indonesien) 29 Staaten Asiens und Afrikas. Viele von ihnen wollten keinem Block angehören. Daraus entstand 1961 die Bewegung der **Blockfreien**: Staaten, die zu keinem der beiden Blöcke gehören.
           en: |
-            **Consequences to this day:** The borders of the new states came from the colonial era and often cut across peoples. Many economies mainly supplied **raw materials**, for example ore or coffee, and earned little from them. Many states experienced dictatorships and civil wars.
+            **Consequences to this day:** Independence did not end the problems. The colonial powers had drawn borders to suit their own interests. The new states took over these borders, although they often divided peoples.
 
-            Some states took a “third way”, beside the two blocs. In 1955, 29 states of Asia and Africa met in **Bandung** (Indonesia). Many did not want to belong to a bloc. In 1961 this grew into the Non-Aligned Movement: states that belong to neither of the two blocs.
+            The economy also changed only slowly. The colonial powers had used the colonies mainly to supply **raw materials**, for example ore or coffee. So many new states went on selling mainly raw materials and earned little from them.
+
+            Many states also experienced dictatorships or civil wars. There were several reasons for this. The borders often brought together in one state peoples who fought each other for power. And the colonial powers had hardly let the people share in government. So many new states lacked well-practised rules for settling disputes peacefully.
+
+            **A third way:** many new states did not want to become dependent on powerful countries again straight away. Nor did they want to be drawn into the quarrel between West and East. In 1955, 29 states of Asia and Africa met in **Bandung** (Indonesia). Many of them did not want to belong to a bloc. In 1961 this grew into the **Non-Aligned** Movement: states that belong to neither of the two blocs.
   - type: section
     id: uebung
     title:
@@ -291,32 +354,32 @@ blocks:
               en: The colonial powers mostly gave up their colonies willingly.
             correct: false
             info:
-              de: Oft gaben sie erst nach Druck oder Krieg nach, so in Algerien. Gefragt waren Gründe für die Unabhängigkeit.
-              en: They often gave way only after pressure or war, as in Algeria. The question asked for causes of independence.
+              de: "Die Kolonialmächte gaben oft erst nach Druck oder Krieg nach, so in Algerien. Das war also meist nicht freiwillig."
+              en: "The colonial powers often gave way only after pressure or war, as in Algeria. So it was mostly not willingly."
           - text:
               de: Der Krieg hatte Geld und Macht der Kolonialmächte verringert.
               en: The war had reduced the money and power of the colonial powers.
             correct: true
             info:
-              de: Großbritannien, Frankreich und die Niederlande konnten ihre Kolonien nur noch schwer halten.
-              en: Britain, France and the Netherlands could hardly hold their colonies any more.
+              de: "Weil Geld und Kraft fehlten, konnten Großbritannien, Frankreich und die Niederlande ihre Kolonien nur noch schwer halten."
+              en: "Because money and strength were lacking, Britain, France and the Netherlands could hardly hold on to their colonies any more."
           - text:
               de: Die USA und die Sowjetunion teilten die Kolonien unter sich auf.
               en: The USA and the Soviet Union divided the colonies between them.
             correct: false
             info:
-              de: Beide Großmächte warben um die neuen Staaten, aber die Kolonien wurden eigene Staaten. Sie wurden nicht aufgeteilt.
-              en: Both great powers courted the new states, but the colonies became states of their own. They were not divided up.
+              de: "Die USA und die Sowjetunion warben um die neuen Staaten. Sie teilten die Kolonien aber nicht auf, sondern die Kolonien wurden eigene Staaten."
+              en: "The USA and the Soviet Union courted the new states. But they did not divide up the colonies; the colonies became states of their own."
           - text:
               de: Bewegungen vor Ort forderten das Recht auf Selbstbestimmung.
               en: Movements on the spot demanded the right to self-determination.
             correct: true
             info:
-              de: Sie nutzten Streiks, Wahlen oder bewaffneten Kampf.
-              en: They used strikes, elections or armed struggle.
+              de: "Die Menschen wollten selbst regieren. Dafür streikten sie, gingen zur Wahl oder kämpften mit Waffen."
+              en: "The people wanted to govern themselves. To get there they went on strike, voted or fought with weapons."
         explanation:
-          de: "Mehrere Ursachen wirkten zusammen: Die Kolonialmächte waren geschwächt, und Bewegungen vor Ort forderten Freiheit. Dazu kam das Recht auf Selbstbestimmung, das die UNO anerkannte."
-          en: "Several causes worked together: the colonial powers were weakened and movements on the spot demanded freedom. In addition came the right to self-determination, which the UN recognised."
+          de: "Mehrere Ursachen wirkten zusammen: Die Kolonialmächte waren geschwächt, und die Menschen in den Kolonien forderten Freiheit. Dabei konnten sie sich auf das Recht auf Selbstbestimmung berufen, das die UNO anerkannte."
+          en: "Several causes worked together: the colonial powers were weakened, and the people in the colonies demanded freedom. In doing so they could appeal to the right to self-determination, which the UN recognised."
       - type: matching
         id: beispiele
         text:
@@ -347,13 +410,13 @@ blocks:
           - de: 1975 nach einem Krieg gegen Portugal
             en: 1975 after a war against Portugal
         explanation:
-          de: "Die Wege waren verschieden: Verhandlungen und Wahlen in Ghana, ein langer Krieg in Algerien, die Teilung des britischen Indiens 1947. Das prägte die Staaten danach."
-          en: "The paths differed: negotiations and elections in Ghana, a long war in Algeria, the division of British India in 1947. That shaped the states afterwards."
+          de: "Die Wege waren verschieden: In Ghana gab es Verhandlungen und Wahlen, in Algerien einen langen Krieg. Britisch-Indien wurde 1947 in Indien und Pakistan geteilt. Diese Wege prägten die Staaten auch danach."
+          en: "The paths differed: Ghana had negotiations and elections, Algeria a long war. British India was divided into India and Pakistan in 1947. These paths continued to shape the states afterwards."
       - type: single-choice
         id: un-quelle
         text:
-          de: Lies die Erklärung der UNO von 1960. Was bewirkte sie in der Praxis?
-          en: Read the declaration of the UN from 1960. What did it achieve in practice?
+          de: "Lies den Satz aus der Erklärung der UNO von 1960. Was bewirkte die Erklärung in der Praxis?"
+          en: "Read the sentence from the UN declaration of 1960. What did the declaration achieve in practice?"
         material:
           - type: quote
             text:
@@ -375,22 +438,22 @@ blocks:
               en: It obliged the colonial powers to release their colonies within a few years.
             correct: false
             info:
-              de: Der Text nennt keine Frist und keine Strafe. Die Kolonialmächte konnten sich enthalten oder widersprechen.
-              en: The text sets no deadline and no penalty. The colonial powers could abstain or object.
+              de: "Der Text nennt keine Frist und keine Strafe. Die Kolonialmächte konnten sich enthalten oder widersprechen."
+              en: "The text sets no deadline and no penalty. The colonial powers could abstain or object."
           - text:
               de: Sie schickte UN-Truppen in die Kolonien, um die Herrschaft zu beenden.
               en: It sent UN troops into the colonies to end the rule.
             correct: false
             info:
-              de: Eine Erklärung der UNO ist keine Armee. Der Text spricht von Rechten, nicht von Truppen.
-              en: A UN declaration is not an army. The text speaks of rights, not of troops.
+              de: "Eine Erklärung der UNO ist keine Armee. Der Text spricht von Rechten, nicht von Truppen."
+              en: "A UN declaration is not an army. The text speaks of rights, not of troops."
           - text:
               de: Sie gab den Unabhängigkeitsbewegungen ein Recht, auf das sie sich berufen konnten.
               en: It gave the independence movements a right they could appeal to.
             correct: true
             info:
-              de: Die Erklärung beendete die Kolonialherrschaft nicht selbst, erhöhte aber den Druck auf die Kolonialmächte.
-              en: The declaration did not end colonial rule itself, but it raised the pressure on the colonial powers.
+              de: "Die Erklärung beendete die Kolonialherrschaft nicht selbst. Sie erhöhte aber den Druck auf die Kolonialmächte, weil die Bewegungen nun das Recht auf ihrer Seite hatten."
+              en: "The declaration did not end colonial rule itself. But it raised the pressure on the colonial powers, because the movements now had the law on their side."
           - text:
               de: Sie legte fest, welche Grenzen die neuen Staaten bekommen sollten.
               en: It fixed which borders the new states should get.
@@ -399,8 +462,8 @@ blocks:
               de: Von Grenzen spricht der Absatz nicht. Er nennt politischen Status und Entwicklung.
               en: The paragraph does not speak of borders. It names political status and development.
         explanation:
-          de: Die Erklärung ist kein Befehl, sondern ein Maßstab. Ihr Gewicht liegt im Recht und im Ansehen, auf das sich Bewegungen berufen konnten.
-          en: The declaration is not an order but a yardstick. Its weight lies in law and reputation, which movements could call upon.
+          de: "Die Erklärung ist kein Befehl, sondern ein Maßstab: Sie sagt, was richtig sein soll. Darauf konnten sich die Bewegungen berufen."
+          en: "The declaration is not an order but a yardstick: it says what is to count as right. The movements could appeal to it."
       - type: single-choice
         id: foto-1958
         text:
@@ -426,8 +489,8 @@ blocks:
               en: Ghana asked the USA to admit it to NATO.
             correct: false
             info:
-              de: Ghana gehörte keinem Bündnis an. Das Foto zeigt einen Staatsbesuch, keinen Beitritt.
-              en: Ghana belonged to no alliance. The photo shows a state visit, not a joining.
+              de: "Ghana gehörte keinem Bündnis an. Das Foto zeigt einen Staatsbesuch, keinen Beitritt."
+              en: "Ghana belonged to no alliance. The photo shows a state visit, not the joining of an alliance."
           - text:
               de: Die USA kamen zur Feier, weil sie Ghanas Unabhängigkeit erzwungen hatten.
               en: The USA came to the celebration because they had forced Ghana's independence.
@@ -447,11 +510,11 @@ blocks:
               en: The USA courted the new state as a partner in the Cold War.
             correct: true
             info:
-              de: Beide Blöcke wollten neue Staaten für sich gewinnen. Ghana wurde als eigener Staat empfangen.
-              en: Both blocs wanted to win new states for themselves. Ghana was received as a state of its own.
+              de: "Beide Blöcke wollten neue Staaten für sich gewinnen. Deshalb empfingen die USA den Regierungschef des neuen Staates Ghana."
+              en: "Both blocs wanted to win new states for themselves. That is why the USA received the head of government of the new state of Ghana."
         explanation:
-          de: Ein Foto zeigt eine Szene. Was sie bedeutet, erschließt man mit Wissen über die Zeit.
-          en: A photo shows a scene. What it means is worked out with knowledge of the time.
+          de: "Ein Foto zeigt nur eine Szene. Was sie bedeutet, erkennst du erst, wenn du etwas über die Zeit weißt."
+          en: "A photo only shows one scene. You can only tell what it means if you know something about the time."
       - type: ordering
         id: unabhaengig
         text:
@@ -482,29 +545,29 @@ blocks:
               en: The new states soon became stable democracies.
             correct: false
             info:
-              de: Viele neue Staaten erlebten Diktaturen und Bürgerkriege. Manche Demokratien hielten, andere nicht.
-              en: Many new states experienced dictatorships and civil wars. Some democracies lasted, others did not.
+              de: "Viele neue Staaten erlebten Diktaturen und Bürgerkriege. Manche Demokratien hielten, andere nicht."
+              en: "Many new states experienced dictatorships and civil wars. Some democracies lasted, others did not."
           - text:
               de: Viele Grenzen stammen aus der Kolonialzeit und trennen Völker.
               en: Many borders come from the colonial era and divide peoples.
             correct: true
             info:
-              de: Die Kolonialmächte zogen Grenzen nach eigenen Interessen. Das kann Streit und Konflikte begünstigen.
-              en: The colonial powers drew borders to suit their own interests. This can favour dispute and conflict.
+              de: "Die Kolonialmächte zogen Grenzen nach ihren eigenen Interessen. Weil diese Grenzen blieben, kann es bis heute Streit geben."
+              en: "The colonial powers drew borders to suit their own interests. Because these borders stayed, there can still be conflict today."
           - text:
               de: Die Kolonialzeit hinterließ in den neuen Staaten eine vielseitige Wirtschaft.
               en: The colonial era left the new states with a varied economy.
             correct: false
             info:
-              de: Viele Wirtschaften lieferten vor allem Rohstoffe und verdienten wenig daran.
-              en: Many economies mainly supplied raw materials and earned little from them.
+              de: "Die Kolonialmächte brauchten vor allem Rohstoffe. Deshalb lieferten viele Länder auch später vor allem Rohstoffe und verdienten wenig daran."
+              en: "The colonial powers mainly needed raw materials. So many countries later still mainly supplied raw materials and earned little from them."
           - text:
               de: Manche Länder leben vom Verkauf weniger Rohstoffe, wie schon in der Kolonialzeit.
               en: Some countries live from selling a few raw materials, as in the colonial era.
             correct: true
             info:
-              de: Das stammt aus der Kolonialwirtschaft. Schwankende Preise treffen solche Länder hart.
-              en: This goes back to the colonial economy. Changing prices hit such countries hard.
+              de: "Das stammt aus der Wirtschaft der Kolonialzeit. Sinkt der Preis eines Rohstoffs, trifft das solche Länder hart."
+              en: "This goes back to the economy of the colonial era. If the price of a raw material falls, it hits such countries hard."
         explanation:
-          de: Die Unabhängigkeit beendete die Herrschaft, aber nicht sofort ihre Folgen für Grenzen, Wirtschaft und Politik.
-          en: Independence ended the rule, but not at once its consequences for borders, economy and politics.
+          de: "Die Unabhängigkeit beendete die Kolonialherrschaft. Ihre Folgen für Grenzen, Wirtschaft und Politik blieben aber noch lange."
+          en: "Independence ended colonial rule. But its consequences for borders, economy and politics remained for a long time."

@@ -2,12 +2,21 @@ title:
   de: Das brauchst du hier
   en: What you need here
 description:
-  de: "Kurze Wiederholung: Wie der Kalte Krieg entstand und wie 1949 zwei deutsche Staaten entstanden."
-  en: "A short recap: how the Cold War began and how two German states came into being in 1949."
+  de: "Kurze Wiederholung: Wie begann der Kalte Krieg, und wie kam es 1949 zu zwei deutschen Staaten?"
+  en: "A short recap: how did the Cold War begin, and how did two German states come into being in 1949?"
 recap:
   - geschichte/kalter-krieg
   - geschichte/doppelte-staatsgruendung
+scope:
+  de: |
+    Die Seite wiederholt, was das Kapitel voraussetzt. Die USA und die Sowjetunion kämpften im Zweiten Weltkrieg gemeinsam gegen NS-Deutschland. Nach 1945 stritten sie über die Zukunft Europas: Die USA wollten freie Wahlen und Marktwirtschaft, die Sowjetunion wollte nach dem Überfall im Krieg Nachbarstaaten mit kommunistischen Regierungen (kommunistisch: eine Partei lenkt Staat und Wirtschaft). So entstand der Kalte Krieg mit zwei Blöcken. Deutschland war in vier Besatzungszonen geteilt. Weil sich die Siegermächte nicht einigten, wurde 1949 aus den drei Westzonen die Bundesrepublik (Mai) und aus der sowjetischen Zone die DDR (Oktober). Ein Zeitstrahl zeigt 1945, 1949 und 1991, das Ende der Sowjetunion.
+  en: |
+    The page recaps what the chapter builds on. The USA and the Soviet Union fought together against Nazi Germany in the Second World War. After 1945 they argued about the future of Europe: the USA wanted free elections and a market economy, and the Soviet Union, having been invaded in the war, wanted neighbouring states with communist governments (communist: one party directs state and economy). So the Cold War with its two blocs began. Germany was divided into four occupation zones. Because the victorious powers could not agree, in 1949 the three western zones became the Federal Republic (May) and the Soviet zone became the GDR (October). A timeline shows 1945, 1949 and 1991, the end of the Soviet Union.
 blocks:
+  - type: text
+    text:
+      de: "Wann fand der Kalte Krieg statt? Das zeigt dir der Zeitstrahl."
+      en: "When did the Cold War take place? The timeline shows you."
   - type: vue-component
     component: ZeitstrahlAnzeige
     props:
@@ -71,6 +80,9 @@ blocks:
         davor:
           de: "Davor schon eingetragen:"
           en: "Already marked before:"
+        ausschnitt:
+          de: Ausschnitt
+          en: Close-up
     nojs:
       de: "Zeitstrahl von 1945 bis 1991 mit vier Kästchen für die Jahrzehnte. Eingetragen: 1945 Ende des Zweiten Weltkriegs, 1949 zwei deutsche Staaten, 1991 Ende der Sowjetunion."
       en: "Timeline from 1945 to 1991 with boxes for the decades. Marked: 1945 end of the Second World War, 1949 two German states, 1991 end of the Soviet Union."
@@ -79,15 +91,27 @@ blocks:
       de: |
         Kannst du das schon? Dieses Kapitel baut darauf auf.
 
-        **Entstehung des Kalten Krieges:** Ich kann erklären, wie nach 1945 der Kalte Krieg zwischen den USA und der Sowjetunion entstand und die Welt in zwei Blöcke teilte. Kurz: Die USA und die Sowjetunion hatten gemeinsam gegen NS-Deutschland, das Deutschland unter Hitler, gekämpft. Danach stritten sie über die Zukunft Europas. Die USA wollten freie Wahlen und Marktwirtschaft, also Handel ohne Lenkung durch den Staat. Die Sowjetunion wollte Nachbarstaaten mit kommunistischen Regierungen.
+        **Entstehung des Kalten Krieges:** Ich kann erklären, wie nach 1945 der Kalte Krieg zwischen den USA und der Sowjetunion entstand und die Welt in zwei Blöcke teilte.
 
-        **Doppelte Staatsgründung 1949:** Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam, der Bundesrepublik und der DDR. Kurz: Deutschland war in vier Besatzungszonen geteilt, Gebiete, die die Siegermächte verwalteten. Aus den drei Westzonen wurde im Mai 1949 die Bundesrepublik. Aus der sowjetischen Zone wurde im Oktober 1949 die DDR.
+        Kurz: Die USA und die Sowjetunion hatten gemeinsam gegen NS-Deutschland gekämpft, also gegen das Deutschland unter Hitler. Nach dem Sieg stritten sie über die Zukunft Europas, weil sie Verschiedenes wollten.
+
+        Die USA wollten freie Wahlen und Marktwirtschaft, also Handel ohne Lenkung durch den Staat. Die Sowjetunion war im Krieg überfallen worden. Deshalb wollte sie Nachbarstaaten mit kommunistischen Regierungen, die zu ihr hielten. **Kommunistisch** heißt: Eine Partei lenkt den Staat und die Wirtschaft.
+
+        **Doppelte Staatsgründung 1949:** Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam, der Bundesrepublik und der DDR.
+
+        Kurz: Deutschland war in vier Besatzungszonen geteilt. Das sind Gebiete, die die Siegermächte verwalteten. Weil sich die Sieger nicht einigten, gingen der Westen und der Osten getrennte Wege. Aus den drei Westzonen wurde im Mai 1949 die Bundesrepublik. Aus der sowjetischen Zone wurde im Oktober 1949 die DDR.
       en: |
         Can you do this already? This chapter builds on it.
 
-        **Origins of the Cold War:** I can explain how the Cold War between the USA and the Soviet Union began after 1945 and split the world into two blocs. In short: the USA and the Soviet Union had fought together against Nazi Germany, Germany under Hitler. Afterwards they argued about the future of Europe. The USA wanted free elections and a market economy, meaning trade without state control. The Soviet Union wanted neighbouring states with communist governments.
+        **Origins of the Cold War:** I can explain how the Cold War between the USA and the Soviet Union began after 1945 and split the world into two blocs.
 
-        **Two German states in 1949:** I can explain how two German states, the Federal Republic and the GDR, were founded in 1949. In short: Germany was divided into four occupation zones, areas run by the victorious powers. The three western zones became the Federal Republic in May 1949. The Soviet zone became the GDR in October 1949.
+        In short: the USA and the Soviet Union had fought together against Nazi Germany, that is, Germany under Hitler. After the victory they argued about the future of Europe because they wanted different things.
+
+        The USA wanted free elections and a market economy, meaning trade without state control. The Soviet Union had been invaded during the war. So it wanted neighbouring states with communist governments that would side with it. **Communist** means: one party directs the state and the economy.
+
+        **Two German states in 1949:** I can explain how two German states, the Federal Republic and the GDR, were founded in 1949.
+
+        In short: Germany was divided into four occupation zones. These are areas run by the victorious powers. Because the victors could not agree, the West and the East went separate ways. The three western zones became the Federal Republic in May 1949. The Soviet zone became the GDR in October 1949.
   - type: self-test
     question:
       de: Was geschah 1949 in Deutschland?

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { checks-pass: 2, plan-file: 1 }
+failedChecks: { checks-pass: 5, plan-file: 1 }
 ---
 
 # Plan: geschichte-kalter-krieg, first version

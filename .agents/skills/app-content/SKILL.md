@@ -7,6 +7,10 @@ description: Use for any content work in this app - researching, writing, extend
 
 Explainer „Die Welt im Kalten Krieg“, Strang `geschichte/nachkriegszeit` (Issue lernapps/apps#525, Epic #546). Deutsch und Englisch, Deutsch in einfacher Sprache mit „du“, Englisch in plain English mit „you“. Keine Klassenstufe in Titeln und Texten.
 
+## Language
+
+Gutes Deutsch nach Wolf Schneider (Nachtrag 6): Verständlichkeit und Konsistenz gehen vor Kürze. Zusammenhänge ausschreiben (weil, deshalb, trotzdem), für jede beteiligte Partei Lage und Motive nennen. Ein Gedanke je Absatz. Vor Tabellen, Karten und Schaubildern steht die Frage, die sie beantworten. „Darstellung“ nur neben einer Quelle. Dieselbe Sache heißt auf allen Seiten gleich (der Westen/der Osten, Block, Bündnis, USA, Sowjetunion, Atomwaffen, Kolonie, Kolonialmacht, blockfrei).
+
 ## Curriculum
 
 Gemeinsame Inhaltsbereiche der Länder (Kerncurriculum Hessen mit LehrplanPLUS Bayern und Kernlehrplan NRW), Lernlandkarte `https://lernapps.net/apps/map/geschichte.json`. Die Lernlandkarte wird hier nicht geändert. Vorgaben des Epics: Branch `vorgaben`, `konzepte/epic/regeln.md`.
@@ -17,7 +21,7 @@ Kapitel `zwei-bloecke`: Seite `vorwissen` (recap `kalter-krieg`, `doppelte-staat
 
 ## Content structure
 
-Je Seite Abschnitte `einstieg` (Leitfrage oder Ziel), dann Karte/Quellen/Vergleich, `barometer` (nur Kapitel 1), `uebung` (mindestens vier Übungen, gemischte Typen). Ein Kapitel beginnt mit der Seite `vorwissen`, auf der der Zeitstrahl (G-01) steht, und endet mit einer begründeten Antwort auf die Leitfrage. Quellen als `quote` oder `figure` mit Quellenkärtchen (`table` mit `rowHeaders`: Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?). Ost- und Westsicht stehen nebeneinander.
+Je Seite Abschnitte `einstieg` (Leitfrage oder Ziel), dann Karte/Quellen/Vergleich, `barometer` (nur Kapitel 1), `uebung` (mindestens vier Übungen, gemischte Typen). Ein Kapitel beginnt mit der Seite `vorwissen`, auf der der Zeitstrahl (G-01) steht, und endet mit der offenen Aufgabe auf der letzten Seite. Quellen als `quote` oder `figure` mit Quellenkärtchen (`table` mit `rowHeaders`: Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?). Ost- und Westsicht stehen nebeneinander.
 
 ## Terminology
 
@@ -25,7 +29,7 @@ Begriffe stehen einmal als `definition` (Glossar) und werden auf jeder Seite bei
 
 ## Exercise patterns
 
-Quelle einordnen (`single-choice` mit Quellenkärtchen), Karte lesen (`multiple-choice`), Folge ordnen (`ordering` ohne Zahlen), Aussage prüfen (`true-false`), Krise einstufen (`single-choice` zum Krisenbarometer, G-04), Entscheidung in der Kubakrise (`single-choice` je Tag, ohne Punkte). Falsche Optionen sind typische Fehlvorstellungen, gleich lang. Keine Übung darf ohne den Seitentext lösbar sein.
+Quelle einordnen (`single-choice` mit Quellenkärtchen), Karte lesen (`multiple-choice`), Folge ordnen (`ordering` ohne Zahlen), Aussage prüfen (`true-false`), Krise einstufen (`single-choice` zum Krisenbarometer, G-04), Entscheidung in der Kubakrise (`single-choice` je Tag, ohne Punkte). Falsche Optionen sind typische Fehlvorstellungen, gleich lang. Keine Übung darf ohne den Seitentext lösbar sein. Jedes Kapitel endet mit einem `open-task` (Lage und Beweggründe beschreiben; was hätte sich von außen ändern müssen?) mit Musterantwort; deshalb hat jede Seite ein `scope`, und `src/app.yaml` hat `scope` mit `text` und `out`.
 
 ## Figures
 
@@ -37,7 +41,7 @@ Nordatlantikvertrag 1949, Warschauer Vertrag 1955, Bundeszentrale für politisch
 
 ## Adding a chapter or round
 
-Neue Seite: Datei im Kapitelordner, in `chapter.yaml` unter `pages` eintragen, `competencies` aus der Lernlandkarte, vier Übungen, Glossar nur für neue Begriffe, Deutsch und Englisch, `npx vp build`, dann `npx --no -- lernapps check`. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Neue Karte: Gebiete in `src/data/kk-*-gebiete.yaml`.
+Neue Seite: Datei im Kapitelordner, in `chapter.yaml` unter `pages` eintragen, `competencies` aus der Lernlandkarte, vier Übungen, Glossar nur für neue Begriffe, Deutsch und Englisch, `scope`, `npx vp build`, dann `npx --no -- lernapps check`. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Neue Karte: Gebiete in `src/data/kk-*-gebiete.yaml`.
 
 ## Rules learned from mistakes
 

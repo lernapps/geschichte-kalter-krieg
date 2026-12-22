@@ -2,10 +2,15 @@ title:
   de: Zwei Bündnisse, zwei Blöcke
   en: Two alliances, two blocs
 description:
-  de: "NATO und Warschauer Pakt vergleichen: Wer gehörte dazu, was versprachen sich die Mitglieder, und wie lief es mit der Weltkarte in zwei Farben?"
-  en: "Compare NATO and the Warsaw Pact: who belonged, what the members promised and how the world map looked in two colours."
+  de: "NATO und Warschauer Pakt vergleichen: Wer gehörte dazu, was versprachen sich die Mitglieder, und warum hat die Weltkarte zwei Farben?"
+  en: "Compare NATO and the Warsaw Pact: who belonged, what did the members promise each other and why does the world map have two colours?"
 competencies:
   - nato-und-warschauer-pakt
+scope:
+  de: |
+    Die Seite vergleicht die Bündnisse NATO und Warschauer Pakt. Der Kalte Krieg heißt „kalt“, weil die USA und die Sowjetunion einander bedrohten, aber nie direkt gegeneinander Krieg führten. Ein Block ist eine Gruppe verbündeter Staaten unter einer Großmacht. 1947 beschrieben Truman (vor dem Kongress, für Hilfe an Griechenland mit seinem Bürgerkrieg gegen Kommunisten und an die Türkei unter sowjetischem Druck) und Schdanow (vor kommunistischen Parteien, mit den Wörtern Lager und imperialistisch für Staaten, die andere beherrschen wollen) die Welt: Jeder stellte das eigene Lager als Verteidiger gegen die andere Seite dar. Beide Texte sind Überreste. Die NATO entstand 1949, weil westeuropäische Staaten die Sowjetunion fürchteten und die USA den Kommunismus aufhalten wollten. Der Warschauer Pakt entstand 1955 als Antwort darauf, dass die Bundesrepublik in die NATO kam; die Sowjetunion war im Krieg von Deutschland überfallen worden. Die Bundesrepublik gehörte zur NATO, die DDR zum Warschauer Pakt. Beide Verträge versprechen Beistand bei einem Angriff, auch mit Waffengewalt, keiner erlaubt einen Erstangriff; nur der Paktvertrag sagt „sofort“. Trotzdem bauten beide ihre Armeen aus. Die Karte zeigt 1949, 1955, 1962 und 1982. Kommunistisch heißt: Eine Partei lenkt Staat und Wirtschaft. Jugoslawien war kommunistisch, aber blockfrei, Österreich neutral. Die Berlin-Blockade (Juni 1948 bis Mai 1949) sollte die Westmächte aus West-Berlin drängen, weil die Sowjetunion gegen das neue Westgeld, den geplanten Weststaat und den westlichen Stützpunkt in ihrem Gebiet war; die Westmächte versorgten die Stadt über die Luftbrücke. Sie steht auf dem Krisenbarometer auf Stufe 3 von 5.
+  en: |
+    The page compares NATO and the Warsaw Pact. The Cold War is called “cold” because the USA and the Soviet Union threatened each other but never fought each other directly. A bloc is a group of allied states under a great power. In 1947 Truman (to Congress, for aid to Greece, in civil war with communists, and to Turkey, under Soviet pressure) and Zhdanov (to communist parties, using “camps” and “imperialist” for states that want to rule others) described the world: each presented his own camp as defending itself against the other side. Both texts are relics. NATO was founded in 1949 because West European states feared the Soviet Union and the USA wanted to stop communism. The Warsaw Pact was founded in 1955 in answer to West Germany joining NATO; the Soviet Union had been invaded by Germany in the war. West Germany belonged to NATO, the GDR to the Warsaw Pact. Both treaties promise mutual assistance against an attack, including armed force, and neither allows a first strike; only the Pact treaty says “immediate”. Still, both sides built up their armed forces. The map shows 1949, 1955, 1962 and 1982. Communist means: one party directs state and economy. Yugoslavia was communist but non-aligned, Austria neutral. The Berlin Blockade (June 1948 to May 1949) was meant to push the Western powers out of West Berlin, because the Soviet Union opposed the new Western money, the planned Western state and the Western outpost in its area; the Western powers supplied the city by airlift. It stands at level 3 of 5 on the crisis barometer.
 blocks:
   - type: section
     id: einstieg
@@ -16,45 +21,45 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie?**
+            **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg zwischen den beiden Blöcken – und warum kam er nie?**
 
             Diese Frage begleitet dich durch das ganze Kapitel. Am Ende gibst du eine begründete Antwort.
 
-            Auf dieser Seite lernst du, die beiden Bündnisse **NATO** und **Warschauer Pakt** zu vergleichen. Du erfährst, wer dazugehörte und was sich die Mitglieder versprachen.
+            Nach 1945 schlossen sich im Westen und im Osten Staaten zu Bündnissen zusammen, weil sie sich voreinander fürchteten. Auf dieser Seite lernst du, die beiden Bündnisse **NATO** und **Warschauer Pakt** zu vergleichen. Du erfährst, wer dazugehörte und was sich die Mitglieder versprachen.
           en: |
-            **Key question: How close did the world come to war in the Cold War – and why did it never happen?**
+            **Key question: How close did the world come to a war between the two blocs in the Cold War – and why did it never happen?**
 
             This question stays with you through the whole chapter. At the end you give a reasoned answer.
 
-            On this page you learn to compare the two alliances, **NATO** and the **Warsaw Pact**. You find out who belonged and what the members promised each other.
+            After 1945 states in the West and in the East formed alliances because they were afraid of each other. On this page you learn to compare the two alliances, **NATO** and the **Warsaw Pact**. You find out who belonged and what the members promised each other.
       - type: definition
         term:
           de: Kalter Krieg
           en: Cold War
         explanation:
-          de: "Die Zeit nach 1945, in der sich die USA und die Sowjetunion bedrohten, aber nie direkt gegeneinander Krieg führten. „Kalt“ heißt: Es wurde nicht direkt geschossen."
-          en: "The time after 1945 in which the USA and the Soviet Union threatened each other but never fought each other directly. “Cold” means: there was no direct shooting."
+          de: "Die Zeit nach 1945, in der die USA und die Sowjetunion einander bedrohten, aber nie direkt gegeneinander Krieg führten. „Kalt“ heißt: Die beiden schossen nicht direkt aufeinander."
+          en: "The time after 1945 in which the USA and the Soviet Union threatened each other but never fought each other directly. “Cold” means: the two did not shoot at each other directly."
       - type: definition
         term:
           de: Block
           en: Bloc
         explanation:
-          de: Ein Bündnis von Staaten unter der Führung eines sehr mächtigen Staates, einer Großmacht. Im Kalten Krieg gab es einen Westblock unter den USA und einen Ostblock unter der Sowjetunion.
-          en: A group of states led by one very powerful state, a great power. In the Cold War there was a Western bloc under the USA and an Eastern bloc under the Soviet Union.
+          de: "Eine Gruppe von verbündeten Staaten, die ein sehr mächtiger Staat führt, eine Großmacht. Im Kalten Krieg gab es den Westblock unter den USA (kurz: der Westen) und den Ostblock unter der Sowjetunion (kurz: der Osten)."
+          en: "A group of allied states led by one very powerful state, a great power. In the Cold War there was the Western bloc under the USA (the West for short) and the Eastern bloc under the Soviet Union (the East for short)."
       - type: definition
         term:
           de: NATO
           en: NATO
         explanation:
-          de: Das Bündnis des Westens zur gemeinsamen Verteidigung, gegründet 1949. Die Abkürzung steht für „Nordatlantikpakt“. Die USA führten es.
-          en: The alliance of the West for shared defence, founded in 1949. The USA led it.
+          de: "Das Bündnis des Westens zur gemeinsamen Verteidigung, gegründet 1949. Auf Deutsch heißt es auch „Nordatlantikpakt“. Die USA führten es."
+          en: "The alliance of the West for shared defence, founded in 1949. It is also called the North Atlantic alliance. The USA led it."
       - type: definition
         term:
           de: Warschauer Pakt
           en: Warsaw Pact
         explanation:
-          de: Das Bündnis des Ostblocks, gegründet 1955 in Warschau. Die Sowjetunion führte es.
-          en: The alliance of the Eastern bloc, founded in 1955 in Warsaw. The Soviet Union led it.
+          de: "Das Bündnis des Ostens, gegründet 1955 in Warschau. Die Sowjetunion führte es."
+          en: "The alliance of the East, founded in Warsaw in 1955. The Soviet Union led it."
   - type: section
     id: sichten
     title:
@@ -63,8 +68,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: 1947 beschrieben beide Seiten die Welt so, dass sie selbst im Recht waren. Truman sprach vor dem Kongress, dem Parlament der USA. Schdanow sprach vor Vertretern kommunistischer Parteien. Lies beide Sichten nebeneinander.
-          en: In 1947 both sides described the world so that they themselves were in the right. Truman spoke to Congress, the parliament of the USA. Zhdanov spoke to representatives of communist parties. Read both views side by side.
+          de: "Nach dem Krieg misstrauten die USA und die Sowjetunion einander. Jede Seite sah in der anderen eine Gefahr. 1947 erklärten beide, wie sie die Welt sahen, und jede stellte sich selbst als im Recht dar.\n\nHarry S. Truman war Präsident der USA. Er sprach vor dem Kongress, dem Parlament der USA, weil er Geld für Griechenland und die Türkei wollte. In Griechenland kämpften Kommunisten in einem Bürgerkrieg gegen die Regierung. Die Türkei stand unter Druck, weil die Sowjetunion Stützpunkte an der Durchfahrt zum Mittelmeer verlangte. Truman wollte verhindern, dass beide Länder zum Osten kommen.\n\nAndrej Schdanow war ein führender Politiker der Sowjetunion. Er sprach vor Vertretern kommunistischer Parteien, weil er sie auf die Linie der Sowjetunion bringen wollte. Er sprach von zwei **Lagern**, also zwei Gruppen von Staaten, die gegeneinander stehen. **Imperialistisch** nannte er Staaten, die andere Länder beherrschen wollen. Damit meinte er die USA und ihre Verbündeten.\n\nWie sahen die beiden die Welt? Lies beide Sichten nebeneinander."
+          en: "After the war the USA and the Soviet Union distrusted each other. Each side saw the other as a danger. In 1947 both explained how they saw the world, and each presented itself as being in the right.\n\nHarry S. Truman was President of the USA. He spoke to Congress, the parliament of the USA, because he wanted money for Greece and Turkey. In Greece communists were fighting a civil war against the government. Turkey was under pressure because the Soviet Union demanded bases on the sea route to the Mediterranean. Truman wanted to stop both countries from going over to the East.\n\nAndrei Zhdanov was a leading politician of the Soviet Union. He spoke to representatives of communist parties because he wanted to bring them into line with the Soviet Union. He spoke of two **camps**, meaning two groups of states that stand against each other. He called states **imperialist** if they want to rule other countries. By this he meant the USA and its allies.\n\nHow did the two see the world? Read both views side by side."
       - &truman
         type: quote
         text:
@@ -80,6 +85,10 @@ blocks:
           de: "Redetext, Public Papers of the Presidents; deutsche Fassung: eigene Übersetzung"
           en: Speech text, Public Papers of the Presidents
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer sprach hier wann, zu wem und wozu? Das beantwortet das Quellenkärtchen zu Truman."
+          en: "Who spoke here, when, to whom and why? The source card on Truman answers this."
       - type: table
         caption:
           de: Quellenkärtchen zu Trumans Rede (Westsicht)
@@ -130,6 +139,10 @@ blocks:
           de: "Rede bei einem Treffen kommunistischer Parteien (Kominform), Auszug; deutsche Fassung: eigene Übersetzung"
           en: Speech at the founding of the Cominform, extract
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Dieselben Fragen beantwortet das Quellenkärtchen zu Schdanow."
+          en: "The source card on Zhdanov answers the same questions."
       - type: table
         caption:
           de: Quellenkärtchen zu Schdanows Bericht (Ostsicht)
@@ -147,7 +160,7 @@ blocks:
               en: A sentence from a report
           - - de: Wer?
               en: Who?
-            - de: Andrej Schdanow, Führender Politiker der Kommunistischen Partei der Sowjetunion
+            - de: "Andrej Schdanow, führender Politiker der Kommunistischen Partei der Sowjetunion"
               en: Andrei Zhdanov, official of the Soviet Communist Party
           - - de: Wann?
               en: When?
@@ -173,8 +186,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Blau** ist der Westen, **Rot** der sowjetische Osten, **Orange** sind kommunistisch regierte Staaten, die nicht im Pakt waren. Klicke dich durch die Jahre. Ein **dicker Rand** zeigt, was neu dazukam. Die Karte ist vereinfacht: Albanien gehörte 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber blockfrei, also in keinem Block. Kommunistisch heißt: Der Staat und die Wirtschaft werden von einer Partei gelenkt."
-          en: "**Blue** is the West, **red** is the Soviet East, **orange** are communist-ruled states that were not in the pact. Click through the years. A **thick border** shows what is new. The map is simplified: Albania was in the pact from 1955 to 1968. Yugoslavia was communist but non-aligned, so in neither bloc. Communist means: one party directs the state and the economy."
+          de: "Welche Staaten standen auf welcher Seite, und wie änderte sich das mit den Jahren? Das zeigt die Karte.\n\n**Blau** ist der Westen, **Rot** der Osten unter Führung der Sowjetunion. **Orange** sind Staaten, die kommunistisch regiert wurden, aber nicht im Warschauer Pakt waren. **Kommunistisch** heißt: Eine Partei lenkt den Staat und die Wirtschaft.\n\nKlicke dich durch die Jahre. Ein **dicker Rand** zeigt, was neu dazukam.\n\nDie Karte ist vereinfacht. Albanien gehörte nur von 1955 bis 1968 zum Pakt. Jugoslawien war kommunistisch, aber **blockfrei**, gehörte also zu keinem Block."
+          en: "Which states stood on which side, and how did this change over the years? The map shows it.\n\n**Blue** is the West, **red** is the East led by the Soviet Union. **Orange** are states that were ruled by communists but were not in the Warsaw Pact. **Communist** means: one party directs the state and the economy.\n\nClick through the years. A **thick border** shows what is new.\n\nThe map is simplified. Albania was in the pact only from 1955 to 1968. Yugoslavia was communist but **non-aligned**, so it belonged to neither bloc."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -194,8 +207,8 @@ blocks:
                 - ost-49
                 - komm-49
               satz:
-                de: "1949: Zwölf Staaten gründen die NATO. Die Sowjetunion und ihre Nachbarn in Osteuropa bilden das Gebiet, das die Sowjetunion beherrscht. In China übernehmen die Kommunisten die Macht. Auch Nordkorea wird kommunistisch regiert."
-                en: "1949: Twelve states found NATO. The Soviet Union and its neighbours in Eastern Europe form the area the Soviet Union controls. In China the communists take power. North Korea is also ruled by communists."
+                de: "1949: Zwölf Staaten gründen die NATO. Die Sowjetunion beherrscht ihre Nachbarn in Osteuropa. In China übernehmen die Kommunisten die Macht. Auch Nordkorea wird kommunistisch regiert."
+                en: "1949: Twelve states found NATO. The Soviet Union controls its neighbours in Eastern Europe. In China the communists take power. North Korea is also ruled by communists."
             - id: s55e
               name:
                 de: 1955, Europa
@@ -209,8 +222,8 @@ blocks:
               orte:
                 - berlin
               satz:
-                de: "1955 in Europa: Griechenland, die Türkei und die Bundesrepublik sind jetzt in der NATO. Die Staaten des Ostblocks gründen den Warschauer Pakt. Eine Grenze läuft quer durch Deutschland."
-                en: "Europe in 1955: Greece, Turkey and West Germany are now in NATO. The states of the Eastern bloc found the Warsaw Pact. A border runs through Germany."
+                de: "1955 in Europa: Griechenland, die Türkei und die Bundesrepublik sind jetzt in der NATO. Die Staaten im Osten gründen den Warschauer Pakt. Eine Grenze läuft quer durch Deutschland."
+                en: "Europe in 1955: Greece, Turkey and West Germany are now in NATO. The states in the East found the Warsaw Pact. A border runs through Germany."
               ausschnitt:
                 west: -15
                 ost: 45
@@ -278,14 +291,18 @@ blocks:
         blocks:
           - type: text
             text:
-              de: Eine Farbe sagt, zu welchem Block ein Staat gehörte. Sie sagt nicht, was die Menschen dort dachten.
-              en: A colour says which bloc a state belonged to. It does not say what the people there thought.
+              de: "Eine Farbe zeigt, ob ein Staat zum Westen oder zum Osten gehörte oder kommunistisch regiert war. Sie zeigt nicht, was die Menschen dort dachten."
+              en: "A colour shows whether a state belonged to the West or the East, or was ruled by communists. It does not show what the people there thought."
   - type: section
     id: vergleich
     title:
       de: Die Bündnisse im Vergleich
       en: The alliances compared
     blocks:
+      - type: text
+        text:
+          de: "**Warum entstand die NATO?** Westeuropa war nach dem Krieg geschwächt. Viele Regierungen dort fürchteten, dass die Sowjetunion ihre Macht weiter ausdehnt. Deshalb suchten sie den Schutz der USA. Die USA wollten den Kommunismus aufhalten und sagten diesen Schutz zu.\n\n**Warum entstand der Warschauer Pakt?** Deutschland hatte die Sowjetunion im Zweiten Weltkrieg überfallen. 1955 kam die Bundesrepublik in die NATO und durfte eigene Soldaten aufstellen. Die Sowjetunion sah darin eine Gefahr und band ihre Verbündeten fest an sich. Die Staaten in Osteuropa hatten dabei kaum eine Wahl, weil die Sowjetunion sie beherrschte.\n\nSo gehörte jeder der beiden deutschen Staaten zu einem anderen Bündnis: die Bundesrepublik zur NATO, die DDR zum Warschauer Pakt.\n\nWorin glichen sich die beiden Bündnisse, und worin unterschieden sie sich? Das zeigt die Tabelle."
+          en: "**Why was NATO founded?** Western Europe was weakened after the war. Many governments there feared that the Soviet Union would extend its power further. So they sought the protection of the USA. The USA wanted to stop communism and promised this protection.\n\n**Why was the Warsaw Pact founded?** Germany had invaded the Soviet Union in the Second World War. In 1955 West Germany joined NATO and was allowed to set up its own army. The Soviet Union saw this as a danger and tied its allies closely to itself. The states in Eastern Europe had hardly any choice because the Soviet Union controlled them.\n\nSo each of the two German states belonged to a different alliance: the Federal Republic to NATO, the GDR to the Warsaw Pact.\n\nIn what ways were the two alliances alike, and how did they differ? The table shows it."
       - type: table
         caption:
           de: NATO und Warschauer Pakt im Vergleich
@@ -318,8 +335,8 @@ blocks:
               en: Dissolved in 1991
       - type: text
         text:
-          de: "Beide Bündnisse versprachen sich Hilfe, den **Beistand**. So steht es in ihren Verträgen:"
-          en: "Both alliances promised each other help, called **mutual assistance**. This is what their treaties say:"
+          de: "Was versprachen sich die Mitglieder? In beiden Bündnissen sagten die Staaten einander Hilfe bei einem Angriff zu. Diese Hilfe heißt **Beistand**. So steht es in den Verträgen:"
+          en: "What did the members promise each other? In both alliances the states promised to help each other if attacked. This help is called **mutual assistance**. This is what the treaties say:"
       - &id001
         type: quote
         text:
@@ -353,13 +370,17 @@ blocks:
       - type: text
         text:
           de: |
-            Beide Verträge sprechen von Verteidigung. Kein Vertrag erlaubt, zuerst anzugreifen. Aber jeder Block rüstete auf, weil er den anderen fürchtete.
+            Beide Verträge sprechen von Verteidigung. Keiner erlaubt, zuerst anzugreifen.
 
-            Darum stellten die Mitglieder Truppen unter gemeinsames Kommando. Auf beiden Seiten standen Truppen und Raketen direkt an der Grenze.
+            Trotzdem baute jeder Block seine Armee aus, weil er den anderen fürchtete.
+
+            Deshalb stellten die Mitglieder Truppen unter gemeinsames Kommando. Auf beiden Seiten standen Soldaten und Raketen direkt an der Grenze.
           en: |
-            Both treaties speak of defence. Neither allows an attack first. But each bloc armed itself because it feared the other.
+            Both treaties speak of defence. Neither allows its members to attack first.
 
-            So the members put troops under a joint command. On both sides, troops and missiles stood right at the border.
+            Still, each bloc built up its armed forces because it feared the other.
+
+            So the members put troops under a joint command. On both sides, soldiers and missiles stood right at the border.
   - type: section
     id: barometer
     title:
@@ -368,8 +389,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Auf dem Krisenbarometer trägst du in diesem Kapitel jede Krise ein. Unten steht Stufe 1 „Entspannung“, das heißt: wenig Streit zwischen den Blöcken. Oben steht Stufe 5 „Am Rand eines Atomkriegs“. Die erste Krise ist die **Berlin-Blockade**. Von Juni 1948 bis Mai 1949 sperrte die Sowjetunion alle Wege nach West-Berlin, in den Westteil der Stadt. Die Westmächte (USA, Großbritannien, Frankreich) versorgten ihn aus der Luft. Niemand schoss."
-          en: On the crisis barometer you enter every crisis of this chapter. Level 1 “calm” is at the bottom, which means little quarrelling between the blocs. Level 5 “on the brink of nuclear war” is at the top. The first crisis is the **Berlin Blockade**. From June 1948 to May 1949 the Soviet Union closed all routes to West Berlin, the western part of the city. The Western powers (USA, Britain, France) supplied it by air. Nobody fired a shot.
+          de: "Wie gefährlich war eine Krise? Das hältst du in diesem Kapitel auf dem Krisenbarometer fest. Stufe 1 „Entspannung“ steht unten. Sie heißt: wenig Streit zwischen den Blöcken. Stufe 5 „Am Rand eines Atomkriegs“ steht oben.\n\nDie erste Krise ist die **Berlin-Blockade**. West-Berlin, der Westteil der Stadt, lag mitten im sowjetisch besetzten Gebiet. Dort hatten die Westmächte (USA, Großbritannien, Frankreich) das Sagen. Sie führten 1948 in ihren Zonen und in West-Berlin neues Geld ein und bereiteten einen Staat im Westen vor. Die Sowjetunion war dagegen und wollte keinen westlichen Stützpunkt mitten in ihrem Gebiet. Deshalb sperrte sie von Juni 1948 bis Mai 1949 alle Wege nach West-Berlin. So wollte sie die Westmächte aus der Stadt drängen.\n\nDie Westmächte wollten bleiben und die Menschen nicht im Stich lassen. Sie wollten aber auch keinen Krieg. Deshalb versorgten Flugzeuge West-Berlin monatelang aus der Luft mit Essen und Kohle. Das nennt man die **Luftbrücke**. Niemand schoss."
+          en: "How dangerous was a crisis? In this chapter you record this on the crisis barometer. Level 1 “calm” is at the bottom. It means little quarrelling between the blocs. Level 5 “on the brink of nuclear war” is at the top.\n\nThe first crisis is the **Berlin Blockade**. West Berlin, the western part of the city, lay in the middle of the Soviet-occupied area. There the Western powers (USA, Britain, France) were in charge. In 1948 they introduced new money in their zones and in West Berlin and prepared a state in the West. The Soviet Union was against this and did not want a Western outpost in the middle of its area. So from June 1948 to May 1949 it closed all routes to West Berlin. In this way it wanted to push the Western powers out of the city.\n\nThe Western powers wanted to stay and not abandon the people. But they did not want a war either. So for months planes supplied West Berlin with food and coal from the air. This is called the **airlift**. Nobody fired a shot."
       - type: figure
         image: images/luftbruecke-tempelhof-1948.jpg
         alt:
@@ -383,6 +404,10 @@ blocks:
           de: US-Streitkräfte
           en: US armed forces
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Je höher die Stufe, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Wie gefährlich war die Berlin-Blockade? Das zeigt das Barometer."
+          en: "The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Berlin Blockade? The barometer shows it."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -411,8 +436,8 @@ blocks:
               de: "Krisenbarometer mit einem Punkt: Berlin-Blockade 1948, Stufe 3 Gefährliche Krise. Als Nächstes: Koreakrieg 1950."
               en: "Crisis barometer with one point: Berlin Blockade 1948, level 3 dangerous crisis. Next: Korean War 1950."
             offen:
-              de: "Als Nächstes schätzt du:"
-              en: "Next you rate:"
+              de: "Als Nächstes kommt:"
+              en: "Next comes:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
@@ -444,8 +469,8 @@ blocks:
               en: Both want to split the world into two camps so that the quarrelling stops.
             correct: false
             info:
-              de: Beide beschreiben schon zwei Lager. Von einem Ende des Streits ist keine Rede.
-              en: Both already describe two camps. Neither speaks of an end to the quarrel.
+              de: "Beide beschreiben schon zwei Lager. Von einem Ende des Streits spricht keiner."
+              en: "Both already describe two camps. Neither speaks of an end to the quarrel."
           - text:
               de: Beide wollen mit der anderen Seite verhandeln und rufen dazu auf.
               en: Both want to negotiate with the other side and call for it.
@@ -468,8 +493,8 @@ blocks:
               de: Truman sprach zum Kongress, Schdanow zu Vertretern kommunistischer Parteien.
               en: Truman spoke to Congress, Zhdanov to representatives of communist parties.
         explanation:
-          de: Quellen sind selten neutral. Wer eine Rede liest, fragt, für wen sie gehalten wurde und was sie bewirken sollte.
-          en: Sources are rarely neutral. When you read a speech, you ask who it was meant for and what it was supposed to achieve.
+          de: "Quellen sind selten neutral. Frage deshalb bei einer Rede, für wen sie gehalten wurde und was sie bewirken sollte."
+          en: "Sources are rarely neutral. So with a speech, ask who it was meant for and what it was supposed to achieve."
       - type: multiple-choice
         id: beistand
         text:
@@ -513,15 +538,15 @@ blocks:
       - type: single-choice
         id: anlass
         text:
-          de: Warum gründeten die Staaten des Ostblocks 1955 den Warschauer Pakt? So begründeten sie es selbst.
-          en: Why did the Eastern bloc states found the Warsaw Pact in 1955? This is how they justified it themselves.
+          de: "Warum gründeten die Staaten im Osten 1955 den Warschauer Pakt?"
+          en: "Why did the states in the East found the Warsaw Pact in 1955?"
         options:
           - text:
               de: Die Sowjetunion antwortete damit auf die Gründung der NATO im Jahr 1949.
               en: The Soviet Union was answering the founding of NATO in 1949.
             correct: false
             info:
-              de: Zwischen beiden Gründungen liegen sechs Jahre. Der Osten nannte einen neueren Anlass.
+              de: "Zwischen beiden Gründungen liegen sechs Jahre. Der Osten nannte einen neueren Anlass."
               en: Six years lie between the two foundings. The East named a more recent reason.
           - text:
               de: Die Bundesrepublik Deutschland wurde 1955 als Mitglied in die NATO aufgenommen.
@@ -531,22 +556,22 @@ blocks:
               de: Die Sowjetunion sah darin eine Gefahr und band ihre Verbündeten fest an sich.
               en: The Soviet Union saw this as a danger and tied its allies closely to itself.
           - text:
-              de: Österreich trat 1955 der NATO bei und lag nun direkt an der Grenze des Ostblocks.
-              en: Austria joined NATO in 1955 and now lay right at the border of the Eastern bloc.
+              de: "Österreich trat 1955 der NATO bei und lag nun direkt an der Grenze des Ostens."
+              en: "Austria joined NATO in 1955 and now lay right at the border of the East."
             correct: false
             info:
               de: Österreich wurde 1955 neutral und trat keinem Bündnis bei.
               en: Austria became neutral in 1955 and joined no alliance.
           - text:
-              de: Die NATO hatte 1955 Truppen in Polen und Ungarn stationiert und bedrohte den Ostblock.
-              en: In 1955 NATO had stationed troops in Poland and Hungary and threatened the Eastern bloc.
+              de: "Die NATO hatte 1955 Truppen in Polen und Ungarn stationiert und bedrohte den Osten."
+              en: "In 1955 NATO had stationed troops in Poland and Hungary and threatened the East."
             correct: false
             info:
-              de: Polen und Ungarn gehörten selbst zum Ostblock. Dort standen keine NATO-Truppen.
-              en: Poland and Hungary belonged to the Eastern bloc themselves. No NATO troops stood there.
+              de: "Polen und Ungarn gehörten selbst zum Osten. Dort standen keine NATO-Truppen."
+              en: "Poland and Hungary belonged to the East themselves. No NATO troops stood there."
         explanation:
-          de: Die Aufnahme der Bundesrepublik in die NATO im Mai 1955 war der Anlass. Der Pakt band die Ostblockstaaten und ihre Armeen enger an die Sowjetunion.
-          en: West Germany joining NATO in May 1955 was the occasion. The pact bound the Eastern bloc states and their armies closer to the Soviet Union.
+          de: "Anlass war, dass die Bundesrepublik im Mai 1955 in die NATO kam. Der Pakt band die Staaten im Osten und ihre Armeen enger an die Sowjetunion."
+          en: "The occasion was West Germany joining NATO in May 1955. The pact bound the states in the East and their armies more closely to the Soviet Union."
       - type: multiple-choice
         id: mitglieder
         text:
@@ -572,8 +597,8 @@ blocks:
               en: Yugoslavia
             correct: false
             info:
-              de: "Jugoslawien war kommunistisch, aber blockfrei, also in keinem Block. Kommunistisch heißt: Der Staat und die Wirtschaft werden von einer Partei gelenkt. Es hatte sich 1948 von Stalin gelöst."
-              en: "Yugoslavia was communist but non-aligned, so in neither bloc. Communist means: one party directs the state and the economy. It had broken with Stalin in 1948."
+              de: "Jugoslawien war kommunistisch, aber blockfrei, gehörte also zu keinem Block. Es hatte sich 1948 von Stalin, dem Führer der Sowjetunion, gelöst."
+              en: "Yugoslavia was communist but non-aligned, so it belonged to neither bloc. It had broken with Stalin, the leader of the Soviet Union, in 1948."
           - text:
               de: Österreich
               en: Austria

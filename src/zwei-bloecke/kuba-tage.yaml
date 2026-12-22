@@ -2,10 +2,15 @@ title:
   de: "Kubakrise: 13 Tage im Oktober 1962"
   en: "Cuban Missile Crisis: 13 days in October 1962"
 description:
-  de: Die Entscheidungen der 13 Tage nachvollziehen, die Lösung erklären und die Krise beurteilen.
-  en: Retrace the decisions of the 13 days, explain the solution and judge the crisis.
+  de: "Wie fielen die Entscheidungen in den 13 Tagen? Du erklärst, wie die Krise gelöst wurde, und beurteilst sie."
+  en: "How were the decisions made during the 13 days? You explain how the crisis was solved and judge it."
 competencies:
   - kuba-krise
+scope:
+  de: |
+    Die Seite führt durch die 13 Tage der Kubakrise (16. bis 28. Oktober 1962). Kennedy wollte die Raketen nicht hinnehmen, aber keinen Atomkrieg. Von fünf Wegen (nichts tun, nur verhandeln, bombardieren, besetzen, absperren) wählte er die Seesperre, „Quarantäne“ genannt: entschlossen, aber mit Zeit für Verhandlungen; verkündet am 22., in Kraft am 24. Oktober. Sowjetische Schiffe, die als Gefahr galten, hielten an oder kehrten um. Chruschtschow suchte einen Ausweg ohne Gesichtsverlust: Brief vom 26. Oktober (Abzug gegen Zusage, Kuba nicht anzugreifen), Brief vom 27. Oktober (auch Abzug der US-Raketen aus der Türkei). Am 27. schossen sowjetische Soldaten ein US-Aufklärungsflugzeug ab, der Pilot starb; Offiziere forderten einen Gegenschlag. Kennedy antwortete auf den ersten Brief und sagte über seinen Bruder Robert heimlich den Türkei-Abzug zu. Am 28. gab Chruschtschow nach; die USA sagten unter Bedingungen zu, Kuba nicht anzugreifen, die UNO sollte den Abbau auf Kuba prüfen, was Castro nicht zuließ, deshalb ohne förmlichen Vertrag; Castro war wütend, weil man ihn nicht gefragt hatte. Später kam ein direkter Draht zwischen Washington und Moskau. Beide Seiten stellten sich nicht als Verlierer dar; Kennedy konnte sich hart zeigen, weil die Türkei-Zusage geheim blieb. Die Krise steht auf dem Krisenbarometer auf Stufe 5, weil Atomwaffen bereit waren und ein Zwischenfall den Krieg hätte auslösen können (auch Berichte über das U-Boot B-59, umstritten). Gründe für den Frieden: Abschreckung, gesuchte Auswege, Zufall und Glück.
+  en: |
+    The page goes through the 13 days of the Cuban Missile Crisis (16 to 28 October 1962). Kennedy would not accept the missiles but did not want a nuclear war. Of five paths (do nothing, only negotiate, bomb, invade, blockade) he chose the naval blockade, called a “quarantine”: resolute but leaving time to negotiate; announced on 22 and in force from 24 October. Soviet ships seen as a danger stopped or turned round. Khrushchev looked for a way out without losing face: letter of 26 October (withdrawal for a pledge not to attack Cuba), letter of 27 October (also removal of US missiles from Turkey). On the 27th Soviet soldiers shot down a US reconnaissance plane and the pilot died; officers demanded a counterstrike. Kennedy answered the first letter and secretly promised the Turkey withdrawal through his brother Robert. On the 28th Khrushchev gave in; the USA pledged, with conditions, not to attack Cuba, the UN was to check the removal on Cuba, which Castro did not allow, so there was no formal treaty; Castro was furious at not being asked. Later a direct line between Washington and Moscow was set up. Neither side presented itself as the loser; Kennedy could appear tough because the Turkey promise stayed secret. The crisis stands at level 5 on the crisis barometer because nuclear weapons were ready and an incident could have started the war (also accounts about submarine B-59, disputed). Reasons for peace: deterrence, ways out that were sought, chance and luck.
 blocks:
   - type: section
     id: einstieg
@@ -16,13 +21,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie?** Hier beantwortest du sie am Beispiel der Kubakrise.
+            **Leitfrage: Wie nah war die Welt im Kalten Krieg einem Krieg zwischen den beiden Blöcken – und warum kam er nie?** Hier beantwortest du sie am Beispiel der Kubakrise.
 
-            Vom 16. bis 28. Oktober 1962 liefen **13 Tage**, in denen Politiker beider Seiten entscheiden mussten. Bei jeder Entscheidung wählst du, was die Berater abwägten. Du rätst, was geschah, und bekommst danach erklärt, wie es wirklich war. Punkte gibt es nicht: Es geht darum, die Gründe zu verstehen.
+            Vom 16. bis 28. Oktober 1962, also **13 Tage** lang, mussten Politiker beider Seiten entscheiden. Bei einigen Entscheidungen rätst du zuerst, was geschah. Danach liest du, wie es wirklich war. Dafür gibt es keine Punkte, denn es geht darum, die Gründe zu verstehen.
           en: |
-            **Key question: How close did the world come to war in the Cold War – and why did it never happen?** Here you answer it with the example of the Cuban Missile Crisis.
+            **Key question: How close did the world come to a war between the two blocs in the Cold War – and why did it never happen?** Here you answer it using the Cuban Missile Crisis as an example.
 
-            From 16 to 28 October 1962 there were **13 days** in which politicians on both sides had to decide. At each decision you guess what happened and afterwards you are told how it really was. There are no points: the aim is to understand the reasons.
+            From 16 to 28 October 1962, for **13 days**, politicians on both sides had to make decisions. For some decisions you first guess what happened. Then you read how it really was. There are no points for this, because the aim is to understand the reasons.
   - type: section
     id: sperre
     title:
@@ -31,8 +36,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Am 16. Oktober sahen Kennedy und seine Berater die Fotos. Sie berieten in einer kleinen Gruppe im Geheimen. Es gab fünf Wege: nichts tun, nur verhandeln, die Anlagen aus der Luft bombardieren, Kuba besetzen oder die Insel mit Schiffen absperren."
-          en: "On 16 October Kennedy and his advisers saw the photos. They met in a small group in secret. There were five paths: do nothing, only negotiate, bomb the sites from the air, invade Cuba or cut the island off with ships."
+          de: "Am 16. Oktober sahen Kennedy und seine Berater die Fotos. Sie berieten in einer kleinen Gruppe im Geheimen.\n\nKennedy stand vor einem Problem: Er wollte die Raketen nicht hinnehmen, weil sie die USA bedrohten. Er wollte aber auch keinen Atomkrieg auslösen.\n\nEs gab fünf Wege: nichts tun, nur verhandeln, die Anlagen aus der Luft bombardieren, Kuba besetzen oder die Insel mit Schiffen absperren."
+          en: "On 16 October Kennedy and his advisers saw the photos. They met in a small group in secret.\n\nKennedy faced a problem: he did not want to accept the missiles because they threatened the USA. But he did not want to start a nuclear war either.\n\nThere were five paths: do nothing, only negotiate, bomb the sites from the air, invade Cuba or cut the island off with ships."
       - type: single-choice
         id: sperre-entscheid
         text:
@@ -68,8 +73,8 @@ blocks:
               de: Eine Invasion hätte viele Opfer gefordert und die sowjetischen Truppen auf Kuba getroffen.
               en: An invasion would have cost many lives and hit the Soviet troops on Cuba.
         explanation:
-          de: Kennedy wählte die Seesperre. Sie zeigte Entschlossenheit, ließ aber Zeit für Verhandlungen. Am 22. Oktober verkündete er sie im Fernsehen.
-          en: Kennedy chose the naval blockade. It showed resolve but left time for negotiations. On 22 October he announced it on television.
+          de: "Kennedy wählte die Seesperre. So zeigte er, dass er es ernst meinte, und ließ trotzdem Zeit für Verhandlungen. Am 22. Oktober verkündete er sie im Fernsehen."
+          en: "Kennedy chose the naval blockade. This showed that he was serious but still left time for negotiations. On 22 October he announced it on television."
   - type: section
     id: schiffe
     title:
@@ -78,8 +83,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Am 24. Oktober trat die Seesperre in Kraft. Sowjetische Frachter, also Handelsschiffe, fuhren auf die Sperrlinie zu. Das ist die Linie im Meer, die kein Schiff ohne Kontrolle überqueren sollte. US-Kriegsschiffe lagen bereit.
-          en: On 24 October the naval blockade began. Soviet freighters, meaning cargo ships, sailed towards the blockade line. This is the line at sea that no ship was to cross without inspection. US warships lay ready.
+          de: "Am 24. Oktober begann die Seesperre. Die Sperrlinie war eine Linie im Meer, die kein Schiff ohne Kontrolle überqueren sollte. Dort lagen US-Kriegsschiffe bereit.\n\nSowjetische Frachter, also Handelsschiffe, fuhren auf diese Linie zu. Nun mussten beide Seiten entscheiden: Die USA wollten keine weiteren Raketen durchlassen. Die Sowjetunion wollte nicht klein beigeben, aber auch keinen Krieg."
+          en: "On 24 October the naval blockade began. The blockade line was a line at sea that no ship was to cross without inspection. US warships lay ready there.\n\nSoviet freighters, meaning cargo ships, sailed towards this line. Now both sides had to decide: the USA did not want to let any more missiles through. The Soviet Union did not want to back down, but it did not want war either."
       - type: single-choice
         id: schiffe-geschah
         text:
@@ -125,8 +130,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Am 26. Oktober schrieb Chruschtschow einen Brief: Wenn die USA versprechen, Kuba nicht anzugreifen, holt er die Raketen zurück. Am 27. Oktober kam ein zweiter, härterer Brief. Er verlangte, dass die USA ihre Raketen aus der Türkei abziehen. Am selben Tag wurde über Kuba ein US-Aufklärungsflugzeug abgeschossen, ein Flugzeug zum Ausspähen. Der Pilot starb. Die Militärs, also hohe Offiziere, forderten einen Gegenschlag, einen Angriff als Antwort. Kennedys Bruder Robert war Justizminister und sprach heimlich mit dem sowjetischen Botschafter."
-          en: "On 26 October Khrushchev wrote a letter: if the USA promised not to attack Cuba, he would withdraw the missiles. On 27 October a second, tougher letter followed. It demanded that the USA withdraw its missiles from Turkey. The same day a US reconnaissance plane, a plane for spying, was shot down over Cuba. The pilot died. The military, meaning senior officers, demanded a counterstrike, an attack in return. Kennedy's brother Robert was attorney general and talked in secret with the Soviet ambassador."
+          de: "Chruschtschow, der Regierungschef der Sowjetunion, suchte nun einen Ausweg. Er wollte keinen Krieg, aber auch nicht als Verlierer dastehen.\n\n**Zwei Briefe.** Am 26. Oktober schrieb er Kennedy: Wenn die USA versprechen, Kuba nicht anzugreifen, holt er die Raketen zurück. Am 27. Oktober kam ein zweiter, härterer Brief. Er verlangte, dass die USA auch ihre Raketen aus der Türkei abziehen.\n\n**Ein Abschuss.** Am selben Tag schossen sowjetische Soldaten über Kuba ein US-Aufklärungsflugzeug ab, also ein Flugzeug zum Ausspähen. Der Pilot starb. Deshalb forderten hohe Offiziere der USA einen Gegenschlag, also einen Angriff als Antwort.\n\n**Ein geheimes Gespräch.** Kennedy wollte den Krieg trotzdem vermeiden. Sein Bruder Robert, der Justizminister, sprach heimlich mit dem sowjetischen Botschafter."
+          en: "Khrushchev, head of the Soviet government, was now looking for a way out. He did not want war, but he did not want to look like the loser either.\n\n**Two letters.** On 26 October he wrote to Kennedy: if the USA promised not to attack Cuba, he would withdraw the missiles. On 27 October a second, tougher letter arrived. It demanded that the USA also withdraw its missiles from Turkey.\n\n**A plane shot down.** The same day Soviet soldiers shot down a US reconnaissance plane, that is, a plane for spying, over Cuba. The pilot died. So senior officers of the USA demanded a counterstrike, meaning an attack in return.\n\n**A secret talk.** Kennedy still wanted to avoid war. His brother Robert, the attorney general, talked in secret with the Soviet ambassador."
       - type: multiple-choice
         id: briefe-forderungen
         text:
@@ -162,8 +167,8 @@ blocks:
               de: Das stand im zweiten Brief. Er wurde im Radio verlesen.
               en: This was in the second letter. It was read out on the radio.
         explanation:
-          de: Chruschtschow suchte einen Ausweg, ohne das Gesicht zu verlieren. Er verband den Raketenabzug mit einer Gegenleistung der USA.
-          en: Khrushchev looked for a way out without losing face. He tied the withdrawal of the missiles to something in return from the USA.
+          de: "Chruschtschow suchte einen Ausweg, ohne das Gesicht zu verlieren. Deshalb verlangte er etwas von den USA dafür, dass er die Raketen abzog."
+          en: "Khrushchev looked for a way out without losing face. So he asked the USA for something in return for withdrawing the missiles."
       - type: single-choice
         id: kennedy-antwort
         text:
@@ -199,8 +204,8 @@ blocks:
               de: Kennedy blieb im Gespräch, auch heimlich über seinen Bruder Robert.
               en: Kennedy stayed in talks, in secret too through his brother Robert.
         explanation:
-          de: Kennedy ging auf das Angebot ein und zeigte Härte nach außen. Über die Türkei wurde heimlich verhandelt. So konnten beide Seiten sagen, sie hätten nicht nachgegeben.
-          en: Kennedy took up the offer and showed toughness in public. Turkey was negotiated in secret. So both sides could say they had not given in.
+          de: "Kennedy nahm das Angebot aus dem ersten Brief an und blieb nach außen hart. Über die Türkei verhandelte er heimlich. So konnten beide Seiten sagen, sie hätten nicht nachgegeben."
+          en: "Kennedy accepted the offer in the first letter and stayed tough in public. He negotiated about Turkey in secret. So both sides could say they had not given in."
   - type: section
     id: loesung
     title:
@@ -209,8 +214,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Am 28. Oktober gab Chruschtschow nach. Sein Brief wurde im Radio verlesen. Die Raketen wurden abgebaut. Die USA sagten zu, Kuba nicht anzugreifen. Dieses Versprechen galt unter Bedingungen, ein förmlicher Vertrag kam nie zustande. Später richteten beide Regierungen einen direkten Draht zwischen Washington und Moskau ein, damit sie in einer Krise schnell sprechen konnten.
-          en: On 28 October Khrushchev gave in. His letter was read out on the radio. The missiles were dismantled. The USA pledged not to attack Cuba. The pledge came with conditions and no formal treaty was ever signed. Later both governments set up a direct line between Washington and Moscow so they could talk quickly in a crisis.
+          de: "Am 28. Oktober gab Chruschtschow nach. Er wollte keinen Atomkrieg, und er hatte etwas erreicht: Die USA sagten zu, Kuba nicht anzugreifen. Sein Brief wurde im Radio verlesen, und die Raketen wurden abgebaut.\n\nDas Versprechen der USA galt nur unter Bedingungen: Die UNO sollte auf Kuba prüfen, ob die Raketen weg waren. Castro ließ das nicht zu. Deshalb kam auch kein förmlicher Vertrag zustande.\n\nCastro war wütend, weil die beiden Großmächte über Kuba entschieden hatten, ohne ihn zu fragen.\n\nSpäter richteten beide Regierungen einen direkten Draht zwischen Washington und Moskau ein. So konnten sie in einer Krise schnell miteinander sprechen."
+          en: "On 28 October Khrushchev gave in. He did not want a nuclear war, and he had achieved something: the USA pledged not to attack Cuba. His letter was read out on the radio and the missiles were dismantled.\n\nThe pledge of the USA came with conditions: the UN was to check on Cuba whether the missiles were gone. Castro did not allow this. So no formal treaty was ever signed either.\n\nCastro was furious because the two great powers had decided about Cuba without asking him.\n\nLater both governments set up a direct line between Washington and Moscow. So they could talk to each other quickly in a crisis."
       - type: quote
         text:
           de: „[…] hat die Sowjetregierung einen neuen Befehl gegeben, die Waffen abzubauen, die Sie als Angriffswaffen bezeichnet haben, sie zu verpacken und in die Sowjetunion zurückzubringen.“
@@ -225,6 +230,10 @@ blocks:
           de: "Briefauszug, US-Außenministerium (Foreign Relations of the United States); deutsche Fassung: eigene Übersetzung"
           en: Letter extract, US Department of State (Foreign Relations of the United States)
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer schrieb den Brief wann, an wen und wozu? Das beantwortet das Quellenkärtchen."
+          en: "Who wrote the letter, when, to whom and why? The source card answers this."
       - type: table
         caption:
           de: Quellenkärtchen zu Chruschtschows Brief
@@ -254,16 +263,16 @@ blocks:
               en: For Kennedy, and on the radio for the world public
           - - de: Warum?
               en: Why?
-            - de: Er wollte die Krise beenden und den Rückzug als Zugeständnis an Frieden zeigen
-              en: He wanted to end the crisis and present the withdrawal as a concession
+            - de: Er wollte die Krise beenden und den Rückzug als Beitrag zum Frieden zeigen
+              en: He wanted to end the crisis and present the withdrawal as a contribution to peace
           - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
               en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Brief ist erhalten."
               en: "Relic: the letter survives."
       - type: text
         text:
-          de: "Auch Kennedy hatte eine Sicht: Er stellte die Lösung als Erfolg seiner Standhaftigkeit dar: Er sei hart geblieben und habe nicht nachgegeben. Beide Seiten erzählten die Krise so, dass sie nicht als Verlierer dastanden."
-          en: "Kennedy also had a view: he presented the solution as a success of his firmness: he had stayed tough and not given way. Both sides told the crisis in a way that did not make them look like losers."
+          de: "Auch Kennedy erzählte die Lösung auf seine Weise: Er sei hart geblieben und habe nicht nachgegeben. Das konnte er sagen, weil die Zusage zur Türkei geheim blieb. Beide Seiten wollten nicht als Verlierer dastehen."
+          en: "Kennedy also told the solution in his own way: he had stayed tough and not given way. He could say this because the promise about Turkey stayed secret. Neither side wanted to look like the loser."
   - type: section
     id: barometer
     title:
@@ -272,8 +281,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Die Kubakrise ist die dritte Krise auf deinem Barometer. Sie steht ganz oben. Ein **Zwischenfall** ist ein Ereignis, das niemand geplant hat, zum Beispiel ein Fehler oder ein Schuss. Am 27. Oktober gab es mehrere, etwa den Abschuss des US-Flugzeugs.
-          en: The Cuban Missile Crisis is the third crisis on your barometer. It stands at the very top. An **incident** is an event that nobody planned, for example a mistake or a shot. On 27 October there were several, such as the shooting down of the US plane.
+          de: "Je höher die Stufe, desto größer war die Gefahr, dass die beiden Blöcke gegeneinander Krieg führen. Wie gefährlich war die Kubakrise im Vergleich? Sie ist die dritte Krise auf deinem Barometer und steht ganz oben.\n\nDer Grund: Ein **Zwischenfall** hätte den Krieg auslösen können. So heißt ein Ereignis, das niemand geplant hat, zum Beispiel ein Fehler oder ein Schuss. Am 27. Oktober gab es mehrere, etwa den Abschuss des US-Flugzeugs."
+          en: "The higher the level, the greater the danger that the two blocs would go to war with each other. How dangerous was the Cuban Missile Crisis in comparison? It is the third crisis on your barometer and stands at the very top.\n\nThe reason: an **incident** could have started the war. This is an event that nobody planned, for example a mistake or a shot. On 27 October there were several, such as the shooting down of the US plane."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -312,8 +321,8 @@ blocks:
               de: "Krisenbarometer mit drei Punkten: Berlin-Blockade 1948 Stufe 3, Koreakrieg 1950 Stufe 4, Kubakrise 1962 Stufe 5."
               en: "Crisis barometer with three points: Berlin Blockade 1948 level 3, Korean War 1950 level 4, Cuban Missile Crisis 1962 level 5."
             offen:
-              de: "Als Nächstes schätzt du:"
-              en: "Next you rate:"
+              de: "Als Nächstes kommt:"
+              en: "Next comes:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
@@ -331,8 +340,8 @@ blocks:
               en: Even before the crisis, soldiers of the USA and the Soviet Union fought each other on Cuba.
             correct: false
             info:
-              de: Es fiel kein Schuss zwischen den Blöcken. Es starb nur eine Handvoll Menschen.
-              en: No shot was fired between the blocs. Only a handful of people died.
+              de: "Vor der Krise kämpften sie dort nicht gegeneinander."
+              en: "Before the crisis they did not fight each other there."
           - text:
               de: Beide Regierungen hatten einander den Krieg erklärt und ihre Botschafter zurückgerufen.
               en: Both governments had declared war on each other and recalled their ambassadors.
@@ -365,8 +374,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Zurück zur Leitfrage:** Wie nah war die Welt im Kalten Krieg einem Krieg – und warum kam er nie? Eine begründete Antwort hat drei Teile: eine Einschätzung, zwei Belege und einen Grund, warum es nicht zum Krieg kam. Ein wichtiger Grund war die **Abschreckung**: Jede Seite drohte so hart, dass der andere nicht angriff."
-          en: "**Back to the key question:** How close did the world come to war in the Cold War – and why did it never happen? A reasoned answer has three parts: an assessment, two pieces of evidence and a reason why war did not come. One important reason was **deterrence**: each side threatened so hard that the other did not attack."
+          de: "**Zurück zur Leitfrage:** Wie nah war die Welt im Kalten Krieg einem Krieg zwischen den beiden Blöcken – und warum kam er nie?\n\nEine begründete Antwort hat drei Teile: eine Einschätzung, zwei Belege und einen Grund, warum es nicht zum Krieg kam. Ein wichtiger Grund war die **Abschreckung**: Jede Seite drohte so hart, dass die andere nicht angriff."
+          en: "**Back to the key question:** How close did the world come to a war between the two blocs in the Cold War – and why did it never happen?\n\nA reasoned answer has three parts: an assessment, two pieces of evidence and a reason why war did not come. One important reason was **deterrence**: each side threatened so hard that the other did not attack."
       - type: multiple-choice
         id: ausweg
         text:
@@ -385,8 +394,8 @@ blocks:
               en: Both governments knew that a nuclear war would also have destroyed their own country.
             correct: true
             info:
-              de: Diese Abschreckung hielt die Staatschefs zurück.
-              en: This deterrence held the leaders back.
+              de: "Diese Abschreckung hielt Kennedy und Chruschtschow zurück."
+              en: "This deterrence held Kennedy and Khrushchev back."
           - text:
               de: Die Raketen auf Kuba waren noch nicht startklar, deshalb entfiel die Gefahr.
               en: The missiles on Cuba were not yet ready to launch, so the danger fell away.
@@ -402,8 +411,8 @@ blocks:
               de: So konnte keine Seite als Verlierer erscheinen.
               en: So neither side had to appear as the loser.
         explanation:
-          de: Der Krieg kam nicht, weil beide Seiten Auswege suchten und ein Atomkrieg für beide zu teuer war. Zufall und Glück spielten auch eine Rolle.
-          en: The war did not come because both sides looked for ways out and a nuclear war was too costly for both. Chance and luck also played a part.
+          de: "Es kam nicht zum Krieg, weil beide Seiten Auswege suchten. Ein Atomkrieg hätte beide zu viel gekostet. Aber auch Zufall und Glück spielten eine Rolle."
+          en: "There was no war because both sides looked for ways out. A nuclear war would have cost both too much. But chance and luck also played a part."
       - type: ordering
         id: tage
         text:
@@ -451,12 +460,53 @@ blocks:
               de: Das verbindet Gefahr und Grund für das gute Ende.
               en: This links the danger and the reason for the good ending.
           - text:
-              de: Die Gefahr war schon nach dem ersten Brief vorbei, spätere Zwischenfälle spielten keine Rolle.
-              en: The danger was over after the first letter, and later incidents played no part.
+              de: "Die Welt war zwar in Gefahr, doch ohne einen Befehl der Staatschefs hätte kein Krieg beginnen können."
+              en: "The world was in danger, it is true, but without an order from the leaders no war could have started."
             correct: false
             info:
-              de: Nach dem ersten Brief kam noch ein zweiter, härterer, und der Abschuss.
-              en: After the first letter a second, tougher one came, and the shoot-down.
+              de: "Auch ein Fehler oder eine Entscheidung vor Ort hätte den Krieg auslösen können."
+              en: "A mistake or a decision on the spot could also have started the war."
         explanation:
-          de: "Ein Urteil verbindet Einschätzung und Belege. Hier: sehr nah, wegen der Atomwaffen und Zwischenfälle, abgewendet durch Auswege."
-          en: "A judgement links assessment and evidence. Here: very close, because of nuclear weapons and incidents, averted by ways out."
+          de: "Ein Urteil verbindet Einschätzung und Belege. Hier: Die Welt war sehr nah am Krieg, weil Atomwaffen bereitstanden und Zwischenfälle drohten. Auswege verhinderten ihn."
+          en: "A judgement links assessment and evidence. Here: the world was very close to war because nuclear weapons stood ready and incidents threatened. Ways out prevented it."
+      - type: open-task
+        id: lage-erklaeren
+        task:
+          de: |
+            Beschreibe in eigenen Worten, wie die Lage im Oktober 1962 war und was die Menschen dazu brachte, Raketen aufzustellen (Kuba und Sowjetunion), sie abzuwehren (USA) und am Ende nachzugeben.
+
+            Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?
+          en: |
+            Describe in your own words what the situation was like in October 1962 and what led the people to put up missiles (Cuba and the Soviet Union), to block them (USA) and in the end to give in.
+
+            What would have had to change from outside for the people to act differently?
+        points:
+          - text:
+              de: Ich nenne, warum Kuba Schutz suchte, zum Beispiel wegen der Landung in der Schweinebucht.
+              en: I say why Cuba looked for protection, for example because of the landing in the Bay of Pigs.
+            source: /zwei-bloecke/kuba-lage/#einstieg
+          - text:
+              de: Ich nenne einen Grund der Sowjetunion für die Raketen auf Kuba.
+              en: I give one reason why the Soviet Union put missiles on Cuba.
+            source: /zwei-bloecke/kuba-lage/#karte
+          - text:
+              de: Ich erkläre, warum die USA sich bedroht fühlten und trotzdem keinen Atomkrieg wollten.
+              en: I explain why the USA felt threatened and still did not want a nuclear war.
+            source: /zwei-bloecke/kuba-tage/#sperre
+          - text:
+              de: Ich nenne, was sich von außen hätte ändern müssen, und begründe es mit „weil“.
+              en: I say what would have had to change from outside and give a reason with “because”.
+            kind: form
+        solution:
+          de: |
+            Im Oktober 1962 standen Raketen der Sowjetunion auf Kuba, und die USA hatten sie auf Fotos entdeckt.
+
+            Kuba suchte Schutz, weil die USA 1961 die Landung in der Schweinebucht unterstützt hatten und Kuba einen neuen Angriff fürchtete. Die Sowjetunion wollte Kuba schützen, die US-Raketen in der Türkei ausgleichen und im Wettlauf der Atomwaffen aufholen. Die USA fühlten sich bedroht, weil die Raketen ihr Land treffen konnten. Sie wollten aber keinen Atomkrieg, weil er auch sie zerstört hätte. Deshalb sperrte Kennedy Kuba ab und verhandelte, und Chruschtschow gab am Ende nach.
+
+            Von außen hätten sich zwei Dinge ändern müssen. Erstens: Die USA hätten Kuba nicht bedrohen dürfen. Dann hätte Castro keine Raketen zum Schutz gebraucht. Zweitens: Die USA hätten keine Raketen in der Türkei aufstellen dürfen. Dann hätte die Sowjetunion weniger Grund gehabt, Raketen auf Kuba aufzustellen. Ohne diese Raketen hätten die USA Kuba nicht absperren müssen.
+          en: |
+            In October 1962 there were Soviet missiles on Cuba, and the USA had discovered them in photos.
+
+            Cuba looked for protection because the USA had supported the landing in the Bay of Pigs in 1961 and Cuba feared a new attack. The Soviet Union wanted to protect Cuba, balance the US missiles in Turkey and catch up in the race for nuclear weapons. The USA felt threatened because the missiles could hit its territory. But it did not want a nuclear war, because that would have destroyed it too. So Kennedy cut Cuba off and negotiated, and in the end Khrushchev gave in.
+
+            Two things would have had to change from outside. First, the USA would have had to stop threatening Cuba. Then Castro would not have needed missiles for protection. Second, the USA would have had to keep its missiles out of Turkey. Then the Soviet Union would have had less reason to put missiles on Cuba. Without those missiles the USA would not have had to cut Cuba off.

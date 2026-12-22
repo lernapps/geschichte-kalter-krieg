@@ -2,10 +2,13 @@ title:
   de: Europa wächst zusammen
   en: Europe grows together
 description:
-  de: Die wichtigsten Schritte der europäischen Einigung von der Montanunion bis zur Europäischen Union beschreiben.
-  en: Describe the main steps of European integration from the Coal and Steel Community to the European Union.
+  de: "Die wichtigsten Schritte der europäischen Einigung von der Montanunion bis zur Europäischen Union beschreiben."
+  en: "Describe the main steps of European integration from the Coal and Steel Community to the European Union."
 competencies:
   - europaeische-einigung
+scope:
+  de: "Die Seite zeigt die europäische Einigung. Gründe: Nach zwei Weltkriegen wollten viele Menschen in Westeuropa Frieden; im Kalten Krieg fühlten sie sich vom Osten bedroht. Frankreich wollte Sicherheit vor Deutschland, die Bundesrepublik wollte wieder Vertrauen und Mitsprache gewinnen, alle hofften auf Wohlstand, die USA wollten einen starken Westen. Die Sowjetunion lehnte die Einigung des Westens ab. Schritte: Schuman-Erklärung 1950 (Vorschlag), Montanunion 1951 mit sechs Staaten (Bundesrepublik, Frankreich, Italien, Belgien, Niederlande, Luxemburg), weil Kohle und Stahl für Waffen gebraucht wurden; Römische Verträge 1957 (Europäische Wirtschaftsgemeinschaft, Abbau der Zölle); Vertrag von Maastricht 1992, Europäische Union 1993; Euro-Bargeld 2002; Osterweiterung 2004. Beitritte: 1973 Dänemark, Irland, Vereinigtes Königreich; 1981 Griechenland; 1986 Spanien, Portugal; 1995 Österreich, Finnland, Schweden (nach Ende des Kalten Krieges, Interesse am gemeinsamen Markt und an Mitsprache); 2004 zehn Staaten; 2007 Bulgarien, Rumänien; 2013 Kroatien; 2020 Austritt des Vereinigten Königreichs nach der Abstimmung 2016, 27 Mitglieder. Staaten Osteuropas konnten erst nach dem Ende des Ostblocks beitreten."
+  en: "The page shows European integration. Reasons: after two world wars many people in Western Europe wanted peace; in the Cold War they felt threatened by the East. France wanted security from Germany, West Germany wanted to win back trust and a say, all hoped for prosperity, and the USA wanted a strong West. The Soviet Union rejected the unification of the West. Steps: Schuman Declaration 1950 (proposal), Coal and Steel Community 1951 with six states (West Germany, France, Italy, Belgium, Netherlands, Luxembourg), because coal and steel were needed for weapons; Treaties of Rome 1957 (European Economic Community, tariffs phased out); Maastricht Treaty 1992, European Union 1993; euro cash 2002; eastern enlargement 2004. Joining: 1973 Denmark, Ireland, United Kingdom; 1981 Greece; 1986 Spain, Portugal; 1995 Austria, Finland, Sweden (after the end of the Cold War, wanting the common market and a say); 2004 ten states; 2007 Bulgaria, Romania; 2013 Croatia; 2020 the United Kingdom leaves after the 2016 vote, 27 members. States of Eastern Europe could join only after the end of the Eastern bloc."
 blocks:
   - type: section
     id: einstieg
@@ -16,27 +19,35 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite lernst du die wichtigsten Schritte der **europäischen Einigung** von 1951 bis heute. Dazu gehört die Frage: Wie wurde aus verfeindeten Staaten ein Zusammenschluss?
+            Auf dieser Seite lernst du die wichtigsten Schritte der **europäischen Einigung** von 1951 bis heute. Dabei geht es um die Frage: Wie wurde aus verfeindeten Staaten ein Zusammenschluss?
 
-            Nach zwei Weltkriegen wollten viele Menschen in Westeuropa nie wieder Krieg. Außerdem sahen sie sich im Kalten Krieg zwischen den Blöcken. Ein enger Zusammenschluss sollte sie sicherer und stärker machen.
+            Nach zwei Weltkriegen wollten viele Menschen in Westeuropa nie wieder Krieg. Außerdem begann der Kalte Krieg, und viele fühlten sich vom Osten bedroht. Deshalb sollte ein enger Zusammenschluss Westeuropa sicherer und stärker machen.
+
+            Die Staaten hatten dabei auch eigene Ziele. **Frankreich** wollte sicher sein, dass Deutschland nie wieder angreift. Die **Bundesrepublik** wollte, dass man ihr wieder vertraute, und als gleicher Partner mitreden. Alle beteiligten Länder hofften, durch mehr Handel wohlhabender zu werden. Auch die **USA** unterstützten die Einigung, weil sie einen starken Westen gegen die Sowjetunion wollten.
+
+            Die **Sowjetunion** dagegen lehnte Schumans Plan ab. Sie sah in der Einigung des Westens ein Lager, das sich gegen sie richtete.
           en: |
-            On this page you learn the main steps of **European integration** from 1951 to today. This includes the question: how did enemy states become a union?
+            On this page you learn the main steps of **European integration** from 1951 to today. The question is: how did states that had been enemies become a union?
 
-            After two world wars many people in Western Europe wanted never to have war again. In the Cold War they also saw themselves between the blocs. A close union was meant to make them safer and stronger.
+            After two world wars many people in Western Europe never wanted war again. The Cold War also began, and many felt threatened by the East. So a close union was meant to make Western Europe safer and stronger.
+
+            The states also had aims of their own. **France** wanted to be sure that Germany would never attack again. **West Germany** wanted others to trust it again, and to have a say as an equal partner. All the countries involved hoped to become better off through more trade. The **USA** also supported integration, because it wanted a strong West against the Soviet Union.
+
+            The **Soviet Union**, however, rejected Schuman's plan. It saw in the unification of the West a camp directed against itself.
       - type: definition
         term:
           de: Europäische Einigung
           en: European integration
         explanation:
-          de: Der Weg, auf dem europäische Staaten seit 1951 immer enger zusammenarbeiten. Heute gehören dazu die Europäische Union und ihre Regeln.
-          en: The path on which European states have worked ever more closely together since 1951. Today this includes the European Union and its rules.
+          de: "Der Weg, auf dem europäische Staaten seit 1951 immer enger zusammenarbeiten. Heute gehören dazu die Europäische Union und ihre Regeln."
+          en: "The path on which European states have worked ever more closely together since 1951. Today this includes the European Union and its rules."
       - type: definition
         term:
           de: Europäische Union (EU)
           en: European Union (EU)
         explanation:
-          de: Der Zusammenschluss von heute 27 Staaten, seit 1993 mit diesem Namen. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt (einen gemeinsamen Markt, in dem Waren frei über die Grenzen gehen).
-          en: The union of today 27 states, with this name since 1993. The states have common rules and a single market (a common market in which goods cross borders freely).
+          de: "Der Zusammenschluss von heute 27 Staaten, der seit 1993 diesen Namen trägt. Die Staaten haben gemeinsame Regeln und einen Binnenmarkt: einen gemeinsamen Markt, in dem Waren frei über die Grenzen gehen."
+          en: "The union of what are today 27 states, which has had this name since 1993. The states have common rules and a single market: a common market in which goods cross borders freely."
   - type: section
     id: karte
     title:
@@ -45,8 +56,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Staaten, die nie dazugehörten, sind nicht gefärbt.
-          en: Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that never belonged are not coloured.
+          de: "Welche Staaten traten wann bei? Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Nicht gefärbt sind Staaten, die nie dazugehörten."
+          en: "Which states joined when? Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that have never belonged are not coloured."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -180,17 +191,45 @@ blocks:
       - type: text
         text:
           de: |
-            - **1950/51 Montanunion** (eine gemeinsame Behörde für Kohle und Stahl, „Montan“ heißt Bergbau): Frankreichs Außenminister Robert Schuman schlug vor, Kohle und Stahl gemeinsam zu verwalten. Das waren die Rohstoffe der Rüstung, also der Waffenproduktion. Sechs Staaten unterzeichneten 1951 den Vertrag.
-            - **1957 Römische Verträge** (in Rom unterzeichnet): Die sechs gründeten die Europäische Wirtschaftsgemeinschaft. Sie baute **Zölle** zwischen den Mitgliedern ab, also Abgaben auf eingeführte Waren.
-            - **1993 Europäische Union:** Der Vertrag von Maastricht (1992 in der niederländischen Stadt unterzeichnet) schuf die EU mit gemeinsamer Politik.
-            - **2002 Euro:** Das Euro-**Bargeld**, also Münzen und Scheine, ersetzte in vielen Staaten die alten Währungen.
-            - **2004 Osterweiterung:** Nach dem Ende des **Ostblocks**, der Staaten unter sowjetischem Einfluss, traten Staaten Osteuropas bei.
+            Wie wurde die Zusammenarbeit Schritt für Schritt enger?
+
+            **1950/51: Montanunion.** „Montan“ heißt Bergbau. Kohle und Stahl waren die Rohstoffe der Rüstung, also der Waffenproduktion. Frankreichs Außenminister Robert Schuman schlug deshalb vor, sie gemeinsam zu verwalten: Wer sie gemeinsam verwaltet, kann schwer heimlich Waffen gegen die anderen bauen. Die Montanunion war eine gemeinsame Behörde dafür. Sechs Staaten unterzeichneten 1951 den Vertrag.
+
+            **1957: Römische Verträge.** Die sechs Staaten wollten mehr miteinander handeln und wohlhabender werden. Darum gründeten sie in Rom die Europäische Wirtschaftsgemeinschaft. Sie baute die **Zölle** zwischen den Mitgliedern ab, also die Abgaben auf eingeführte Waren.
+
+            **Neue Mitglieder:** Weil der gemeinsame Markt Erfolg hatte, wollten weitere Staaten dazugehören, zum Beispiel 1973 das Vereinigte Königreich. Griechenland, Spanien und Portugal wollten nach dem Ende ihrer Diktaturen auch ihre junge Demokratie absichern.
+
+            **1993: Europäische Union.** Die Staaten wollten nicht nur beim Handel, sondern auch in der Politik zusammenarbeiten. Dafür unterzeichneten sie 1992 in der niederländischen Stadt Maastricht einen Vertrag. Er schuf 1993 die EU.
+
+            **1995: Drei neue Mitglieder.** Österreich, Finnland und Schweden hatten im Kalten Krieg keinem Bündnis angehört. Nach seinem Ende war ein Beitritt für sie leichter. Sie wollten am gemeinsamen Markt teilhaben und in Europa mitentscheiden.
+
+            **2002: Euro.** Gemeinsames Geld sollte Handel und Reisen einfacher machen. Deshalb ersetzte das Euro-**Bargeld**, also Münzen und Scheine, in vielen Staaten die alten Währungen.
+
+            **2004: Osterweiterung.** Der **Ostblock**, die Staaten unter sowjetischem Einfluss, bestand nun nicht mehr. Viele Staaten Osteuropas wollten in die EU, weil sie sich mehr Sicherheit und Wohlstand erhofften. Die alten Mitglieder wollten ein friedliches, stabiles Europa und neue Märkte.
+
+            **2020: Ein Staat geht.** 2016 stimmten die Menschen im Vereinigten Königreich über die EU ab. Viele wollten über Gesetze und Zuwanderung wieder allein entscheiden. Deshalb stimmte eine knappe Mehrheit für den Austritt. 2020 verließ das Land die EU.
+
+            Wie dachte Schuman sich den Weg zu einem vereinten Europa? Lies seinen Satz:
           en: |
-            - **1950/51 Coal and Steel Community** (a common authority for coal and steel, “Montan” means mining): France's foreign minister Robert Schuman proposed running coal and steel together. These were the raw materials of armament, that is of making weapons. Six states signed the treaty in 1951.
-            - **1957 Treaties of Rome** (signed in Rome): The six founded the European Economic Community. It phased out **tariffs** between its members, that is, charges on imported goods.
-            - **1993 European Union:** The Maastricht Treaty (signed in 1992 in the Dutch city) created the EU with common policies.
-            - **2002 Euro:** Euro **cash**, that is coins and notes, replaced the old currencies in many states.
-            - **2004 Eastern enlargement:** After the end of the **Eastern bloc**, the states under Soviet influence, states of Eastern Europe joined.
+            How did cooperation become closer step by step?
+
+            **1950/51: Coal and Steel Community.** In German it is called the “Montanunion”; “Montan” means mining. Coal and steel were the raw materials of armament, that is, of making weapons. So France's foreign minister Robert Schuman proposed running them together: those who run them together can hardly build weapons against one another in secret. The Community was a common authority for this. Six states signed the treaty in 1951.
+
+            **1957: Treaties of Rome.** The six states wanted to trade more with each other and become better off. So in Rome they founded the European Economic Community. It phased out **tariffs** between its members, that is, the charges on imported goods.
+
+            **New members:** because the common market was a success, more states wanted to belong, for example the United Kingdom in 1973. After the end of their dictatorships, Greece, Spain and Portugal also wanted to secure their young democracies.
+
+            **1993: European Union.** The states wanted to work together not only in trade but also in politics. For this they signed a treaty in the Dutch city of Maastricht in 1992. It created the EU in 1993.
+
+            **1995: Three new members.** Austria, Finland and Sweden had belonged to no alliance in the Cold War. After it ended, joining was easier for them. They wanted to share in the common market and have a say in Europe.
+
+            **2002: Euro.** Shared money was meant to make trade and travel easier. So euro **cash**, that is coins and notes, replaced the old currencies in many states.
+
+            **2004: Eastern enlargement.** The **Eastern bloc**, the states under Soviet influence, no longer existed. Many states of Eastern Europe wanted to join the EU because they hoped for more security and prosperity. The old members wanted a peaceful, stable Europe and new markets.
+
+            **2020: A state leaves.** In 2016 people in the United Kingdom voted on the EU. Many wanted to decide alone again about laws and immigration. So a narrow majority voted to leave. In 2020 the country left the EU.
+
+            How did Schuman imagine the way to a united Europe? Read his sentence:
       - type: quote
         text:
           de: "„Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen.“"
@@ -205,6 +244,10 @@ blocks:
           de: Erklärung des französischen Außenministers, Europäische Union (europa.eu)
           en: Declaration by the French foreign minister, European Union (europa.eu)
         licence: CC-BY-4.0
+      - type: text
+        text:
+          de: "Wer schrieb diesen Satz, für wen und mit welchem Ziel? Das Quellenkärtchen beantwortet diese Fragen."
+          en: "Who wrote this sentence, for whom and with what aim? The source card answers these questions."
       - type: table
         caption:
           de: Quellenkärtchen zur Schuman-Erklärung
@@ -234,16 +277,16 @@ blocks:
               en: For governments and the public in Europe
           - - de: Warum?
               en: Why?
-            - de: Er wollte Frankreich und Deutschland so verbinden, dass ein Krieg unmöglich wird
-              en: He wanted to link France and Germany so that war becomes impossible
+            - de: "Er wollte Frankreich und Deutschland so verbinden, dass kein Krieg mehr möglich ist"
+              en: "He wanted to link France and Germany so that war is no longer possible"
           - - de: Überrest (aus der Zeit) oder Tradition (später erzählt)?
               en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Der Text ist erhalten. Der 9. Mai ist heute der Europatag."
               en: "Relic: the text survives. 9 May is Europe Day today."
       - type: text
         text:
-          de: Die Erklärung ist die Quelle. Dass sie der Beginn der Einigung war, ist eine spätere Deutung. Die Sowjetunion lehnte den Schuman-Plan ab und sah in der Westeinigung ein Gegenlager.
-          en: The declaration is the source. That it was the beginning of integration is a later interpretation. The Soviet Union rejected the Schuman Plan and saw in the unification of the West a rival camp.
+          de: "Die Erklärung selbst ist die Quelle. Dass mit ihr die Einigung begann, haben Menschen erst später so gedeutet."
+          en: "The declaration itself is the source. That integration began with it is how people interpreted it only later."
   - type: section
     id: uebung
     title:
@@ -267,8 +310,8 @@ blocks:
           - de: Beitritt vieler Staaten, vor allem aus Osteuropa
             en: Many states join, mostly from Eastern Europe
         explanation:
-          de: Die Montanunion entstand 1951, die Römischen Verträge 1957, der Vertrag von Maastricht 1992 und die EU 1993. Das Euro-Bargeld kam 2002, die Osterweiterung 2004.
-          en: The Coal and Steel Community arose in 1951, the Treaties of Rome in 1957, the Maastricht Treaty in 1992 and the EU in 1993. Euro cash came in 2002, the eastern enlargement in 2004.
+          de: "Die Montanunion entstand 1951 und die Europäische Wirtschaftsgemeinschaft 1957 durch die Römischen Verträge. Der Vertrag von Maastricht folgte 1992, die EU 1993. Das Euro-Bargeld kam 2002, die Osterweiterung 2004."
+          en: "The Coal and Steel Community arose in 1951 and the European Economic Community in 1957 through the Treaties of Rome. The Maastricht Treaty followed in 1992, the EU in 1993. Euro cash came in 2002, the eastern enlargement in 2004."
       - type: single-choice
         id: kohle-stahl
         text:
@@ -280,25 +323,25 @@ blocks:
               en: Coal and steel were Europe's most important exports. They earned the most money.
             correct: false
             info:
-              de: Sie waren auch wichtige Handelsgüter. Den Ausschlag gab aber, wofür man sie brauchte.
-              en: They were also important goods for trade. What decided it, though, was what they were needed for.
+              de: "Mit ihnen wurde auch gehandelt. Entscheidend war aber, wofür man sie brauchte."
+              en: "They were also traded. But what counted was what they were needed for."
           - text:
-              de: Die USA hatten es gefordert. Sie wollten Europa so besser lenken können.
-              en: The USA had demanded it. They wanted to steer Europe better that way.
+              de: Die USA hatten es verlangt. Sie wollten Europa auf diese Weise besser lenken können.
+              en: The USA had demanded it. They wanted to be able to steer Europe better in this way.
             correct: false
             info:
-              de: Der Vorschlag kam von Frankreichs Außenminister Schuman. Die USA unterstützten ihn, forderten ihn aber nicht.
-              en: The proposal came from France's foreign minister Schuman. The USA supported it but did not demand it.
+              de: "Der Vorschlag kam von Frankreichs Außenminister Schuman. Die USA unterstützten ihn, forderten ihn aber nicht."
+              en: "The proposal came from France's foreign minister Schuman. The USA supported it but did not demand it."
           - text:
               de: Aus ihnen wurden Waffen gebaut. Gemeinsam verwaltet, ließ sich Aufrüstung schwerer verstecken.
               en: Weapons were made from them. Run together, arming was harder to hide.
             correct: true
             info:
-              de: So sollte Vertrauen zwischen Frankreich und Deutschland entstehen.
-              en: This was meant to build trust between France and Germany.
+              de: "So sollte zwischen Frankreich und Deutschland Vertrauen entstehen."
+              en: "In this way trust was meant to grow between France and Germany."
         explanation:
-          de: Der erste Schritt band die Rüstungsrohstoffe zusammen. Aus der wirtschaftlichen Zusammenarbeit sollte politisches Vertrauen wachsen.
-          en: The first step tied the armament raw materials together. Economic cooperation was meant to grow into political trust.
+          de: "Der erste Schritt verband die Rohstoffe, die man für Waffen brauchte. Aus der Zusammenarbeit in der Wirtschaft sollte Vertrauen in der Politik wachsen."
+          en: "The first step joined the raw materials needed for weapons. Cooperation in the economy was meant to grow into trust in politics."
       - type: single-choice
         id: solidaritaet
         text:
@@ -325,15 +368,15 @@ blocks:
               en: Through single projects in which states work together in practice.
             correct: true
             info:
-              de: Die gemeinsame Verwaltung von Kohle und Stahl war so ein Projekt. Aus gemeinsamer Arbeit sollte Vertrauen wachsen.
-              en: Running coal and steel together was such a project. Shared work was meant to build trust.
+              de: "Die gemeinsame Verwaltung von Kohle und Stahl war so ein Projekt. Aus gemeinsamer Arbeit sollte Vertrauen wachsen."
+              en: "Running coal and steel together was such a project. Shared work was meant to build trust."
           - text:
               de: Durch einen großen Plan, den die Regierungen gemeinsam beschließen.
               en: Through one big plan that the governments agree on together.
             correct: false
             info:
-              de: Schuman setzt gerade nicht auf einen großen Plan, sondern auf Schritte nacheinander.
-              en: Schuman does not rely on one big plan but on one step after another.
+              de: "Schuman setzt gerade nicht auf einen großen Plan, sondern auf Schritte nacheinander."
+              en: "Schuman does not rely on one big plan but on one step after another."
           - text:
               de: Durch eine Abstimmung, bei der die Europäer über einen Staat entscheiden.
               en: Through a vote in which the Europeans decide on one state.
@@ -349,8 +392,8 @@ blocks:
               de: Schuman sprach als französischer Außenminister. Die Erklärung nennt keinen Druck von außen.
               en: Schuman spoke as France's foreign minister. The declaration names no pressure from outside.
         explanation:
-          de: "Der Satz beschreibt eine Strategie: Vertrauen durch gemeinsame Aufgaben, nicht durch einen Gründungsakt."
-          en: "The sentence describes a strategy: trust through shared tasks, not through a founding act."
+          de: "Schuman beschreibt einen Weg: Vertrauen soll durch gemeinsame Aufgaben wachsen, nicht durch einen einzigen großen Beschluss."
+          en: "Schuman describes a way: trust is meant to grow through shared tasks, not through a single big decision."
       - type: multiple-choice
         id: nicht-gruender
         text:
@@ -399,25 +442,25 @@ blocks:
               en: Their governments had not applied for membership before 2004.
             correct: false
             info:
-              de: Nach 1989 bewarben sich viele Staaten Osteuropas. Der Antrag allein genügte aber nicht.
-              en: After 1989 many states of Eastern Europe applied. An application alone was not enough, though.
+              de: "Nach 1989 bewarben sich viele Staaten Osteuropas. Ein Antrag allein genügte aber nicht."
+              en: "After 1989 many states of Eastern Europe applied. But an application alone was not enough."
           - text:
               de: Bis 1989 standen sie im Ostblock unter sowjetischem Einfluss.
               en: Until 1989 they stood in the Eastern bloc under Soviet influence.
             correct: true
             info:
-              de: Die Einigung des Westens und die Teilung in Blöcke hängen zusammen. Erst nach dem Ende der Teilung konnten sie die Bedingungen erfüllen.
-              en: The unification of the West and the division into blocs are linked. Only after the division ended could they meet the conditions.
+              de: "Die Einigung des Westens und die Teilung in Blöcke hängen zusammen. Erst nach dem Ende der Teilung konnten diese Staaten beitreten, wenn sie die Bedingungen erfüllten."
+              en: "The unification of the West and the division into blocs are linked. Only after the division had ended could these states join, if they met the conditions."
           - text:
               de: Die EU nahm erst nach der Einführung des Euro-Bargelds neue Mitglieder auf.
               en: The EU took in new members only after euro cash was introduced.
             correct: false
             info:
-              de: Die Gemeinschaft wuchs schon 1973, 1981 und 1986. Das Euro-Bargeld kam erst 2002.
-              en: The community had already grown in 1973, 1981 and 1986. Euro cash came only in 2002.
+              de: "Die Gemeinschaft wuchs schon 1973, 1981 und 1986. Das Euro-Bargeld kam erst 2002."
+              en: "The Community had already grown in 1973, 1981 and 1986. Euro cash came only in 2002."
         explanation:
-          de: Der Kalte Krieg teilte Europa. Die Erweiterung nach Osten war erst nach seinem Ende möglich.
-          en: The Cold War divided Europe. The enlargement to the east was only possible after it ended.
+          de: "Der Kalte Krieg teilte Europa. Deshalb war die Erweiterung nach Osten erst nach seinem Ende möglich."
+          en: "The Cold War divided Europe. That is why enlargement to the east was possible only after it had ended."
       - type: true-false
         id: gruender-uk
         text:
@@ -425,5 +468,5 @@ blocks:
           en: The Schuman Declaration of 1950 founded the Coal and Steel Community.
         answer: false
         explanation:
-          de: Schuman machte 1950 den Vorschlag. Gegründet wurde die Montanunion erst 1951, als sechs Staaten den Vertrag unterzeichneten. Eine Erklärung ist eine Absicht, ein Vertrag bindet die Staaten.
-          en: Schuman made the proposal in 1950. The Coal and Steel Community was founded only in 1951, when six states signed the treaty. A declaration is an intention, a treaty binds the states.
+          de: "Schuman machte 1950 nur den Vorschlag. Gegründet wurde die Montanunion erst 1951, als sechs Staaten den Vertrag unterzeichneten. Eine Erklärung zeigt eine Absicht, erst ein Vertrag bindet die Staaten."
+          en: "In 1950 Schuman only made the proposal. The Coal and Steel Community was founded only in 1951, when six states signed the treaty. A declaration shows an intention; only a treaty binds the states."

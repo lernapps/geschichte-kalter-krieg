@@ -18,6 +18,17 @@ languages:
 chapters:
   - zwei-bloecke
   - neue-ordnungen
+scope:
+  text:
+    de: "Die App erklärt die Welt im Kalten Krieg und in der Zeit danach: die zwei Blöcke mit NATO und Warschauer Pakt, Stellvertreterkriege (Korea, Vietnam, Afghanistan), die Kubakrise, die Entkolonialisierung, die europäische Einigung und die Globalisierung am Beispiel eines T-Shirts. Sie zeigt die Lage und die Motive beider Blöcke und der neuen Staaten."
+    en: "The app explains the world in the Cold War and afterwards: the two blocs with NATO and the Warsaw Pact, proxy wars (Korea, Vietnam, Afghanistan), the Cuban Missile Crisis, decolonisation, European integration and globalisation through the example of a T-shirt. It shows the situation and the motives of both blocs and of the new states."
+  out:
+    - de: Die Geschichte der zwei deutschen Staaten im Einzelnen
+      en: The history of the two German states in detail
+    - de: Der Zweite Weltkrieg und die Zeit davor
+      en: The Second World War and the time before it
+    - de: Heutige Parteipolitik und aktuelle Konflikte
+      en: Present-day party politics and current conflicts
 sources:
   - title:
       de: Nordatlantikvertrag (NATO), 1949

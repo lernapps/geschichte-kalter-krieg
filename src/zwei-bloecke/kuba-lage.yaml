@@ -2,10 +2,15 @@ title:
   de: "Kubakrise: Wie es dazu kam"
   en: "Cuban Missile Crisis: how it came about"
 description:
-  de: Verstehen, warum die Sowjetunion 1962 Raketen auf Kuba aufstellte und warum die USA das als Bedrohung sahen.
-  en: Understand why the Soviet Union put missiles on Cuba in 1962 and why the USA saw this as a threat.
+  de: "Warum stellte die Sowjetunion 1962 Raketen auf Kuba auf, und warum sahen die USA darin eine Bedrohung?"
+  en: "Why did the Soviet Union put missiles on Cuba in 1962, and why did the USA see this as a threat?"
 competencies:
   - kuba-krise
+scope:
+  de: |
+    Die Seite erklärt, wie es zur Kubakrise kam. 1959 stürzte Fidel Castro die Regierung Kubas, enteignete US-Firmen und verbündete sich mit der Sowjetunion. 1961 scheiterte die von den USA unterstützte Landung von Exilkubanern in der Schweinebucht; Kuba fürchtete einen neuen Angriff. Die USA hatten Raketen in der Türkei und in Italien und mehr Atomraketen mit großer Reichweite. Die Sowjetunion unter Nikita Chruschtschow beschloss im Mai 1962 Raketen auf Kuba, und Castro stimmte zum Schutz vor einem neuen Angriff zu: zum Schutz Kubas, als Gegengewicht und um im Atomwettlauf aufzuholen; Fachleute gewichten die Gründe verschieden. Die Raketen reichten rund 2000 km. Von Havanna: Miami rund 375 km, Washington rund 1800 km, Chicago rund 2150 km (150 km außerhalb), Los Angeles rund 3700 km. Am 14. Oktober 1962 fotografierte ein U-2-Flugzeug die Anlagen; die Beschriftungen sind die Deutung der US-Regierung. Ab dem 16. Oktober berieten Kennedys Berater geheim. Am 22. Oktober drohte Kennedy im Fernsehen, jede Rakete von Kuba aus als Angriff der Sowjetunion zu werten. Das ist Abschreckung.
+  en: |
+    The page explains how the Cuban Missile Crisis came about. In 1959 Fidel Castro overthrew the government of Cuba, took over US firms' property and allied himself with the Soviet Union. In 1961 the US-backed landing of Cuban exiles in the Bay of Pigs failed; Cuba feared a new attack. The USA had missiles in Turkey and Italy and more long-range nuclear missiles. In May 1962 the Soviet Union under Nikita Khrushchev decided on missiles for Cuba, and Castro agreed for protection against a new attack: to protect Cuba, as a counterweight and to catch up in the nuclear race; experts weigh these reasons differently. The missiles reached about 2,000 km. From Havana: Miami about 375 km, Washington about 1,800 km, Chicago about 2,150 km (150 km outside), Los Angeles about 3,700 km. On 14 October 1962 a U-2 plane photographed the sites; the labels are the US government's interpretation. From 16 October Kennedy's advisers met in secret. On 22 October Kennedy threatened on television to treat any missile from Cuba as an attack by the Soviet Union. That is deterrence.
 blocks:
   - type: section
     id: einstieg
@@ -16,13 +21,17 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite lernst du, warum es 1962 zur **Kubakrise** kam. Auf der nächsten Seite entscheidest du Schritt für Schritt, so wie die Politiker damals.
+            Auf dieser Seite lernst du, warum es 1962 zur **Kubakrise** kam. Auf der nächsten Seite erlebst du Schritt für Schritt, wie die Politiker damals entschieden.
 
-            1959 stürzte Fidel Castro auf Kuba die Regierung. Er verbündete sich mit der Sowjetunion. 1961 landeten Exilkubaner, also aus Kuba geflohene Kubaner, in der Schweinebucht an Kubas Küste. Die USA hatten sie unterstützt. Die Landung scheiterte. Kuba fürchtete einen neuen Angriff.
+            **Kuba wechselt die Seite.** 1959 stürzte Fidel Castro auf Kuba die Regierung. Er nahm Firmen aus den USA ihren Besitz auf Kuba weg. Die USA wollten ihn deshalb loswerden. Castro suchte Schutz und verbündete sich mit der Sowjetunion.
+
+            **Die Landung in der Schweinebucht.** 1961 landeten Exilkubaner, also aus Kuba geflohene Kubaner, in der Schweinebucht an Kubas Küste. Sie wollten Castro stürzen, und die USA unterstützten sie. Die Landung scheiterte. Trotzdem fürchtete Kuba einen neuen Angriff.
           en: |
-            On this page you learn why the **Cuban Missile Crisis** came about in 1962. On the next page you decide step by step like the politicians.
+            On this page you learn why the **Cuban Missile Crisis** came about in 1962. On the next page you follow step by step how the politicians decided at the time.
 
-            In 1959 Fidel Castro overthrew the government of Cuba. He allied himself with the Soviet Union. In 1961 Cuban exiles, Cubans who had fled the country, landed in the Bay of Pigs on Cuba's coast. The USA had supported them. The landing failed. Cuba feared a new attack.
+            **Cuba changes sides.** In 1959 Fidel Castro overthrew the government of Cuba. He took away the property of firms from the USA on Cuba. So the USA wanted to get rid of him. Castro looked for protection and allied himself with the Soviet Union.
+
+            **The landing in the Bay of Pigs.** In 1961 Cuban exiles, Cubans who had fled the country, landed in the Bay of Pigs on Cuba's coast. They wanted to overthrow Castro, and the USA supported them. The landing failed. Still, Cuba feared a new attack.
       - type: definition
         term:
           de: Kubakrise
@@ -38,8 +47,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Die **Karte** zeigt, wer wo stand. Die USA hatten schon Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Die Sowjetunion beschloss im Mai 1962, selbst Raketen auf Kuba aufzustellen. Ab Juli kamen sie. Die USA hatten damals mehr Atomraketen mit großer Reichweite als die Sowjetunion. Beide bauten immer mehr Atomwaffen, ein Wettlauf. Beim Knopf „Reichweite“ siehst du, wie weit die Raketen auf Kuba fliegen konnten: rund 2000 Kilometer. Der Kreis ist eine grobe Darstellung."
-          en: "The **map** shows who stood where. The USA had already put missiles in Turkey and Italy, close to the Soviet Union. In May 1962 the Soviet Union decided to put missiles on Cuba itself. They arrived from July. The USA then had more nuclear missiles with a long range than the Soviet Union. Both kept building more nuclear weapons, a race. With the button “Range” you see how far the missiles on Cuba could fly: about 2,000 kilometres. The circle is a rough representation."
+          de: "**Was wollte die Sowjetunion?** Die USA hatten Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Außerdem hatten die USA mehr Atomraketen mit großer Reichweite. Beide Staaten bauten immer mehr Atomwaffen, es war ein Wettlauf.\n\nDeshalb beschloss Nikita Chruschtschow, der die Sowjetunion führte, im Mai 1962, Raketen auf Kuba aufzustellen. So wollte er Kuba schützen und im Wettlauf aufholen. Castro stimmte zu, weil er sich von den Raketen Schutz vor einem neuen Angriff versprach. Ab Juli kamen die Raketen.\n\n**Die Karte** zeigt, wer wo stand. Mit dem Knopf „Reichweite“ siehst du, wie weit die Raketen auf Kuba fliegen konnten: rund 2000 Kilometer. Der Kreis ist nur ungefähr."
+          en: "**What did the Soviet Union want?** The USA had put missiles in Turkey and Italy, close to the Soviet Union. The USA also had more long-range nuclear missiles. Both states kept building more nuclear weapons; it was a race.\n\nSo in May 1962 Nikita Khrushchev, the leader of the Soviet Union, decided to put missiles on Cuba. In this way he wanted to protect Cuba and catch up in the race. Castro agreed because he hoped the missiles would protect him from a new attack. The missiles arrived from July.\n\n**The map** shows who stood where. With the button “Range” you see how far the missiles on Cuba could fly: about 2,000 kilometres. The circle is only approximate."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -117,6 +126,10 @@ blocks:
         nojs:
           de: Karte der Karibik und der USA. Kuba liegt in Orange vor der Südküste der USA in Blau. Im zweiten Stand zeigt ein Kreis in Blaugrün die Reichweite der Raketen auf Kuba von rund 2000 Kilometern, darin Washington.
           en: Map of the Caribbean and the USA. Cuba lies in orange off the south coast of the USA in blue. With the button “Range” a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres, with Washington inside.
+      - type: text
+        text:
+          de: "Welche Städte der USA lagen in Reichweite? Die Tabelle zeigt, wie weit sie von Havanna entfernt sind, der Hauptstadt Kubas."
+          en: "Which cities of the USA were within range? The table shows how far they are from Havana, the capital of Cuba."
       - type: table
         caption:
           de: Entfernung von Havanna in Kilometern (gerundet)
@@ -151,8 +164,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Am 14. Oktober 1962 machte ein US-Aufklärungsflugzeug vom Typ U-2 Fotos auf Kuba. Ein Aufklärungsflugzeug fliegt sehr hoch und fotografiert, was der Gegner tut:"
-          en: "On 14 October 1962 a US reconnaissance plane of the type U-2 took photos over Cuba. A reconnaissance plane flies very high and photographs what the enemy is doing:"
+          de: "Woher wussten die USA von den Raketen? Am 14. Oktober 1962 machte ein US-Aufklärungsflugzeug vom Typ U-2 Fotos auf Kuba. Ein Aufklärungsflugzeug fliegt sehr hoch und fotografiert, was der Gegner tut:"
+          en: "How did the USA find out about the missiles? On 14 October 1962 a US reconnaissance plane of the type U-2 took photos over Cuba. A reconnaissance plane flies very high and photographs what the enemy is doing:"
       - &u2
         type: figure
         image: images/u2-san-cristobal-1962.jpg
@@ -167,6 +180,10 @@ blocks:
           de: US-Luftwaffe und US-Verteidigungsministerium
           en: US Air Force and US Department of Defense
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer hat das Foto wann, für wen und wozu gemacht? Das beantwortet das Quellenkärtchen."
+          en: "Who made the photo, when, for whom and why? The source card answers this."
       - type: table
         caption:
           de: Quellenkärtchen zum U-2-Foto
@@ -204,8 +221,8 @@ blocks:
               en: "Relic: the photo itself survives. The labels are the interpretation of the US government."
       - type: text
         text:
-          de: Ab dem 16. Oktober berieten Kennedys Berater im Geheimen. Am 22. Oktober 1962 sprach Präsident Kennedy im Fernsehen zu den Amerikanern. Die Sowjetunion hatte die Raketen heimlich aufgestellt. Sie sagte öffentlich, ihre Waffen auf Kuba dienten nur der Verteidigung Kubas. Kennedy sprach von der „westlichen Hemisphäre“, also von Nord- und Südamerika, und von „Vergeltung“, einem Gegenschlag. Man nennt es Abschreckung, wenn jemand so hart droht, dass der andere nicht angreift.
-          en: From 16 October Kennedy's advisers met in secret. On 22 October 1962 President Kennedy spoke to Americans on television. The Soviet Union had set up the missiles in secret. It said publicly that its weapons on Cuba served only to defend Cuba. Kennedy spoke of the “Western Hemisphere”, meaning North and South America, and of “retaliation”, a strike in return. It is called deterrence when someone threatens so hard that the other side does not attack.
+          de: "**Geheime Beratungen.** Die Sowjetunion hatte die Raketen heimlich aufgestellt. Öffentlich sagte sie, ihre Waffen dienten nur der Verteidigung Kubas.\n\nDie USA fühlten sich trotzdem bedroht, weil die Raketen ihr Land treffen konnten. Ab dem 16. Oktober berieten die Berater von Präsident Kennedy im Geheimen.\n\n**Kennedys Drohung.** Am 22. Oktober 1962 sprach Kennedy im Fernsehen zu den Amerikanern. Er wollte zeigen, dass er die Raketen nicht hinnahm, und die Sowjetunion vor einem Angriff warnen.\n\nDabei sprach er von der „westlichen Hemisphäre“, also von Nord- und Südamerika, und von „Vergeltung“, einem Gegenschlag. **Abschreckung** heißt: Jemand droht so hart, dass der andere nicht angreift."
+          en: "**Secret meetings.** The Soviet Union had set up the missiles in secret. In public it said that its weapons only served to defend Cuba.\n\nStill, the USA felt threatened because the missiles could hit its territory. From 16 October President Kennedy's advisers met in secret.\n\n**Kennedy's threat.** On 22 October 1962 Kennedy spoke to Americans on television. He wanted to show that he would not accept the missiles, and to warn the Soviet Union against an attack.\n\nHe spoke of the “Western Hemisphere”, meaning North and South America, and of “retaliation”, a strike in return. **Deterrence** means: someone threatens so hard that the other side does not attack."
       - &kennedy
         type: quote
         text:
@@ -245,8 +262,8 @@ blocks:
               en: It wanted to protect Cuba from a new attack after the failed landing.
             correct: true
             info:
-              de: Nach der Schweinebucht fürchtete Kuba eine Invasion.
-              en: After the Bay of Pigs, Cuba feared an invasion.
+              de: "Seit der Landung in der Schweinebucht fürchtete Kuba einen neuen Angriff."
+              en: "Since the landing in the Bay of Pigs, Cuba had feared a new attack."
           - text:
               de: Sie wollte die US-Raketen nahe der eigenen Grenze mit eigenen Raketen ausgleichen.
               en: It wanted to balance the US missiles near its own border with missiles of its own.
@@ -269,8 +286,8 @@ blocks:
               de: Die USA hatten damals mehr Atomraketen mit großer Reichweite.
               en: The USA then had more long-range nuclear missiles.
         explanation:
-          de: "Mehrere Motive wirkten zusammen: Schutz für Kuba, ein Gegengewicht zu den US-Raketen und mehr Gewicht im Atomwettlauf. Nicht alle Forschenden gewichten sie gleich."
-          en: "Several motives worked together: protection for Cuba, a counterweight to the US missiles and more weight in the nuclear arms race. Not all researchers weigh them the same."
+          de: "Die Sowjetunion hatte mehrere Gründe: Sie wollte Kuba schützen, die US-Raketen ausgleichen und im Wettlauf der Atomwaffen aufholen. Die Fachleute sind sich nicht einig, welcher Grund am wichtigsten war."
+          en: "The Soviet Union had several reasons: it wanted to protect Cuba, balance the US missiles and catch up in the nuclear arms race. Experts do not agree which reason mattered most."
       - type: number
         id: reichweite
         text:
@@ -327,11 +344,11 @@ blocks:
               en: The photo was made later and shows the crisis in hindsight.
             correct: false
             info:
-              de: Es entstand am 14. Oktober 1962 selbst, es ist keine spätere Darstellung.
-              en: It was made on 14 October 1962 itself, it is not a later account.
+              de: "Es entstand am 14. Oktober 1962 selbst, also nicht erst im Nachhinein."
+              en: "It was made on 14 October 1962 itself, so not in hindsight."
         explanation:
-          de: Eine Quelle wie dieses Foto prüft man auf Herkunft und Absicht. Hier ist das Bild belegt, die Deutung kommt von einer Seite.
-          en: You check a source like this photo for origin and purpose. Here the image is evidence, the interpretation comes from one side.
+          de: "Bei einer Quelle wie diesem Foto fragst du nach Herkunft und Absicht. Das Bild ist echt aus der Zeit, aber die Deutung kommt von einer Seite."
+          en: "With a source like this photo you ask about origin and purpose. The picture really dates from the time, but the interpretation comes from one side."
       - type: single-choice
         id: kennedy-satz
         text:
