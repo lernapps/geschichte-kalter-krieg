@@ -15,8 +15,18 @@ scope:
 blocks:
   - type: text
     text:
-      de: "Wann fand der Kalte Krieg statt? Das zeigt dir der Zeitstrahl."
-      en: "When did the Cold War take place? The timeline shows you."
+      de: |
+        Wann fand der Kalte Krieg statt? Das zeigt dir der **Zeitstrahl**.
+
+        Du liest ihn von links (früher) nach rechts (später). Jedes Kästchen steht für zehn Jahre. Ein blaues Kästchen mit einer Raute ◆ heißt: In diesen zehn Jahren ist etwas eingetragen. Was das ist, steht unter dem Zeitstrahl. Antippen musst du nichts.
+
+        Der Kalte Krieg begann nach 1945 und endete um 1991, als sich die Sowjetunion auflöste.
+      en: |
+        When did the Cold War take place? The **timeline** shows you.
+
+        You read it from left (earlier) to right (later). Each box stands for ten years. A blue box with a diamond ◆ means: something is marked in these ten years. What it is, you find below the timeline. There is nothing to tap.
+
+        The Cold War began after 1945 and ended around 1991, when the Soviet Union broke up.
   - type: vue-component
     component: ZeitstrahlAnzeige
     props:
@@ -42,8 +52,8 @@ blocks:
           jahr: 1991
       texte:
         massstab:
-          de: "Maßstab: eine Familie"
-          en: "Scale: a family"
+          de: "Maßstab: Jahrzehnte"
+          en: "Scale: decades"
         kaestchen:
           de: Ein Kästchen sind zehn Jahre.
           en: One box is ten years.
@@ -84,8 +94,8 @@ blocks:
           de: Ausschnitt
           en: Close-up
     nojs:
-      de: "Zeitstrahl von 1945 bis 1991 mit vier Kästchen für die Jahrzehnte. Eingetragen: 1945 Ende des Zweiten Weltkriegs, 1949 zwei deutsche Staaten, 1991 Ende der Sowjetunion."
-      en: "Timeline from 1945 to 1991 with boxes for the decades. Marked: 1945 end of the Second World War, 1949 two German states, 1991 end of the Soviet Union."
+      de: "Zeitstrahl von 1945 bis 1991 mit sechs Kästchen für die Jahrzehnte. Eingetragen: 1945 Ende des Zweiten Weltkriegs, 1949 zwei deutsche Staaten, 1991 Ende der Sowjetunion."
+      en: "Timeline from 1945 to 1991 with six boxes for the decades. Marked: 1945 end of the Second World War, 1949 two German states, 1991 end of the Soviet Union."
   - type: text
     text:
       de: |

@@ -8,9 +8,9 @@ competencies:
   - kuba-krise
 scope:
   de: |
-    Die Seite erklärt, wie es zur Kubakrise kam. 1959 stürzte Fidel Castro die Regierung Kubas, enteignete US-Firmen und verbündete sich mit der Sowjetunion. 1961 scheiterte die von den USA unterstützte Landung von Exilkubanern in der Schweinebucht; Kuba fürchtete einen neuen Angriff. Die USA hatten Raketen in der Türkei und in Italien und mehr Atomraketen mit großer Reichweite. Die Sowjetunion unter Nikita Chruschtschow beschloss im Mai 1962 Raketen auf Kuba, und Castro stimmte zum Schutz vor einem neuen Angriff zu: zum Schutz Kubas, als Gegengewicht und um im Atomwettlauf aufzuholen; Fachleute gewichten die Gründe verschieden. Die Raketen reichten rund 2000 km. Von Havanna: Miami rund 375 km, Washington rund 1800 km, Chicago rund 2150 km (150 km außerhalb), Los Angeles rund 3700 km. Am 14. Oktober 1962 fotografierte ein U-2-Flugzeug die Anlagen; die Beschriftungen sind die Deutung der US-Regierung. Ab dem 16. Oktober berieten Kennedys Berater geheim. Am 22. Oktober drohte Kennedy im Fernsehen, jede Rakete von Kuba aus als Angriff der Sowjetunion zu werten. Das ist Abschreckung.
+    Die Seite erklärt, wie es zur Kubakrise kam. 1959 stürzte Fidel Castro die Regierung Kubas, enteignete US-Firmen und verbündete sich mit der Sowjetunion. 1961 scheiterte die von den USA unterstützte Landung von Exilkubanern in der Schweinebucht; Kuba fürchtete einen neuen Angriff. Die USA hatten Raketen in der Türkei und in Italien und mehr Atomraketen mit großer Reichweite. Die Sowjetunion unter Nikita Chruschtschow beschloss im Mai 1962 Raketen auf Kuba, und Castro stimmte zum Schutz vor einem neuen Angriff zu: zum Schutz Kubas, als Gegengewicht und um im Atomwettlauf aufzuholen; Fachleute gewichten die Gründe verschieden. Kuba blieb ein eigener Staat und trat dem Warschauer Pakt nicht bei. Eine Quelle mit Absicht ist brauchbar, wenn man die Absicht mitdenkt. Die Raketen reichten rund 2000 km. Von Havanna: Miami rund 375 km, Washington rund 1800 km, Chicago rund 2150 km (150 km außerhalb), Los Angeles rund 3700 km. Am 14. Oktober 1962 fotografierte ein U-2-Flugzeug die Anlagen; die Beschriftungen sind die Deutung der US-Regierung. Ab dem 16. Oktober berieten Kennedys Berater geheim. Am 22. Oktober drohte Kennedy im Fernsehen, jede Rakete von Kuba aus als Angriff der Sowjetunion zu werten. Das ist Abschreckung.
   en: |
-    The page explains how the Cuban Missile Crisis came about. In 1959 Fidel Castro overthrew the government of Cuba, took over US firms' property and allied himself with the Soviet Union. In 1961 the US-backed landing of Cuban exiles in the Bay of Pigs failed; Cuba feared a new attack. The USA had missiles in Turkey and Italy and more long-range nuclear missiles. In May 1962 the Soviet Union under Nikita Khrushchev decided on missiles for Cuba, and Castro agreed for protection against a new attack: to protect Cuba, as a counterweight and to catch up in the nuclear race; experts weigh these reasons differently. The missiles reached about 2,000 km. From Havana: Miami about 375 km, Washington about 1,800 km, Chicago about 2,150 km (150 km outside), Los Angeles about 3,700 km. On 14 October 1962 a U-2 plane photographed the sites; the labels are the US government's interpretation. From 16 October Kennedy's advisers met in secret. On 22 October Kennedy threatened on television to treat any missile from Cuba as an attack by the Soviet Union. That is deterrence.
+    The page explains how the Cuban Missile Crisis came about. In 1959 Fidel Castro overthrew the government of Cuba, took over US firms' property and allied himself with the Soviet Union. In 1961 the US-backed landing of Cuban exiles in the Bay of Pigs failed; Cuba feared a new attack. The USA had missiles in Turkey and Italy and more long-range nuclear missiles. In May 1962 the Soviet Union under Nikita Khrushchev decided on missiles for Cuba, and Castro agreed for protection against a new attack: to protect Cuba, as a counterweight and to catch up in the nuclear race; experts weigh these reasons differently. Cuba remained a state of its own and did not join the Warsaw Pact. A source used for a purpose is still useful if you keep the purpose in mind. The missiles reached about 2,000 km. From Havana: Miami about 375 km, Washington about 1,800 km, Chicago about 2,150 km (150 km outside), Los Angeles about 3,700 km. On 14 October 1962 a U-2 plane photographed the sites; the labels are the US government's interpretation. From 16 October Kennedy's advisers met in secret. On 22 October Kennedy threatened on television to treat any missile from Cuba as an attack by the Soviet Union. That is deterrence.
 blocks:
   - type: section
     id: einstieg
@@ -47,8 +47,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Was wollte die Sowjetunion?** Die USA hatten Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Außerdem hatten die USA mehr Atomraketen mit großer Reichweite. Beide Staaten bauten immer mehr Atomwaffen, es war ein Wettlauf.\n\nDeshalb beschloss Nikita Chruschtschow, der die Sowjetunion führte, im Mai 1962, Raketen auf Kuba aufzustellen. So wollte er Kuba schützen und im Wettlauf aufholen. Castro stimmte zu, weil er sich von den Raketen Schutz vor einem neuen Angriff versprach. Ab Juli kamen die Raketen.\n\n**Die Karte** zeigt, wer wo stand. Mit dem Knopf „Reichweite“ siehst du, wie weit die Raketen auf Kuba fliegen konnten: rund 2000 Kilometer. Der Kreis ist nur ungefähr."
-          en: "**What did the Soviet Union want?** The USA had put missiles in Turkey and Italy, close to the Soviet Union. The USA also had more long-range nuclear missiles. Both states kept building more nuclear weapons; it was a race.\n\nSo in May 1962 Nikita Khrushchev, the leader of the Soviet Union, decided to put missiles on Cuba. In this way he wanted to protect Cuba and catch up in the race. Castro agreed because he hoped the missiles would protect him from a new attack. The missiles arrived from July.\n\n**The map** shows who stood where. With the button “Range” you see how far the missiles on Cuba could fly: about 2,000 kilometres. The circle is only approximate."
+          de: "**Was wollte die Sowjetunion?** Die USA hatten Raketen in der Türkei und in Italien aufgestellt, nahe an der Sowjetunion. Außerdem hatten die USA mehr Atomraketen mit großer Reichweite. Beide Staaten bauten immer mehr Atomwaffen, es war ein Wettlauf.\n\nDeshalb beschloss Nikita Chruschtschow, der die Sowjetunion führte, im Mai 1962, Raketen auf Kuba aufzustellen. So wollte er Kuba schützen und im Wettlauf aufholen. Castro stimmte zu, weil er sich von den Raketen Schutz vor einem neuen Angriff versprach. Ab Juli kamen die Raketen.\n\nKuba blieb dabei ein eigener Staat und trat dem Warschauer Pakt nicht bei.\n\nSuche auf der ersten Karte: Wo standen Raketen nahe an der Sowjetunion, und wie nah liegt Kuba an den USA?"
+          en: "**What did the Soviet Union want?** The USA had put missiles in Turkey and Italy, close to the Soviet Union. The USA also had more long-range nuclear missiles. Both states kept building more nuclear weapons; it was a race.\n\nSo in May 1962 Nikita Khrushchev, the leader of the Soviet Union, decided to put missiles on Cuba. In this way he wanted to protect Cuba and catch up in the race. Castro agreed because he hoped the missiles would protect him from a new attack. The missiles arrived from July.\n\nCuba remained a state of its own and did not join the Warsaw Pact.\n\nLook at the first map: where did missiles stand close to the Soviet Union, and how close is Cuba to the USA?"
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -72,7 +72,6 @@ blocks:
                 - washington
                 - havanna
                 - moskau
-                - izmir
               satz:
                 de: "1962: Kuba liegt nur wenige hundert Kilometer vor der Küste der USA. Die Sowjetunion ist Kubas Verbündeter. Die USA haben Raketen in der Türkei und in Italien."
                 en: "1962: Cuba lies only a few hundred kilometres off the coast of the USA. The Soviet Union is Cuba's ally. The USA has missiles in Turkey and Italy."
@@ -81,26 +80,6 @@ blocks:
                 ost: 60
                 sued: 5
                 nord: 70
-            - id: reichweite
-              name:
-                de: Reichweite
-                en: Range
-              gebiete:
-                - k-usa
-                - k-kuba
-                - k-reichweite
-              orte:
-                - washington
-                - havanna
-              satz:
-                de: Die Raketen auf Kuba reichen rund 2000 Kilometer weit. Washington liegt in dieser Reichweite.
-                en: The missiles on Cuba reach about 2,000 kilometres. Washington lies within this range.
-              ausschnitt:
-                west: -110
-                ost: -55
-                sued: 5
-                nord: 50
-          start: lage
           texte:
             staende:
               de: Stand der Karte
@@ -124,8 +103,66 @@ blocks:
               de: Weltkarte.
               en: World map.
         nojs:
-          de: Karte der Karibik und der USA. Kuba liegt in Orange vor der Südküste der USA in Blau. Im zweiten Stand zeigt ein Kreis in Blaugrün die Reichweite der Raketen auf Kuba von rund 2000 Kilometern, darin Washington.
-          en: Map of the Caribbean and the USA. Cuba lies in orange off the south coast of the USA in blue. With the button “Range” a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres, with Washington inside.
+          de: "Weltkarte 1962: die USA in Blau, Kuba in Orange vor ihrer Südküste, die Sowjetunion in Rot, die Türkei und Italien mit US-Raketen in Blau."
+          en: "World map 1962: the USA in blue, Cuba in orange off its south coast, the Soviet Union in red, Turkey and Italy with US missiles in blue."
+      - type: text
+        text:
+          de: "Wie weit konnten die Raketen auf Kuba fliegen? Rund 2000 Kilometer. Der Kreis auf der zweiten Karte zeigt das ungefähr. Suche: Liegt Washington darin?"
+          en: "How far could the missiles on Cuba fly? About 2,000 kilometres. The circle on the second map shows this roughly. Find out: is Washington inside it?"
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: kk-welt-gebiete
+          orte:
+            data: kk-orte
+          staende:
+            - id: reichweite
+              name:
+                de: Reichweite
+                en: Range
+              gebiete:
+                - k-usa
+                - k-kuba
+                - k-reichweite
+              orte:
+                - washington
+                - havanna
+              satz:
+                de: Die Raketen auf Kuba reichen rund 2000 Kilometer weit. Washington liegt in dieser Reichweite.
+                en: The missiles on Cuba reach about 2,000 kilometres. Washington lies within this range.
+              ausschnitt:
+                west: -110
+                ost: -55
+                sued: 5
+                nord: 50
+          texte:
+            staende:
+              de: Stand der Karte
+              en: State of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Auf einem schmalen Bildschirm stehen Kürzel auf der Karte. Die Namen stehen in der Liste darunter.
+              en: On a narrow screen the map shows short labels. The names are in the list below.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Karte der Karibik und der USA: Ein Kreis in Blaugrün zeigt die Reichweite der Raketen auf Kuba von rund 2000 Kilometern. Washington liegt darin."
+          en: "Map of the Caribbean and the USA: a teal circle shows the range of the missiles on Cuba of about 2,000 kilometres. Washington lies inside."
       - type: text
         text:
           de: "Welche Städte der USA lagen in Reichweite? Die Tabelle zeigt, wie weit sie von Havanna entfernt sind, der Hauptstadt Kubas."
@@ -219,6 +256,10 @@ blocks:
               en: Relic (from the time) or tradition (told later)?
             - de: "Überrest: Das Foto selbst ist erhalten. Die Beschriftungen sind die Deutung der US-Regierung."
               en: "Relic: the photo itself survives. The labels are the interpretation of the US government."
+      - type: text
+        text:
+          de: "Auch eine Quelle, mit der jemand etwas erreichen will, ist brauchbar. Du musst die Absicht nur mitdenken."
+          en: "A source that someone uses for a purpose is still useful. You just have to keep the purpose in mind."
       - type: text
         text:
           de: "**Geheime Beratungen.** Die Sowjetunion hatte die Raketen heimlich aufgestellt. Öffentlich sagte sie, ihre Waffen dienten nur der Verteidigung Kubas.\n\nDie USA fühlten sich trotzdem bedroht, weil die Raketen ihr Land treffen konnten. Ab dem 16. Oktober berieten die Berater von Präsident Kennedy im Geheimen.\n\n**Kennedys Drohung.** Am 22. Oktober 1962 sprach Kennedy im Fernsehen zu den Amerikanern. Er wollte zeigen, dass er die Raketen nicht hinnahm, und die Sowjetunion vor einem Angriff warnen.\n\nDabei sprach er von der „westlichen Hemisphäre“, also von Nord- und Südamerika, und von „Vergeltung“, einem Gegenschlag. **Abschreckung** heißt: Jemand droht so hart, dass der andere nicht angreift."

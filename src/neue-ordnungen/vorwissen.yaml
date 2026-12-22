@@ -8,9 +8,13 @@ recap:
   - geschichte/leben-in-den-kolonien
   - geschichte/welthandel
 scope:
-  de: "Diese Seite wiederholt zwei Dinge. Erstens die Kolonialherrschaft: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Die Menschen in den Kolonien hatten wenig Rechte. Rohstoffe und Gewinne gingen vor allem an die Firmen und den Staat der Kolonialmacht. Zweitens den Welthandel: Nach 1492 entstanden Handelswege zwischen Europa, Amerika, Afrika und Asien. Schiffe brachten Waren und Pflanzen über die Meere. Europäer verschleppten Menschen aus Afrika als Sklaven nach Amerika. Ein Zeitstrahl zeigt 1957 (Ghana unabhängig, Römische Verträge), 1960 (Afrikajahr), 1993 (Europäische Union) und 2004 (Osterweiterung der EU)."
-  en: "This page recaps two things. First, colonial rule: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. The people in the colonies had few rights. Raw materials and profits mainly went to the firms and the state of the colonial power. Second, world trade: after 1492 trade routes arose between Europe, America, Africa and Asia. Ships carried goods and plants across the seas. Europeans took people from Africa by force to America as slaves. A timeline shows 1957 (Ghana independent, Treaties of Rome), 1960 (Year of Africa), 1993 (European Union) and 2004 (EU enlargement to the east)."
+  de: "Diese Seite wiederholt zwei Dinge. Erstens die Kolonialherrschaft: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Die Menschen in den Kolonien hatten wenig Rechte. Rohstoffe und Gewinne gingen vor allem an die Firmen und den Staat der Kolonialmacht; Straßen und Bahnen dienten meist dem Abtransport. Zweitens den Welthandel: Nach 1492 entstanden Handelswege zwischen Europa, Amerika, Afrika und Asien. Schiffe brachten Waren und Pflanzen über die Meere. Europäer verschleppten Menschen aus Afrika als Sklaven nach Amerika. Ein Zeitstrahl zeigt 1957 (Ghana unabhängig, Römische Verträge), 1960 (Afrikajahr), 1993 (Europäische Union) und 2004 (Osterweiterung der EU)."
+  en: "This page recaps two things. First, colonial rule: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. The people in the colonies had few rights. Raw materials and profits mainly went to the firms and the state of the colonial power; roads and railways mostly served to carry goods away. Second, world trade: after 1492 trade routes arose between Europe, America, Africa and Asia. Ships carried goods and plants across the seas. Europeans took people from Africa by force to America as slaves. A timeline shows 1957 (Ghana independent, Treaties of Rome), 1960 (Year of Africa), 1993 (European Union) and 2004 (EU enlargement to the east)."
 blocks:
+  - type: text
+    text:
+      de: "Suche auf dem Zeitstrahl: Was geschah früher, das Afrikajahr oder die Gründung der Europäischen Union? Was die eingetragenen Namen bedeuten, lernst du auf den nächsten Seiten."
+      en: "Look at the timeline: which happened earlier, the Year of Africa or the founding of the European Union? You learn what the marked names mean on the next pages."
   - type: vue-component
     component: ZeitstrahlAnzeige
     props:
@@ -43,8 +47,8 @@ blocks:
           de: Ausschnitt
           en: Close-up
         massstab:
-          de: "Maßstab: eine Familie"
-          en: "Scale: a family"
+          de: "Maßstab: Jahrzehnte"
+          en: "Scale: decades"
         kaestchen:
           de: Ein Kästchen sind zehn Jahre.
           en: One box is ten years.
@@ -91,7 +95,7 @@ blocks:
 
         **Leben unter Kolonialherrschaft:** Ich kann an einem Beispiel beschreiben, was die Kolonialherrschaft für die Menschen in den Kolonien bedeutete.
 
-        Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Rohstoffe sind Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden. Sie gingen nach Europa, und die Gewinne auch. Die Menschen in den Kolonien hatten dagegen wenig Rechte.
+        Kurz: Europäische Staaten beherrschten große Teile Afrikas und Asiens, weil sie Rohstoffe, Gewinne und Macht wollten. Rohstoffe sind Stoffe wie Baumwolle oder Erz, aus denen Waren gemacht werden. Sie gingen nach Europa, und die Gewinne auch. Auch Straßen und Bahnen bauten die Kolonialmächte vor allem, um Waren abzutransportieren. Die Menschen in den Kolonien hatten dagegen wenig Rechte.
 
         **Entstehung des Welthandels (Handel zwischen den Erdteilen):** Ich kann erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden.
 
@@ -101,7 +105,7 @@ blocks:
 
         **Life under colonial rule:** I can describe, using one example, what colonial rule meant for the people in the colonies.
 
-        In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The people in the colonies, however, had few rights.
+        In short: European states ruled large parts of Africa and Asia because they wanted raw materials, profits and power. Raw materials are substances such as cotton or ore from which goods are made. They went to Europe, and so did the profits. The colonial powers also built roads and railways mainly to carry goods away. The people in the colonies, however, had few rights.
 
         **Emergence of world trade (trade between the continents):** I can explain how, after 1492, trade routes arose between Europe, America, Africa and Asia and linked the world more closely.
 

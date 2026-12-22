@@ -7,8 +7,8 @@ description:
 competencies:
   - globalisierung
 scope:
-  de: "Die Seite erklärt die Globalisierung: Handel, Geld, Wissen und Menschen werden über Grenzen hinweg immer enger verbunden. Beispiel ist die Lieferkette eines T-Shirts: Baumwolle aus Indien, Garn und Stoff aus China, Nähen in Bangladesch, Transport vom Hafen Chittagong nach Hamburg. Ursachen: Container seit 1956, Telefon und Internet, Chinas Öffnung für den Welthandel ab 1978, der Zusammenbruch des Ostblocks 1989 bis 1991, die Welthandelsorganisation seit 1995. Motive: Firmen wollen günstig herstellen und gewinnen, Länder wie China und Bangladesch wollen Arbeit und Einnahmen, Näherinnen brauchen ein Einkommen, Käufer wollen billige Kleidung. Folgen: billigere Kleidung und Arbeitsplätze, aber oft schlechte Arbeitsbedingungen (Einsturz von Rana Plaza 2013) und Verletzlichkeit, wenn ein Glied der Kette ausfällt. Ein Etikett nennt nur den letzten Schritt. Ein niedriger Preis beweist keine Ausbeutung. Lieferkettengesetze verpflichten Firmen, auf Arbeitsbedingungen zu achten (in Deutschland seit 2023, derzeit in Überarbeitung). Am Ende Rückblick auf das Kapitel: Kolonien wurden Staaten, Westeuropa einigte sich, die Wirtschaft wuchs zusammen; die Blöcke gibt es seit 1991 nicht mehr."
-  en: "The page explains globalisation: trade, money, knowledge and people are ever more closely connected across borders. The example is the supply chain of a T-shirt: cotton from India, yarn and fabric from China, sewing in Bangladesh, transport from the port of Chittagong to Hamburg. Causes: containers since 1956, telephone and internet, China opening to world trade from 1978, the collapse of the Eastern bloc from 1989 to 1991, the World Trade Organization since 1995. Motives: firms want to produce cheaply and make profits, countries such as China and Bangladesh want jobs and income, seamstresses need an income, buyers want cheap clothes. Consequences: cheaper clothing and jobs, but often bad working conditions (collapse of Rana Plaza in 2013) and vulnerability if one link of the chain fails. A label names only the last step. A low price does not prove exploitation. Supply-chain laws oblige firms to look after working conditions (in Germany since 2023, currently being revised). At the end a look back at the chapter: colonies became states, Western Europe united, the economy grew together; the blocs have not existed since 1991."
+  de: "Die Seite erklärt die Globalisierung: Handel, Geld, Wissen und Menschen werden über Grenzen hinweg immer enger verbunden. Beispiel ist die Lieferkette eines T-Shirts: Baumwolle aus Indien, Garn und Stoff aus China, Nähen in Bangladesch, Transport vom Hafen Chittagong nach Hamburg. Ursachen: Container seit 1956, Telefon und Internet, Chinas Öffnung für den Welthandel ab 1978, der Zusammenbruch des Ostblocks 1989 bis 1991, die Welthandelsorganisation seit 1995. Motive: Firmen wollen günstig herstellen und gewinnen, Länder wie China und Bangladesch wollen Arbeit und Einnahmen, Näherinnen brauchen ein Einkommen, Käufer wollen billige Kleidung. Folgen: billigere Kleidung und Arbeitsplätze, aber oft schlechte Arbeitsbedingungen (Einsturz von Rana Plaza 2013; Sicherheit hängt von Gesetzen und Kontrollen ab) und Verletzlichkeit, wenn ein Glied der Kette ausfällt. Ein Etikett nennt nur den letzten Schritt. Ein niedriger Preis beweist keine Ausbeutung. Lieferkettengesetze verpflichten Firmen, auf Arbeitsbedingungen zu achten (in Deutschland seit 2023, derzeit in Überarbeitung). Am Ende Rückblick auf das Kapitel: Kolonien wurden Staaten, Westeuropa einigte sich, die Wirtschaft wuchs zusammen; die Blöcke gibt es seit 1991 nicht mehr."
+  en: "The page explains globalisation: trade, money, knowledge and people are ever more closely connected across borders. The example is the supply chain of a T-shirt: cotton from India, yarn and fabric from China, sewing in Bangladesh, transport from the port of Chittagong to Hamburg. Causes: containers since 1956, telephone and internet, China opening to world trade from 1978, the collapse of the Eastern bloc from 1989 to 1991, the World Trade Organization since 1995. Motives: firms want to produce cheaply and make profits, countries such as China and Bangladesh want jobs and income, seamstresses need an income, buyers want cheap clothes. Consequences: cheaper clothing and jobs, but often bad working conditions (collapse of Rana Plaza in 2013; safety depends on laws and inspections) and vulnerability if one link of the chain fails. A label names only the last step. A low price does not prove exploitation. Supply-chain laws oblige firms to look after working conditions (in Germany since 2023, currently being revised). At the end a look back at the chapter: colonies became states, Western Europe united, the economy grew together; the blocs have not existed since 1991."
 blocks:
   - type: section
     id: einstieg
@@ -42,8 +42,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Durch welche Länder kommt ein T-Shirt, bevor es im Laden liegt? Schalte durch die vier Stationen. Ein Punkt markiert, wo etwas geschieht, und die beteiligten Länder sind gefärbt. Der Weg ist ein Beispiel, das sich auf Handelszahlen stützt: Indien baut viel Baumwolle an, China stellt viel Garn und Stoff her, und Bangladesch gehört zu den größten Herstellern von Kleidung."
-          en: "Which countries does a T-shirt pass through before it reaches the shop? Switch through the four stops. A dot marks where something happens, and the countries involved are coloured. The route is an example based on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, and Bangladesh is one of the largest makers of clothing."
+          de: "Durch welche Länder kommt ein T-Shirt, bevor es im Laden liegt? Verfolge die vier Stationen auf der Karte und merke dir, was in jedem Land geschieht. Der Weg ist ein Beispiel, das sich auf Handelszahlen stützt: Indien baut viel Baumwolle an, China stellt viel Garn und Stoff her, und Bangladesch gehört zu den größten Herstellern von Kleidung."
+          en: "Which countries does a T-shirt pass through before it reaches the shop? Follow the four stops on the map and remember what happens in each country. The route is an example based on trade figures: India grows a lot of cotton, China makes a lot of yarn and fabric, and Bangladesh is one of the largest makers of clothing."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -190,7 +190,7 @@ blocks:
 
             **Ende des Ostblocks:** Von 1989 bis 1991 brach der **Ostblock** zusammen, also der Block der Staaten unter sowjetischem Einfluss. Viele Staaten Osteuropas und Asiens handelten nun mit dem Westen, weil sie ihre Wirtschaft erneuern wollten.
 
-            **Regeln:** 1995 entstand die **Welthandelsorganisation**. Die Staaten wollten verlässliche Regeln für den Handel. Die Organisation setzt solche Regeln, zum Beispiel für **Zölle**, also Abgaben auf eingeführte Waren.
+            **Regeln:** 1995 entstand die **Welthandelsorganisation**. Die Staaten wollten verlässliche Regeln für den Handel. Die Organisation setzt solche Regeln, zum Beispiel für **Zölle**, also Abgaben auf eingeführte Waren. Zölle gibt es bis heute.
           en: |
             Why does a T-shirt travel through so many countries? **Firms** want to produce cheaply so that they can sell more and earn more. So they have each step done where it costs little. **Buyers** are glad to get cheap clothes. But this only became possible through new technology and political decisions.
 
@@ -202,7 +202,7 @@ blocks:
 
             **End of the Eastern bloc:** from 1989 to 1991 the **Eastern bloc** collapsed, that is, the bloc of states under Soviet influence. Many states of Eastern Europe and Asia now traded with the West, because they wanted to renew their economies.
 
-            **Rules:** in 1995 the **World Trade Organization** was founded. The states wanted reliable rules for trade. The organisation sets such rules, for example for **tariffs**, that is, charges on imported goods.
+            **Rules:** in 1995 the **World Trade Organization** was founded. The states wanted reliable rules for trade. The organisation sets such rules, for example for **tariffs**, that is, charges on imported goods. Tariffs still exist today.
       - type: text
         text:
           de: |
@@ -210,9 +210,11 @@ blocks:
 
             **Schlechte Bedingungen:** Aber viele Menschen arbeiten unter schlechten Bedingungen. Wer niedrige Löhne und wenig Sicherheit ablehnt, findet oft keine andere Arbeit.
 
-            **Ein Unglück:** 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein. Nach offiziellen Angaben starben 1134 Menschen. Danach wurde über **Lieferkettengesetze** gestritten. Das sind Gesetze, die Firmen verpflichten, auf die Arbeitsbedingungen in ihrer Lieferkette zu achten. In Deutschland gilt seit 2023 ein solches Gesetz. Es wird derzeit überarbeitet.
+            **Ein Unglück:** 2013 stürzte in Bangladesch das Fabrikgebäude Rana Plaza ein. Nach offiziellen Angaben starben 1134 Menschen. Wie sicher eine Fabrik ist, hängt von Gesetzen und Kontrollen ab. Danach wurde über **Lieferkettengesetze** gestritten. Das sind Gesetze, die Firmen verpflichten, auf die Arbeitsbedingungen in ihrer Lieferkette zu achten. In Deutschland gilt seit 2023 ein solches Gesetz. Es wird derzeit überarbeitet.
 
             **Was der Preis sagt:** Kann man schlechte Arbeitsbedingungen beim Einkaufen am Preis erkennen? Nicht sicher. Ein niedriger Preis ist zwar ein Hinweis auf niedrige Kosten. Er beweist aber keine schlechten Bedingungen.
+
+            **Was das Etikett sagt:** „Made in …“ nennt das Land des letzten großen Schritts. Woher die Rohstoffe kommen und wie hoch die Löhne sind, steht dort nicht.
 
             **Abhängigkeit:** Die Welt wurde auch verletzlicher. Weil jedes Glied der Kette die anderen braucht, fehlen an vielen Orten Waren, wenn eines ausfällt.
           en: |
@@ -220,9 +222,11 @@ blocks:
 
             **Bad conditions:** but many people work in bad conditions. Those who object to low wages and poor safety often find no other work.
 
-            **A disaster:** in 2013 the factory building Rana Plaza collapsed in Bangladesh. According to official figures 1,134 people died. Afterwards people argued about **supply-chain laws**. These are laws that oblige firms to look after working conditions in their supply chain. Germany has had such a law since 2023. It is currently being revised.
+            **A disaster:** in 2013 the factory building Rana Plaza collapsed in Bangladesh. According to official figures 1,134 people died. How safe a factory is depends on laws and inspections. Afterwards people argued about **supply-chain laws**. These are laws that oblige firms to look after working conditions in their supply chain. Germany has had such a law since 2023. It is currently being revised.
 
             **What the price tells you:** can you tell bad working conditions from the price when you shop? Not for certain. A low price is a hint of low costs. But it does not prove bad conditions.
+
+            **What the label tells you:** “Made in …” names the country of the last major step. It does not say where the raw materials come from or how high the wages are.
 
             **Dependence:** the world also became more vulnerable. Because each link of the chain needs the others, goods are missing in many places if one fails.
   - type: section
@@ -359,13 +363,13 @@ blocks:
 
             Erstens wurden aus Kolonien neue Staaten, weil die Menschen dort selbst regieren wollten. Zweitens schloss sich Westeuropa bis zur EU zusammen, weil es Frieden, Sicherheit und Wohlstand wollte. Drittens wuchs die Wirtschaft weltweit zusammen, weil neue Technik und politische Entscheidungen den Handel erleichterten.
 
-            Die zwei Blöcke gibt es seit 1991 nicht mehr.
+            Die zwei Blöcke gibt es seit 1991 nicht mehr. Die USA blieben mächtig, aber sie bestimmten nicht allein.
           en: |
             **Looking back at the chapter:** after 1945 the two blocs at first decided what happened in the world. Then further changes came.
 
             First, colonies became new states, because the people there wanted to govern themselves. Second, Western Europe united, up to the EU, because it wanted peace, security and prosperity. Third, the economy grew together worldwide, because new technology and political decisions made trade easier.
 
-            The two blocs have not existed since 1991.
+            The two blocs have not existed since 1991. The USA stayed powerful, but it did not decide alone.
       - type: single-choice
         id: urteil-kap2
         text:

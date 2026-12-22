@@ -33,7 +33,24 @@ Quelle einordnen (`single-choice` mit Quellenkärtchen), Karte lesen (`multiple-
 
 ## Figures
 
-Komponenten in `src/components/`: `ZeitstrahlAnzeige` (G-01, Maßstab familie), `KarteAnzeige` (G-02, Daten `welt-grundkarte`, `europa-grundkarte`; Gebiete `kk-welt-gebiete`, `kk-europa-gebiete`, Orte `kk-orte`), `VerlaufskurveAnzeige` (G-04, Krisenbarometer). Gebiete sind Länder aus Natural Earth (gemeinfrei, world-atlas 2.0.2), Farbe und Muster: Blau = Westen, Rot = Osten, Orange = kommunistisch ohne Pakt. Bilder: Originale aus Wikimedia Commons u. a. mit Nachweis (Quelle, Urheber, Lizenz), nie Nachzeichnungen.
+Komponenten in `src/components/`: `ZeitstrahlAnzeige` (G-01, Maßstab familie), `KarteAnzeige` (G-02, Daten `welt-grundkarte`, `europa-grundkarte`; Gebiete `kk-welt-gebiete`, `kk-europa-gebiete`, Orte `kk-orte`), `VerlaufskurveAnzeige` (G-04, Krisenbarometer). Gebiete sind Länder aus Natural Earth (gemeinfrei, world-atlas 2.0.2). Farbe und Muster auf den Karten zu den Blöcken (Kapitel 1): Blau = Westen, Rot = Osten, Orange = kommunistisch ohne Pakt, Grün = umkämpftes Land, Blaugrün = Reichweite. Auf den Karten in Kapitel 2 stehen Farben für Gruppen (Kolonien, Beitrittsjahre, Länder der Lieferkette); Legende oder Text nennen sie.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl | `zwei-bloecke/vorwissen` | keine | Zeitstrahl, Kästchen (zehn Jahre), Raute ◆ | „Maßstab: Jahrzehnte“, „Ein Kästchen sind zehn Jahre.“, „Eingetragen:“ |
+| Karte | `zwei-bloecke/bloecke` | Knöpfe über der Karte (antippen, Pfeiltasten); eine Karte mit nur einem Stand hat keine | Karte, Liste, dicker Rand „neu“ (gegenüber dem Knopf davor) | „Stand der Karte“, „Gebiete:“, „Orte:“, „neu“, „Weltkarte.“ / „Karte Europas.“ |
+| Krisenbarometer (Schaubild, Kurve) | `zwei-bloecke/bloecke` | keine | fünf Stufen, Punkt mit Nummer, „?“ = nächste Krise, Liste darunter | „Krisenbarometer“, „Als Nächstes kommt:“, Stufen: Entspannung, Spannung, Gefährliche Krise, Kriegsgefahr, Am Rand eines Atomkriegs |
+| Quellenkärtchen (`table`) | `zwei-bloecke/bloecke` | keine | Überrest, Tradition | „Frage“, „Antwort“, Was? Wer? Wann? Für wen? Warum? |
+
+Regeln zu den Komponenten:
+
+- Die Einführungsseite sagt, was man sieht und was man bedient. Spätere Seiten nennen nur die Aufgabe (und was auf der Karte Neues vorkommt).
+- „neu“ nur für Veränderung in der Zeit: Stände, die nichts fortsetzen (drei Kriege, Lage und Reichweite), stehen als eigene Karten mit je einem Stand.
+- Kein Legendeneintrag doppelt: Flächen, die über mehrere Stände bleiben, bekommen eine Kennung (`w-kol`), neue Flächen liegen darüber (Reihenfolge in der Datei).
+- Orte nur zeigen, wenn die Seite sie nennt oder braucht.
+- Eine Übung zielt nur auf Fehler, die der Seitentext vorher erklärt.
+
+Bilder: Originale aus Wikimedia Commons u. a. mit Nachweis (Quelle, Urheber, Lizenz), nie Nachzeichnungen.
 
 ## Sources
 

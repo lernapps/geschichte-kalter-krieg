@@ -56,8 +56,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Welche Staaten traten wann bei? Schalte die Karte durch. Jede Farbe steht für eine Gruppe von Staaten, die zur gleichen Zeit beitraten. Ein dicker Rand zeigt, wer neu dazukam. Nicht gefärbt sind Staaten, die nie dazugehörten."
-          en: "Which states joined when? Switch through the map. Each colour stands for a group of states that joined at the same time. A thick border shows who is new. States that have never belonged are not coloured."
+          de: "Suche auf der Karte: Wann traten Spanien und Polen bei? Gefärbt ist, wer in diesem Jahr dazugehörte. Die Liste unter der Karte nennt, welche Gruppe wann beitrat."
+          en: "Look at the map: when did Spain and Poland join? A state is coloured if it belonged in that year. The list below the map says which group joined when."
       - type: vue-component
         component: KarteAnzeige
         props:

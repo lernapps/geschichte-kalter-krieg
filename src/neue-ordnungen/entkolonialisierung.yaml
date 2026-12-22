@@ -7,8 +7,8 @@ description:
 competencies:
   - entkolonialisierung
 scope:
-  de: "Die Seite erklärt die Entkolonialisierung: Kolonien wurden unabhängige Staaten, vor allem zwischen 1945 und 1975. Gründe: Der Zweite Weltkrieg hatte Großbritannien, Frankreich und die Niederlande geschwächt. Die Kolonialmächte wollten ihre Kolonien wegen Rohstoffen, Macht und Ansehen oft behalten. Unabhängigkeitsbewegungen wollten selbst regieren und über die Reichtümer ihres Landes entscheiden. Die UNO erkannte das Recht auf Selbstbestimmung an; ihre Erklärung von 1960 (Resolution 1514) war kein Befehl, gab den Bewegungen aber ein Recht, auf das sie sich berufen konnten. Die Sowjetunion lehnte Kolonialherrschaft offen ab und wollte so Verbündete gewinnen. Die USA enthielten sich 1960, auch weil Kolonialmächte ihre Verbündeten waren. Beide Blöcke warben um die neuen Staaten. Beispiele: Indien und Pakistan 1947, Ghana 1957 durch Streiks, Wahlen und Verhandlungen (Kwame Nkrumah), das Afrikajahr 1960 mit 17 Staaten, Algerien 1962 nach einem Krieg seit 1954 (die meisten Algerier hatten weniger Rechte als die französischen Siedler; Frankreich gab auch wegen der Kosten des Krieges nach), Angola und Mosambik 1975, Namibia 1990. Folgen: Grenzen aus der Kolonialzeit, Abhängigkeit von wenigen Rohstoffen, Diktaturen und Bürgerkriege in vielen Staaten, auch weil Grenzen streitende Völker zusammenfassten und die Menschen vorher kaum mitregieren durften. 1955 Konferenz von Bandung mit 29 Staaten, 1961 Bewegung der Blockfreien. Quellen: Nkrumahs Rede 1957 und ein Foto von 1958, das ihn bei US-Präsident Eisenhower zeigt."
-  en: "The page explains decolonisation: colonies became independent states, mainly between 1945 and 1975. Reasons: the Second World War had weakened Britain, France and the Netherlands. The colonial powers often wanted to keep their colonies because of raw materials, power and prestige. Independence movements wanted to govern themselves and decide about the riches of their country. The UN recognised the right to self-determination; its declaration of 1960 (Resolution 1514) was not an order but gave the movements a right they could appeal to. The Soviet Union openly rejected colonial rule and wanted to win allies in this way. The USA abstained in 1960, partly because colonial powers were its allies. Both blocs courted the new states. Examples: India and Pakistan 1947, Ghana 1957 through strikes, elections and negotiations (Kwame Nkrumah), the Year of Africa 1960 with 17 states, Algeria 1962 after a war since 1954 (most Algerians had fewer rights than the French settlers; France gave way partly because of the cost of the war), Angola and Mozambique 1975, Namibia 1990. Consequences: borders from the colonial era, dependence on a few raw materials, dictatorships and civil wars in many states, partly because borders joined rival peoples and people had hardly been allowed to share in government before. 1955 Bandung Conference with 29 states, 1961 Non-Aligned Movement. Sources: Nkrumah's speech of 1957 and a photo of 1958 showing him with US President Eisenhower."
+  de: "Die Seite erklärt die Entkolonialisierung: Kolonien wurden unabhängige Staaten, vor allem zwischen 1945 und 1975. Gründe: Der Zweite Weltkrieg hatte Großbritannien, Frankreich und die Niederlande geschwächt. Die Kolonialmächte wollten ihre Kolonien wegen Rohstoffen, Macht und Ansehen oft behalten. Unabhängigkeitsbewegungen wollten selbst regieren und über die Reichtümer ihres Landes entscheiden. Die UNO erkannte das Recht auf Selbstbestimmung an; ihre Erklärung von 1960 (Resolution 1514) war kein Befehl, gab den Bewegungen aber ein Recht, auf das sie sich berufen konnten. Die Sowjetunion lehnte Kolonialherrschaft offen ab und wollte so Verbündete gewinnen. Die USA enthielten sich 1960, auch weil Kolonialmächte ihre Verbündeten waren. Beide Blöcke warben um die neuen Staaten. Beispiele: Indien und Pakistan 1947, Ghana 1957 durch Streiks, Wahlen und Verhandlungen (Kwame Nkrumah), das Afrikajahr 1960 mit 17 Staaten, Algerien 1962 nach einem Krieg seit 1954 (die meisten Algerier hatten weniger Rechte als die französischen Siedler; Frankreich gab auch wegen der Kosten des Krieges nach), Angola und Mosambik 1975 nach Kriegen gegen Portugal, Namibia 1990. Folgen: Grenzen aus der Kolonialzeit, Abhängigkeit von wenigen Rohstoffen, Diktaturen und Bürgerkriege in vielen Staaten, auch weil Grenzen streitende Völker zusammenfassten und die Menschen vorher kaum mitregieren durften. 1955 Konferenz von Bandung mit 29 Staaten, 1961 Bewegung der Blockfreien. Quellen: Nkrumahs Rede 1957 und ein Foto von 1958, das ihn bei US-Präsident Eisenhower zeigt."
+  en: "The page explains decolonisation: colonies became independent states, mainly between 1945 and 1975. Reasons: the Second World War had weakened Britain, France and the Netherlands. The colonial powers often wanted to keep their colonies because of raw materials, power and prestige. Independence movements wanted to govern themselves and decide about the riches of their country. The UN recognised the right to self-determination; its declaration of 1960 (Resolution 1514) was not an order but gave the movements a right they could appeal to. The Soviet Union openly rejected colonial rule and wanted to win allies in this way. The USA abstained in 1960, partly because colonial powers were its allies. Both blocs courted the new states. Examples: India and Pakistan 1947, Ghana 1957 through strikes, elections and negotiations (Kwame Nkrumah), the Year of Africa 1960 with 17 states, Algeria 1962 after a war since 1954 (most Algerians had fewer rights than the French settlers; France gave way partly because of the cost of the war), Angola and Mozambique 1975 after wars against Portugal, Namibia 1990. Consequences: borders from the colonial era, dependence on a few raw materials, dictatorships and civil wars in many states, partly because borders joined rival peoples and people had hardly been allowed to share in government before. 1955 Bandung Conference with 29 states, 1961 Non-Aligned Movement. Sources: Nkrumah's speech of 1957 and a photo of 1958 showing him with US President Eisenhower."
 blocks:
   - type: section
     id: einstieg
@@ -59,8 +59,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Welche Länder waren noch Kolonien, und wann wurden sie unabhängig? Das zeigt die Karte, wenn du sie durchschaltest. **Orange** sind Kolonien. Die anderen Farben sind neue Staaten, sortiert nach dem Jahr ihrer Unabhängigkeit. Ein dicker Rand zeigt, was neu dazukam. Die Karte ist grob, denn sie zeigt die heutigen Grenzen, nicht die damaligen."
-          en: "Which countries were still colonies, and when did they become independent? The map shows this when you switch through it. **Orange** areas are colonies. The other colours are new states, sorted by the year of their independence. A thick border shows what is new. The map is rough, because it shows today's borders, not the borders of the time."
+          de: "Suche auf der Karte: Welche Gebiete waren 1960 noch Kolonien? **Orange** sind hier Kolonien, die anderen Farben neue Staaten, sortiert nach dem Jahr ihrer Unabhängigkeit. Die Karte ist grob, denn sie zeigt die heutigen Grenzen, nicht die damaligen."
+          en: "Look at the map: which areas were still colonies in 1960? Here **orange** areas are colonies and the other colours are new states, sorted by the year of their independence. The map is rough, because it shows today's borders, not the borders of the time."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -76,12 +76,7 @@ blocks:
                 de: "1945"
                 en: "1945"
               gebiete:
-                - w60-kol
-                - w75-kol
-                - w90-kol
-              orte:
-                - delhi
-                - jakarta
+                - w-kol
               satz:
                 de: "1945: Große Teile Afrikas und Asiens sind Kolonien europäischer Staaten."
                 en: "1945: Large parts of Africa and Asia are colonies of European states."
@@ -95,13 +90,8 @@ blocks:
                 de: "1960"
                 en: "1960"
               gebiete:
+                - w-kol
                 - w60-frei
-                - w75-kol
-                - w90-kol
-              orte:
-                - accra
-                - delhi
-                - jakarta
               satz:
                 de: "Bis 1960: Viele Staaten Asiens und Nordafrikas sind unabhängig. 1960 allein werden 17 Staaten Afrikas unabhängig."
                 en: "By 1960: Many states of Asia and North Africa are independent. In 1960 alone 17 African states become independent."
@@ -115,11 +105,9 @@ blocks:
                 de: "1975"
                 en: "1975"
               gebiete:
+                - w-kol
                 - w60-frei
                 - w75-frei
-                - w90-kol
-              orte:
-                - algier
               satz:
                 de: "Bis 1975: Auch Algerien, Kenia, Angola und Mosambik sind unabhängig."
                 en: "By 1975: Algeria, Kenya, Angola and Mozambique are independent too."
@@ -139,6 +127,11 @@ blocks:
               satz:
                 de: "Bis 1990: Fast alle Kolonien sind unabhängig. Namibia wird 1990 als letzte große Kolonie Afrikas frei."
                 en: "By 1990: Almost all colonies are independent. Namibia becomes free in 1990 as the last large colony in Africa."
+              ausschnitt:
+                west: -20
+                ost: 150
+                sued: -35
+                nord: 50
           start: e45
           texte:
             staende:
@@ -190,6 +183,8 @@ blocks:
 
             Trotzdem warben im Kalten Krieg beide Blöcke um die neuen Staaten, denn jeder wollte sie auf seiner Seite haben.
 
+            So eine Erklärung ist kein Befehl und setzt keine Frist. Aber die Bewegungen konnten sich auf sie berufen.
+
             Was genau stand in der Erklärung der UNO? Lies einen Satz daraus:
           en: |
             Why did so many colonies become independent just after 1945? There were several reasons, and everyone involved had their own aims.
@@ -207,6 +202,8 @@ blocks:
             This showed in 1960. The UN then passed a declaration against colonial rule. Such a decision of the UN is called a **resolution**. The USA and several colonial powers voted neither for nor against it: they abstained.
 
             Nevertheless, in the Cold War both blocs courted the new states, because each wanted them on its side.
+
+            Such a declaration is not an order and sets no deadline. But the movements could appeal to it.
 
             What exactly did the UN declaration say? Read one sentence from it:
       - type: quote
@@ -230,6 +227,8 @@ blocks:
 
             **Ghana** hieß als britische Kolonie Goldküste. Unter der Führung des Politikers Kwame Nkrumah streikten viele Menschen, gingen zur Wahl und verlangten die Unabhängigkeit. Großbritannien verhandelte, denn gegen eine so starke Bewegung ließ sich die Herrschaft nur schwer halten. So wurde Ghana 1957 unabhängig.
 
+            **Angola und Mosambik** mussten noch länger warten: Sie wurden erst 1975 unabhängig, nach Kriegen gegen ihre Kolonialmacht Portugal.
+
             **Algerien** war für Frankreich ein Teil des eigenen Landes, und viele französische Siedler lebten dort. Deshalb wollte Frankreich Algerien nicht hergeben. Die meisten Algerier hatten aber weniger Rechte als die Siedler. Deshalb wollten sie frei sein.
 
             Es kam zu einem Krieg von 1954 bis 1962. Er kostete viele Menschenleben und viel Geld, und auch in Frankreich wuchs der Widerstand gegen ihn. Deshalb gab Frankreich schließlich nach, und Algerien wurde unabhängig.
@@ -241,6 +240,8 @@ blocks:
             How did a colony become a state? Two examples show two paths.
 
             **Ghana** was called the Gold Coast when it was a British colony. Led by the politician Kwame Nkrumah, many people went on strike, voted in elections and demanded independence. Britain negotiated, because its rule was hard to maintain against such a strong movement. So Ghana became independent in 1957.
+
+            **Angola and Mozambique** had to wait longer: they became independent only in 1975, after wars against their colonial power, Portugal.
 
             **Algeria** was, for France, a part of its own country, and many French settlers lived there. That is why France did not want to give Algeria up. But most Algerians had fewer rights than the settlers. So they wanted to be free.
 
